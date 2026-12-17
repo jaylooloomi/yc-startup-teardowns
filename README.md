@@ -6,6 +6,8 @@
 
 Independent research. Not affiliated with Y Combinator.
 
+**Turn YC startups into ideas you can test, with reusable tools for AI agents.**
+
 ## Start here: 2027 and 2026｜先看最新兩年
 
 | Priority | YC cohorts | Where to start |
