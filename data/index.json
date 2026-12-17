@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "plyxl",
+    "name": "Plyxl",
+    "batch": "W27",
+    "teardown": "batches/W27/plyxl.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "operon",
+    "name": "Operon",
+    "batch": "W27",
+    "teardown": "batches/W27/operon.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "agentweb",
+    "name": "AgentWeb",
+    "batch": "W27",
+    "teardown": "batches/W27/agentweb.md",
+    "experiment_status": "proposed"
+  }
+]
