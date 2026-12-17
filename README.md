@@ -32,11 +32,11 @@ These are three selected cases, not an estimate for the batch. See [the study in
 
 ### Source coverage
 
-The initial public source manifest contains three independently reviewed W27 source links; this is not the full W27 or historical directory. Keep authorization records with any local source export and verify permission to redistribute before putting any source bytes in a public repository. [YC's terms](https://www.ycombinator.com/legal/) restrict scraping and copying without express authorization.
+The initial public source manifest contains six independently reviewed W27 source links; this is not the full W27 or historical directory. Keep authorization records with any local source export and verify permission to redistribute before putting any source bytes in a public repository. [YC's terms](https://www.ycombinator.com/legal/) restrict scraping and copying without express authorization.
 
 ## Use it with an agent
 
-- **Collect:** start with the public [W27 source manifest](sources/yc/W27/manifest.json). For materials you are authorized to collect, see [CLI and offline fixtures](docs/yc-collection.md).
+- **Find sources (offline):** run `python tools/find_source.py plyxl --batch W27` or `python tools/find_source.py agent-infra --batch W27`. Read the returned `source_url` for the original on YC when needed. The [source manifest](sources/yc/W27/manifest.json) also works directly as a JSON input; it does not contain YC's original pages. For materials you are authorized to collect, see [archive notes](docs/yc-collection.md).
 - **Analyze:** load [the portable Agent Skill](skills/product-teardown/SKILL.md) in your client or ask the agent to read it. Its method is source-independent; the YC CLI is one input adapter.
 - **Verify:** `python -m unittest discover -s tests -v`. Fixtures verify the parser and safety properties without network calls. Live fetching requires access to official YC pages.
 - **Keep findings:** source snapshots and generated indexes must not overwrite authored analyses or experiment results. Do not treat a company claim as an experiment result.
