@@ -16,9 +16,27 @@ Independent research. Not affiliated with Y Combinator.
 
 These are three selected cases, not an estimate for the batch. See [the study index](data/index.json).
 
+## Repository layout｜專案資料夾
+
+| Path | Purpose |
+|---|---|
+| `data/index.json` | Index of published teardowns, not a complete YC company directory. |
+| `sources/` | Public source links and coverage manifests, not mirrored site pages. |
+| `batches/W27/` | Authored company teardowns ordered by cohort; imports never overwrite these. |
+| `experiments/` | Separately dated experiment proposals, methods, and results. |
+| `tools/` | Command-line collection and archive tooling written for agents and humans. |
+| `skills/product-teardown/` | Reusable workflow for extracting features, strengths, tradeoffs, cohort trends, and validation plans. |
+| `tests/` | Offline tests and synthetic fixtures. |
+| `docs/` | Usage, provenance, and source handling details. |
+| `raw/` | Local ignored area for full captures you are authorized to possess; not a public mirror. |
+
+### Source coverage
+
+The initial public source manifest contains three independently reviewed W27 source links; this is not the full W27 or historical directory. Keep authorization records with any local source export and verify permission to redistribute before putting any source bytes in a public repository. [YC's terms](https://www.ycombinator.com/legal/) restrict scraping and copying without express authorization.
+
 ## Use it with an agent
 
-- **Collect:** `python tools/collect_yc.py plyxl --live` retrieves one public YC profile and emits JSON. See [CLI and offline fixtures](docs/yc-collection.md).
+- **Collect:** start with the public [W27 source manifest](sources/yc/W27/manifest.json). For materials you are authorized to collect, see [CLI and offline fixtures](docs/yc-collection.md).
 - **Analyze:** load [the portable Agent Skill](skills/product-teardown/SKILL.md) in your client or ask the agent to read it. Its method is source-independent; the YC CLI is one input adapter.
 - **Verify:** `python -m unittest discover -s tests -v`. Fixtures verify the parser and safety properties without network calls. Live fetching requires access to official YC pages.
 - **Keep findings:** source snapshots and generated indexes must not overwrite authored analyses or experiment results. Do not treat a company claim as an experiment result.
