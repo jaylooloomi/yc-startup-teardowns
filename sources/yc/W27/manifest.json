@@ -5,25 +5,91 @@
   "coverage": "selected-reviewed-sources",
   "full_cohort": false,
   "raw_pages_redistributed": false,
-  "reviewed_count": 3,
+  "reviewed_count": 6,
   "sources": [
     {
       "slug": "plyxl",
       "company": "Plyxl",
       "source_url": "https://www.ycombinator.com/companies/plyxl",
-      "artifact": "batches/W27/plyxl.md"
+      "artifact": "batches/W27/plyxl.md",
+      "batch": "W27",
+      "checked_on": "2026-12-17",
+      "website": "https://www.plyxl.com/",
+      "editorial_summary": "把小工廠的既有訂單流程做成客製營運軟體。",
+      "tags": [
+        "manufacturing",
+        "erp"
+      ]
     },
     {
       "slug": "operon",
       "company": "Operon",
       "source_url": "https://www.ycombinator.com/companies/operon/jobs",
-      "artifact": "batches/W27/operon.md"
+      "artifact": "batches/W27/operon.md",
+      "batch": "W27",
+      "checked_on": "2026-12-17",
+      "website": "https://operonsolutions.com/en",
+      "editorial_summary": "把工廠圖紙和工程文件整理成可查詢的設備關係。",
+      "tags": [
+        "manufacturing",
+        "industrial-data"
+      ]
     },
     {
       "slug": "agentweb",
       "company": "AgentWeb",
       "source_url": "https://www.ycombinator.com/companies/agentweb",
-      "artifact": "batches/W27/agentweb.md"
+      "artifact": "batches/W27/agentweb.md",
+      "batch": "W27",
+      "checked_on": "2026-12-17",
+      "website": "https://www.agentweb.us/",
+      "editorial_summary": "將網站上重複的操作整理成 Agent 可呼叫的動作。",
+      "tags": [
+        "agent-infra",
+        "developer-tools"
+      ]
+    },
+    {
+      "slug": "tesser",
+      "company": "Tesser",
+      "website": "https://tesser.sh/",
+      "editorial_summary": "提供可快速開關的雲端開發機，讓開發 Agent 跑測試、CI 或瀏覽器工作。",
+      "tags": [
+        "agent-infra",
+        "dev-environment"
+      ],
+      "source_url": "https://www.ycombinator.com/companies/tesser",
+      "checked_on": "2026-12-17",
+      "artifact": null,
+      "batch": "W27"
+    },
+    {
+      "slug": "sisyphus-labs",
+      "company": "Sisyphus Labs",
+      "website": null,
+      "editorial_summary": "開發名為 Dori 的通用 Agent；此筆只整理 YC 官方頁所列定位。",
+      "tags": [
+        "agent-infra"
+      ],
+      "source_url": "https://www.ycombinator.com/companies/sisyphus-labs",
+      "checked_on": "2026-12-17",
+      "artifact": null,
+      "batch": "W27"
+    },
+    {
+      "slug": "melso",
+      "company": "Melso",
+      "website": null,
+      "editorial_summary": "將記帳、報稅和薪資流程包成服務及 API，用專門的帳務引擎處理計算。",
+      "tags": [
+        "accounting",
+        "vertical-ai"
+      ],
+      "source_url": "https://www.ycombinator.com/companies/melso",
+      "checked_on": "2026-12-17",
+      "artifact": null,
+      "batch": "W27"
     }
-  ]
+  ],
+  "scope": "Y Combinator official company pages only"
 }
