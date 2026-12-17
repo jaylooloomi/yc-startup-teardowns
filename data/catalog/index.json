@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-14",
+  "scope": "previously indexed public YC directory records; not asserted complete or current",
+  "total": 6417,
+  "unassigned": 1,
+  "batches": [
+    {
+      "batch": "W27",
+      "name": "Winter 2027",
+      "year": 2027,
+      "count": 30,
+      "path": "W27.json"
+    },
+    {
+      "batch": "S27",
+      "name": "Summer 2027",
+      "year": 2027,
+      "count": 1,
+      "path": "S27.json"
+    },
+    {
+      "batch": "W26",
+      "name": "Winter 2026",
+      "year": 2026,
+      "count": 197,
+      "path": "W26.json"
+    },
+    {
+      "batch": "F26",
+      "name": "Fall 2026",
+      "year": 2026,
+      "count": 239,
+      "path": "F26.json"
+    },
+    {
+      "batch": "S26",
+      "name": "Summer 2026",
+      "year": 2026,
+      "count": 226,
+      "path": "S26.json"
+    },
+    {
+      "batch": "SP26",
+      "name": "Spring 2026",
+      "year": 2026,
+      "count": 192,
+      "path": "SP26.json"
+    },
+    {
+      "batch": "W25",
+      "name": "Winter 2025",
+      "year": 2025,
+      "count": 165,
+      "path": "W25.json"
+    },
+    {
+      "batch": "F25",
+      "name": "Fall 2025",
+      "year": 2025,
+      "count": 146,
+      "path": "F25.json"
+    },
+    {
+      "batch": "S25",
+      "name": "Summer 2025",
+      "year": 2025,
+      "count": 168,
+      "path": "S25.json"
+    },
+    {
+      "batch": "SP25",
+      "name": "Spring 2025",
+      "year": 2025,
+      "count": 143,
+      "path": "SP25.json"
+    },
+    {
+      "batch": "W24",
+      "name": "Winter 2024",
+      "year": 2024,
+      "count": 248,
+      "path": "W24.json"
+    },
+    {
+      "batch": "F24",
+      "name": "Fall 2024",
+      "year": 2024,
+      "count": 94,
+      "path": "F24.json"
+    },
+    {
+      "batch": "S24",
+      "name": "Summer 2024",
+      "year": 2024,
+      "count": 247,
+      "path": "S24.json"
+    },
+    {
+      "batch": "W23",
+      "name": "Winter 2023",
+      "year": 2023,
+      "count": 274,
+      "path": "W23.json"
+    },
+    {
+      "batch": "S23",
+      "name": "Summer 2023",
+      "year": 2023,
+      "count": 219,
+      "path": "S23.json"
+    },
+    {
+      "batch": "W22",
+      "name": "Winter 2022",
+      "year": 2022,
+      "count": 397,
+      "path": "W22.json"
+    },
+    {
+      "batch": "S22",
+      "name": "Summer 2022",
+      "year": 2022,
+      "count": 233,
+      "path": "S22.json"
+    },
+    {
+      "batch": "W21",
+      "name": "Winter 2021",
+      "year": 2021,
+      "count": 334,
+      "path": "W21.json"
+    },
+    {
+      "batch": "S21",
+      "name": "Summer 2021",
+      "year": 2021,
+      "count": 390,
+      "path": "S21.json"
+    },
+    {
+      "batch": "W20",
+      "name": "Winter 2020",
+      "year": 2020,
+      "count": 229,
+      "path": "W20.json"
+    },
+    {
+      "batch": "S20",
+      "name": "Summer 2020",
+      "year": 2020,
+      "count": 209,
+      "path": "S20.json"
+    },
+    {
+      "batch": "W19",
+      "name": "Winter 2019",
+      "year": 2019,
+      "count": 194,
+      "path": "W19.json"
+    },
+    {
+      "batch": "S19",
+      "name": "Summer 2019",
+      "year": 2019,
+      "count": 174,
+      "path": "S19.json"
+    },
+    {
+      "batch": "W18",
+      "name": "Winter 2018",
+      "year": 2018,
+      "count": 146,
+      "path": "W18.json"
+    },
+    {
+      "batch": "S18",
+      "name": "Summer 2018",
+      "year": 2018,
+      "count": 131,
+      "path": "S18.json"
+    },
+    {
+      "batch": "W17",
+      "name": "Winter 2017",
+      "year": 2017,
+      "count": 116,
+      "path": "W17.json"
+    },
+    {
+      "batch": "S17",
+      "name": "Summer 2017",
+      "year": 2017,
+      "count": 125,
+      "path": "S17.json"
+    },
+    {
+      "batch": "W16",
+      "name": "Winter 2016",
+      "year": 2016,
+      "count": 122,
+      "path": "W16.json"
+    },
+    {
+      "batch": "S16",
+      "name": "Summer 2016",
+      "year": 2016,
+      "count": 102,
+      "path": "S16.json"
+    },
+    {
+      "batch": "W15",
+      "name": "Winter 2015",
+      "year": 2015,
+      "count": 110,
+      "path": "W15.json"
+    },
+    {
+      "batch": "S15",
+      "name": "Summer 2015",
+      "year": 2015,
+      "count": 104,
+      "path": "S15.json"
+    },
+    {
+      "batch": "W14",
+      "name": "Winter 2014",
+      "year": 2014,
+      "count": 74,
+      "path": "W14.json"
+    },
+    {
+      "batch": "S14",
+      "name": "Summer 2014",
+      "year": 2014,
+      "count": 78,
+      "path": "S14.json"
+    },
+    {
+      "batch": "W13",
+      "name": "Winter 2013",
+      "year": 2013,
+      "count": 47,
+      "path": "W13.json"
+    },
+    {
+      "batch": "S13",
+      "name": "Summer 2013",
+      "year": 2013,
+      "count": 52,
+      "path": "S13.json"
+    },
+    {
+      "batch": "W12",
+      "name": "Winter 2012",
+      "year": 2012,
+      "count": 66,
+      "path": "W12.json"
+    },
+    {
+      "batch": "S12",
+      "name": "Summer 2012",
+      "year": 2012,
+      "count": 83,
+      "path": "S12.json"
+    },
+    {
+      "batch": "W11",
+      "name": "Winter 2011",
+      "year": 2011,
+      "count": 45,
+      "path": "W11.json"
+    },
+    {
+      "batch": "S11",
+      "name": "Summer 2011",
+      "year": 2011,
+      "count": 60,
+      "path": "S11.json"
+    },
+    {
+      "batch": "W10",
+      "name": "Winter 2010",
+      "year": 2010,
+      "count": 27,
+      "path": "W10.json"
+    },
+    {
+      "batch": "S10",
+      "name": "Summer 2010",
+      "year": 2010,
+      "count": 36,
+      "path": "S10.json"
+    },
+    {
+      "batch": "W09",
+      "name": "Winter 2009",
+      "year": 2009,
+      "count": 16,
+      "path": "W09.json"
+    },
+    {
+      "batch": "S09",
+      "name": "Summer 2009",
+      "year": 2009,
+      "count": 26,
+      "path": "S09.json"
+    },
+    {
+      "batch": "W08",
+      "name": "Winter 2008",
+      "year": 2008,
+      "count": 21,
+      "path": "W08.json"
+    },
+    {
+      "batch": "S08",
+      "name": "Summer 2008",
+      "year": 2008,
+      "count": 22,
+      "path": "S08.json"
+    },
+    {
+      "batch": "W07",
+      "name": "Winter 2007",
+      "year": 2007,
+      "count": 14,
+      "path": "W07.json"
+    },
+    {
+      "batch": "S07",
+      "name": "Summer 2007",
+      "year": 2007,
+      "count": 19,
+      "path": "S07.json"
+    },
+    {
+      "batch": "W06",
+      "name": "Winter 2006",
+      "year": 2006,
+      "count": 7,
+      "path": "W06.json"
+    },
+    {
+      "batch": "S06",
+      "name": "Summer 2006",
+      "year": 2006,
+      "count": 10,
+      "path": "S06.json"
+    },
+    {
+      "batch": "S05",
+      "name": "Summer 2005",
+      "year": 2005,
+      "count": 8,
+      "path": "S05.json"
+    }
+  ]
+}

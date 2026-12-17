@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "batch": "W11",
+  "official_batch_name": "Winter 2011",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 45,
+  "sources": [
+    {
+      "slug": "acunote",
+      "company": "Acunote",
+      "source_url": "https://www.ycombinator.com/companies/acunote"
+    },
+    {
+      "slug": "appharbor",
+      "company": "AppHarbor",
+      "source_url": "https://www.ycombinator.com/companies/appharbor"
+    },
+    {
+      "slug": "apportable",
+      "company": "Apportable",
+      "source_url": "https://www.ycombinator.com/companies/apportable"
+    },
+    {
+      "slug": "assembled",
+      "company": "Assembled",
+      "source_url": "https://www.ycombinator.com/companies/assembled"
+    },
+    {
+      "slug": "balanced",
+      "company": "Balanced",
+      "source_url": "https://www.ycombinator.com/companies/balanced"
+    },
+    {
+      "slug": "beetailer",
+      "company": "Beetailer",
+      "source_url": "https://www.ycombinator.com/companies/beetailer"
+    },
+    {
+      "slug": "close",
+      "company": "Close",
+      "source_url": "https://www.ycombinator.com/companies/close"
+    },
+    {
+      "slug": "comprehend",
+      "company": "Comprehend",
+      "source_url": "https://www.ycombinator.com/companies/comprehend"
+    },
+    {
+      "slug": "convore",
+      "company": "Convore",
+      "source_url": "https://www.ycombinator.com/companies/convore"
+    },
+    {
+      "slug": "custora",
+      "company": "Custora",
+      "source_url": "https://www.ycombinator.com/companies/custora"
+    },
+    {
+      "slug": "drchrono",
+      "company": "DrChrono",
+      "source_url": "https://www.ycombinator.com/companies/drchrono"
+    },
+    {
+      "slug": "earbits",
+      "company": "Earbits",
+      "source_url": "https://www.ycombinator.com/companies/earbits"
+    },
+    {
+      "slug": "fitfu",
+      "company": "FitFu",
+      "source_url": "https://www.ycombinator.com/companies/fitfu"
+    },
+    {
+      "slug": "fivestars",
+      "company": "Fivestars",
+      "source_url": "https://www.ycombinator.com/companies/fivestars"
+    },
+    {
+      "slug": "flotype",
+      "company": "Flotype",
+      "source_url": "https://www.ycombinator.com/companies/flotype"
+    },
+    {
+      "slug": "goat-group",
+      "company": "GOAT Group",
+      "source_url": "https://www.ycombinator.com/companies/goat-group"
+    },
+    {
+      "slug": "hellosign",
+      "company": "HelloSign",
+      "source_url": "https://www.ycombinator.com/companies/hellosign"
+    },
+    {
+      "slug": "hotspots",
+      "company": "Hotspots",
+      "source_url": "https://www.ycombinator.com/companies/hotspots"
+    },
+    {
+      "slug": "humble-bundle",
+      "company": "Humble Bundle",
+      "source_url": "https://www.ycombinator.com/companies/humble-bundle"
+    },
+    {
+      "slug": "hyperink",
+      "company": "Hyperink",
+      "source_url": "https://www.ycombinator.com/companies/hyperink"
+    },
+    {
+      "slug": "inporia",
+      "company": "Inporia",
+      "source_url": "https://www.ycombinator.com/companies/inporia"
+    },
+    {
+      "slug": "insight-data-science",
+      "company": "Insight Data Science",
+      "source_url": "https://www.ycombinator.com/companies/insight-data-science"
+    },
+    {
+      "slug": "instapainting",
+      "company": "Instapainting",
+      "source_url": "https://www.ycombinator.com/companies/instapainting"
+    },
+    {
+      "slug": "lanyrd",
+      "company": "Lanyrd",
+      "source_url": "https://www.ycombinator.com/companies/lanyrd"
+    },
+    {
+      "slug": "mailgun",
+      "company": "Mailgun",
+      "source_url": "https://www.ycombinator.com/companies/mailgun"
+    },
+    {
+      "slug": "mino-games",
+      "company": "Mino Games",
+      "source_url": "https://www.ycombinator.com/companies/mino-games"
+    },
+    {
+      "slug": "orderahead",
+      "company": "OrderAhead",
+      "source_url": "https://www.ycombinator.com/companies/orderahead"
+    },
+    {
+      "slug": "pebble",
+      "company": "Pebble",
+      "source_url": "https://www.ycombinator.com/companies/pebble"
+    },
+    {
+      "slug": "sendoid",
+      "company": "Sendoid",
+      "source_url": "https://www.ycombinator.com/companies/sendoid"
+    },
+    {
+      "slug": "siasto",
+      "company": "Siasto",
+      "source_url": "https://www.ycombinator.com/companies/siasto"
+    },
+    {
+      "slug": "simplylisted",
+      "company": "SimplyListed",
+      "source_url": "https://www.ycombinator.com/companies/simplylisted"
+    },
+    {
+      "slug": "singlestore",
+      "company": "SingleStore",
+      "source_url": "https://www.ycombinator.com/companies/singlestore"
+    },
+    {
+      "slug": "storyworth",
+      "company": "Storyworth",
+      "source_url": "https://www.ycombinator.com/companies/storyworth"
+    },
+    {
+      "slug": "talkable",
+      "company": "Talkable",
+      "source_url": "https://www.ycombinator.com/companies/talkable"
+    },
+    {
+      "slug": "talkbin",
+      "company": "TalkBin",
+      "source_url": "https://www.ycombinator.com/companies/talkbin"
+    },
+    {
+      "slug": "tellfi",
+      "company": "TellFi",
+      "source_url": "https://www.ycombinator.com/companies/tellfi"
+    },
+    {
+      "slug": "tremendous",
+      "company": "Tremendous",
+      "source_url": "https://www.ycombinator.com/companies/tremendous"
+    },
+    {
+      "slug": "trustegg",
+      "company": "TrustEgg",
+      "source_url": "https://www.ycombinator.com/companies/trustegg"
+    },
+    {
+      "slug": "tumult",
+      "company": "Tumult",
+      "source_url": "https://www.ycombinator.com/companies/tumult"
+    },
+    {
+      "slug": "tutorspree",
+      "company": "Tutorspree",
+      "source_url": "https://www.ycombinator.com/companies/tutorspree"
+    },
+    {
+      "slug": "upverter",
+      "company": "Upverter",
+      "source_url": "https://www.ycombinator.com/companies/upverter"
+    },
+    {
+      "slug": "userfox",
+      "company": "Userfox",
+      "source_url": "https://www.ycombinator.com/companies/userfox"
+    },
+    {
+      "slug": "venuetastic",
+      "company": "Venuetastic",
+      "source_url": "https://www.ycombinator.com/companies/venuetastic"
+    },
+    {
+      "slug": "you-got-listings-inc",
+      "company": "You Got Listings",
+      "source_url": "https://www.ycombinator.com/companies/you-got-listings-inc"
+    },
+    {
+      "slug": "zerocater",
+      "company": "Zerocater",
+      "source_url": "https://www.ycombinator.com/companies/zerocater"
+    }
+  ]
+}

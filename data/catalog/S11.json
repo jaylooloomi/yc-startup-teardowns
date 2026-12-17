@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "batch": "S11",
+  "official_batch_name": "Summer 2011",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 60,
+  "sources": [
+    {
+      "slug": "agilemd",
+      "company": "AgileMD",
+      "source_url": "https://www.ycombinator.com/companies/agilemd"
+    },
+    {
+      "slug": "aisle50",
+      "company": "Aisle50",
+      "source_url": "https://www.ycombinator.com/companies/aisle50"
+    },
+    {
+      "slug": "apollo",
+      "company": "Apollo",
+      "source_url": "https://www.ycombinator.com/companies/apollo"
+    },
+    {
+      "slug": "automatic",
+      "company": "Automatic",
+      "source_url": "https://www.ycombinator.com/companies/automatic"
+    },
+    {
+      "slug": "caviar",
+      "company": "Caviar",
+      "source_url": "https://www.ycombinator.com/companies/caviar"
+    },
+    {
+      "slug": "citus-data",
+      "company": "Citus Data",
+      "source_url": "https://www.ycombinator.com/companies/citus-data"
+    },
+    {
+      "slug": "clerky",
+      "company": "Clerky",
+      "source_url": "https://www.ycombinator.com/companies/clerky"
+    },
+    {
+      "slug": "clutch",
+      "company": "Clutch",
+      "source_url": "https://www.ycombinator.com/companies/clutch"
+    },
+    {
+      "slug": "codecademy",
+      "company": "Codecademy",
+      "source_url": "https://www.ycombinator.com/companies/codecademy"
+    },
+    {
+      "slug": "compose",
+      "company": "Compose",
+      "source_url": "https://www.ycombinator.com/companies/compose"
+    },
+    {
+      "slug": "cryptoseal",
+      "company": "Cryptoseal",
+      "source_url": "https://www.ycombinator.com/companies/cryptoseal"
+    },
+    {
+      "slug": "debteye",
+      "company": "Debteye",
+      "source_url": "https://www.ycombinator.com/companies/debteye"
+    },
+    {
+      "slug": "draft",
+      "company": "Draft",
+      "source_url": "https://www.ycombinator.com/companies/draft"
+    },
+    {
+      "slug": "dubjoy",
+      "company": "Dubjoy",
+      "source_url": "https://www.ycombinator.com/companies/dubjoy"
+    },
+    {
+      "slug": "embark",
+      "company": "Embark",
+      "source_url": "https://www.ycombinator.com/companies/embark"
+    },
+    {
+      "slug": "everyme",
+      "company": "Everyme",
+      "source_url": "https://www.ycombinator.com/companies/everyme"
+    },
+    {
+      "slug": "firebase",
+      "company": "Firebase",
+      "source_url": "https://www.ycombinator.com/companies/firebase"
+    },
+    {
+      "slug": "fobo",
+      "company": "Fobo",
+      "source_url": "https://www.ycombinator.com/companies/fobo"
+    },
+    {
+      "slug": "freshplum",
+      "company": "Freshplum",
+      "source_url": "https://www.ycombinator.com/companies/freshplum"
+    },
+    {
+      "slug": "genius",
+      "company": "Genius",
+      "source_url": "https://www.ycombinator.com/companies/genius"
+    },
+    {
+      "slug": "glassmap",
+      "company": "GlassMap",
+      "source_url": "https://www.ycombinator.com/companies/glassmap"
+    },
+    {
+      "slug": "gocardless",
+      "company": "GoCardless",
+      "source_url": "https://www.ycombinator.com/companies/gocardless"
+    },
+    {
+      "slug": "hackerrank",
+      "company": "HackerRank",
+      "source_url": "https://www.ycombinator.com/companies/hackerrank"
+    },
+    {
+      "slug": "hungry-labs",
+      "company": "Hungry Labs",
+      "source_url": "https://www.ycombinator.com/companies/hungry-labs"
+    },
+    {
+      "slug": "imgix",
+      "company": "Imgix",
+      "source_url": "https://www.ycombinator.com/companies/imgix"
+    },
+    {
+      "slug": "interstate",
+      "company": "Interstate",
+      "source_url": "https://www.ycombinator.com/companies/interstate"
+    },
+    {
+      "slug": "kicksend",
+      "company": "Kicksend",
+      "source_url": "https://www.ycombinator.com/companies/kicksend"
+    },
+    {
+      "slug": "launchpad-toys",
+      "company": "Launchpad Toys",
+      "source_url": "https://www.ycombinator.com/companies/launchpad-toys"
+    },
+    {
+      "slug": "leadgenius",
+      "company": "LeadGenius",
+      "source_url": "https://www.ycombinator.com/companies/leadgenius"
+    },
+    {
+      "slug": "leaky",
+      "company": "Leaky",
+      "source_url": "https://www.ycombinator.com/companies/leaky"
+    },
+    {
+      "slug": "marketbrief",
+      "company": "MarketBrief",
+      "source_url": "https://www.ycombinator.com/companies/marketbrief"
+    },
+    {
+      "slug": "mixrank",
+      "company": "MixRank",
+      "source_url": "https://www.ycombinator.com/companies/mixrank"
+    },
+    {
+      "slug": "onesignal",
+      "company": "OneSignal",
+      "source_url": "https://www.ycombinator.com/companies/onesignal"
+    },
+    {
+      "slug": "opez",
+      "company": "Opez",
+      "source_url": "https://www.ycombinator.com/companies/opez"
+    },
+    {
+      "slug": "pagelever",
+      "company": "Pagelever",
+      "source_url": "https://www.ycombinator.com/companies/pagelever"
+    },
+    {
+      "slug": "parse",
+      "company": "Parse",
+      "source_url": "https://www.ycombinator.com/companies/parse"
+    },
+    {
+      "slug": "paydragon",
+      "company": "PayDragon",
+      "source_url": "https://www.ycombinator.com/companies/paydragon"
+    },
+    {
+      "slug": "perfect-audience",
+      "company": "Perfect Audience",
+      "source_url": "https://www.ycombinator.com/companies/perfect-audience"
+    },
+    {
+      "slug": "phonesys",
+      "company": "PhoneSys",
+      "source_url": "https://www.ycombinator.com/companies/phonesys"
+    },
+    {
+      "slug": "picplum",
+      "company": "Picplum",
+      "source_url": "https://www.ycombinator.com/companies/picplum"
+    },
+    {
+      "slug": "proxino",
+      "company": "Proxino",
+      "source_url": "https://www.ycombinator.com/companies/proxino"
+    },
+    {
+      "slug": "quad",
+      "company": "Quad",
+      "source_url": "https://www.ycombinator.com/companies/quad"
+    },
+    {
+      "slug": "quartzy",
+      "company": "Quartzy",
+      "source_url": "https://www.ycombinator.com/companies/quartzy"
+    },
+    {
+      "slug": "realm",
+      "company": "Realm",
+      "source_url": "https://www.ycombinator.com/companies/realm"
+    },
+    {
+      "slug": "rentobo",
+      "company": "Rentobo",
+      "source_url": "https://www.ycombinator.com/companies/rentobo"
+    },
+    {
+      "slug": "ridejoy",
+      "company": "Ridejoy",
+      "source_url": "https://www.ycombinator.com/companies/ridejoy"
+    },
+    {
+      "slug": "science-exchange",
+      "company": "Science Exchange",
+      "source_url": "https://www.ycombinator.com/companies/science-exchange"
+    },
+    {
+      "slug": "segment",
+      "company": "Segment",
+      "source_url": "https://www.ycombinator.com/companies/segment"
+    },
+    {
+      "slug": "sift",
+      "company": "Sift",
+      "source_url": "https://www.ycombinator.com/companies/sift"
+    },
+    {
+      "slug": "snapjoy",
+      "company": "Snapjoy",
+      "source_url": "https://www.ycombinator.com/companies/snapjoy"
+    },
+    {
+      "slug": "streak",
+      "company": "Streak",
+      "source_url": "https://www.ycombinator.com/companies/streak"
+    },
+    {
+      "slug": "stypi",
+      "company": "Stypi",
+      "source_url": "https://www.ycombinator.com/companies/stypi"
+    },
+    {
+      "slug": "tapengage",
+      "company": "TapEngage",
+      "source_url": "https://www.ycombinator.com/companies/tapengage"
+    },
+    {
+      "slug": "vapor",
+      "company": "Vapor",
+      "source_url": "https://www.ycombinator.com/companies/vapor"
+    },
+    {
+      "slug": "verbling",
+      "company": "Verbling",
+      "source_url": "https://www.ycombinator.com/companies/verbling"
+    },
+    {
+      "slug": "videopixie",
+      "company": "Videopixie",
+      "source_url": "https://www.ycombinator.com/companies/videopixie"
+    },
+    {
+      "slug": "vidyard",
+      "company": "Vidyard",
+      "source_url": "https://www.ycombinator.com/companies/vidyard"
+    },
+    {
+      "slug": "zenbox",
+      "company": "Zenbox",
+      "source_url": "https://www.ycombinator.com/companies/zenbox"
+    },
+    {
+      "slug": "zeus",
+      "company": "Zeus",
+      "source_url": "https://www.ycombinator.com/companies/zeus"
+    },
+    {
+      "slug": "zigfu",
+      "company": "Zigfu",
+      "source_url": "https://www.ycombinator.com/companies/zigfu"
+    }
+  ]
+}

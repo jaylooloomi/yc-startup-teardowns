@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "batch": "W09",
+  "official_batch_name": "Winter 2009",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 16,
+  "sources": [
+    {
+      "slug": "airbnb",
+      "company": "Airbnb",
+      "source_url": "https://www.ycombinator.com/companies/airbnb"
+    },
+    {
+      "slug": "cloudkick",
+      "company": "Cloudkick",
+      "source_url": "https://www.ycombinator.com/companies/cloudkick"
+    },
+    {
+      "slug": "divvyshot",
+      "company": "Divvyshot",
+      "source_url": "https://www.ycombinator.com/companies/divvyshot"
+    },
+    {
+      "slug": "echodio",
+      "company": "Echodio",
+      "source_url": "https://www.ycombinator.com/companies/echodio"
+    },
+    {
+      "slug": "foodoro",
+      "company": "Foodoro",
+      "source_url": "https://www.ycombinator.com/companies/foodoro"
+    },
+    {
+      "slug": "heyzap",
+      "company": "Heyzap",
+      "source_url": "https://www.ycombinator.com/companies/heyzap"
+    },
+    {
+      "slug": "nambii",
+      "company": "Nambii",
+      "source_url": "https://www.ycombinator.com/companies/nambii"
+    },
+    {
+      "slug": "petasales",
+      "company": "PetaSales",
+      "source_url": "https://www.ycombinator.com/companies/petasales"
+    },
+    {
+      "slug": "picurio",
+      "company": "Picurio",
+      "source_url": "https://www.ycombinator.com/companies/picurio"
+    },
+    {
+      "slug": "recurious",
+      "company": "Recurious",
+      "source_url": "https://www.ycombinator.com/companies/recurious"
+    },
+    {
+      "slug": "remail",
+      "company": "reMail",
+      "source_url": "https://www.ycombinator.com/companies/remail"
+    },
+    {
+      "slug": "skysheet",
+      "company": "Skysheet",
+      "source_url": "https://www.ycombinator.com/companies/skysheet"
+    },
+    {
+      "slug": "spaces-life",
+      "company": "Spaces Life",
+      "source_url": "https://www.ycombinator.com/companies/spaces-life"
+    },
+    {
+      "slug": "volantio",
+      "company": "Volantio",
+      "source_url": "https://www.ycombinator.com/companies/volantio"
+    },
+    {
+      "slug": "voxli",
+      "company": "Voxli",
+      "source_url": "https://www.ycombinator.com/companies/voxli"
+    },
+    {
+      "slug": "wattvision",
+      "company": "Wattvision",
+      "source_url": "https://www.ycombinator.com/companies/wattvision"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "batch": "W27",
+  "official_batch_name": "Winter 2027",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 30,
+  "sources": [
+    {
+      "slug": "agentweb",
+      "company": "AgentWeb",
+      "source_url": "https://www.ycombinator.com/companies/agentweb"
+    },
+    {
+      "slug": "asterline",
+      "company": "Asterline",
+      "source_url": "https://www.ycombinator.com/companies/asterline"
+    },
+    {
+      "slug": "before-health",
+      "company": "Before Health",
+      "source_url": "https://www.ycombinator.com/companies/before-health"
+    },
+    {
+      "slug": "care-gp",
+      "company": "Care GP",
+      "source_url": "https://www.ycombinator.com/companies/care-gp"
+    },
+    {
+      "slug": "colony",
+      "company": "Colony",
+      "source_url": "https://www.ycombinator.com/companies/colony"
+    },
+    {
+      "slug": "datanode",
+      "company": "DataNode",
+      "source_url": "https://www.ycombinator.com/companies/datanode"
+    },
+    {
+      "slug": "fluid",
+      "company": "Fluid",
+      "source_url": "https://www.ycombinator.com/companies/fluid"
+    },
+    {
+      "slug": "godpack",
+      "company": "Godpack",
+      "source_url": "https://www.ycombinator.com/companies/godpack"
+    },
+    {
+      "slug": "hiro-industries",
+      "company": "HIRO Industries",
+      "source_url": "https://www.ycombinator.com/companies/hiro-industries"
+    },
+    {
+      "slug": "infinilearn",
+      "company": "Infinilearn",
+      "source_url": "https://www.ycombinator.com/companies/infinilearn"
+    },
+    {
+      "slug": "jog",
+      "company": "Jog",
+      "source_url": "https://www.ycombinator.com/companies/jog"
+    },
+    {
+      "slug": "linklane",
+      "company": "LinkLane",
+      "source_url": "https://www.ycombinator.com/companies/linklane"
+    },
+    {
+      "slug": "lucebox",
+      "company": "Lucebox",
+      "source_url": "https://www.ycombinator.com/companies/lucebox"
+    },
+    {
+      "slug": "luminary",
+      "company": "Luminary",
+      "source_url": "https://www.ycombinator.com/companies/luminary"
+    },
+    {
+      "slug": "melso",
+      "company": "Melso",
+      "source_url": "https://www.ycombinator.com/companies/melso"
+    },
+    {
+      "slug": "nuum-robotics",
+      "company": "Nuum Robotics",
+      "source_url": "https://www.ycombinator.com/companies/nuum-robotics"
+    },
+    {
+      "slug": "operon",
+      "company": "Operon",
+      "source_url": "https://www.ycombinator.com/companies/operon"
+    },
+    {
+      "slug": "opsis",
+      "company": "Opsis",
+      "source_url": "https://www.ycombinator.com/companies/opsis"
+    },
+    {
+      "slug": "plyxl",
+      "company": "Plyxl",
+      "source_url": "https://www.ycombinator.com/companies/plyxl"
+    },
+    {
+      "slug": "protoflow-ai",
+      "company": "ProtoFlow AI",
+      "source_url": "https://www.ycombinator.com/companies/protoflow-ai"
+    },
+    {
+      "slug": "render",
+      "company": "Render",
+      "source_url": "https://www.ycombinator.com/companies/render"
+    },
+    {
+      "slug": "risklytics",
+      "company": "Risklytics",
+      "source_url": "https://www.ycombinator.com/companies/risklytics"
+    },
+    {
+      "slug": "rook-space",
+      "company": "Rook Space",
+      "source_url": "https://www.ycombinator.com/companies/rook-space"
+    },
+    {
+      "slug": "rote",
+      "company": "Rote",
+      "source_url": "https://www.ycombinator.com/companies/rote"
+    },
+    {
+      "slug": "sculpta",
+      "company": "Sculpta",
+      "source_url": "https://www.ycombinator.com/companies/sculpta"
+    },
+    {
+      "slug": "sisyphus-labs",
+      "company": "Sisyphus Labs",
+      "source_url": "https://www.ycombinator.com/companies/sisyphus-labs"
+    },
+    {
+      "slug": "spita-labs",
+      "company": "SPITA Labs",
+      "source_url": "https://www.ycombinator.com/companies/spita-labs"
+    },
+    {
+      "slug": "tesser",
+      "company": "Tesser",
+      "source_url": "https://www.ycombinator.com/companies/tesser"
+    },
+    {
+      "slug": "vibe-robotics",
+      "company": "Vibe Robotics",
+      "source_url": "https://www.ycombinator.com/companies/vibe-robotics"
+    },
+    {
+      "slug": "xulux",
+      "company": "Xulux",
+      "source_url": "https://www.ycombinator.com/companies/xulux"
+    }
+  ]
+}

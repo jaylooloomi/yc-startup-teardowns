@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "batch": "S16",
+  "official_batch_name": "Summer 2016",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 102,
+  "sources": [
+    {
+      "slug": "abundance-labs",
+      "company": "Abundance Labs",
+      "source_url": "https://www.ycombinator.com/companies/abundance-labs"
+    },
+    {
+      "slug": "airfordable",
+      "company": "Airfordable",
+      "source_url": "https://www.ycombinator.com/companies/airfordable"
+    },
+    {
+      "slug": "airo-health",
+      "company": "Airo Health",
+      "source_url": "https://www.ycombinator.com/companies/airo-health"
+    },
+    {
+      "slug": "apolloshield",
+      "company": "ApolloShield",
+      "source_url": "https://www.ycombinator.com/companies/apolloshield"
+    },
+    {
+      "slug": "athelas",
+      "company": "Athelas",
+      "source_url": "https://www.ycombinator.com/companies/athelas"
+    },
+    {
+      "slug": "bird",
+      "company": "Bird",
+      "source_url": "https://www.ycombinator.com/companies/bird"
+    },
+    {
+      "slug": "bulldozair",
+      "company": "Bulldozair",
+      "source_url": "https://www.ycombinator.com/companies/bulldozair"
+    },
+    {
+      "slug": "burrow",
+      "company": "Burrow",
+      "source_url": "https://www.ycombinator.com/companies/burrow"
+    },
+    {
+      "slug": "carerev",
+      "company": "CareRev",
+      "source_url": "https://www.ycombinator.com/companies/carerev"
+    },
+    {
+      "slug": "circa",
+      "company": "Circa",
+      "source_url": "https://www.ycombinator.com/companies/circa"
+    },
+    {
+      "slug": "clip-health",
+      "company": "Clip Health",
+      "source_url": "https://www.ycombinator.com/companies/clip-health"
+    },
+    {
+      "slug": "cointent",
+      "company": "CoinTent",
+      "source_url": "https://www.ycombinator.com/companies/cointent"
+    },
+    {
+      "slug": "coub",
+      "company": "Coub",
+      "source_url": "https://www.ycombinator.com/companies/coub"
+    },
+    {
+      "slug": "crowdai",
+      "company": "CrowdAI",
+      "source_url": "https://www.ycombinator.com/companies/crowdai"
+    },
+    {
+      "slug": "curtsy",
+      "company": "Curtsy",
+      "source_url": "https://www.ycombinator.com/companies/curtsy"
+    },
+    {
+      "slug": "drivezy",
+      "company": "Drivezy",
+      "source_url": "https://www.ycombinator.com/companies/drivezy"
+    },
+    {
+      "slug": "elemeno-health",
+      "company": "Elemeno Health",
+      "source_url": "https://www.ycombinator.com/companies/elemeno-health"
+    },
+    {
+      "slug": "emote",
+      "company": "Emote",
+      "source_url": "https://www.ycombinator.com/companies/emote"
+    },
+    {
+      "slug": "expo",
+      "company": "Expo",
+      "source_url": "https://www.ycombinator.com/companies/expo"
+    },
+    {
+      "slug": "fabric",
+      "company": "Fabric",
+      "source_url": "https://www.ycombinator.com/companies/fabric"
+    },
+    {
+      "slug": "farmstead",
+      "company": "Farmstead",
+      "source_url": "https://www.ycombinator.com/companies/farmstead"
+    },
+    {
+      "slug": "flutterwave",
+      "company": "Flutterwave",
+      "source_url": "https://www.ycombinator.com/companies/flutterwave"
+    },
+    {
+      "slug": "garten",
+      "company": "garten",
+      "source_url": "https://www.ycombinator.com/companies/garten"
+    },
+    {
+      "slug": "gogograndparent",
+      "company": "GoGoGrandparent",
+      "source_url": "https://www.ycombinator.com/companies/gogograndparent"
+    },
+    {
+      "slug": "gtrack-technologies",
+      "company": "GTRACK Technologies",
+      "source_url": "https://www.ycombinator.com/companies/gtrack-technologies"
+    },
+    {
+      "slug": "haywheel",
+      "company": "Haywheel",
+      "source_url": "https://www.ycombinator.com/companies/haywheel"
+    },
+    {
+      "slug": "hellobill",
+      "company": "Hellobill",
+      "source_url": "https://www.ycombinator.com/companies/hellobill"
+    },
+    {
+      "slug": "hioperator",
+      "company": "HiOperator",
+      "source_url": "https://www.ycombinator.com/companies/hioperator"
+    },
+    {
+      "slug": "hush",
+      "company": "Hush",
+      "source_url": "https://www.ycombinator.com/companies/hush"
+    },
+    {
+      "slug": "innov8",
+      "company": "Innov8",
+      "source_url": "https://www.ycombinator.com/companies/innov8"
+    },
+    {
+      "slug": "instrumentl",
+      "company": "Instrumentl",
+      "source_url": "https://www.ycombinator.com/companies/instrumentl"
+    },
+    {
+      "slug": "iris-automation",
+      "company": "Iris Automation",
+      "source_url": "https://www.ycombinator.com/companies/iris-automation"
+    },
+    {
+      "slug": "joy",
+      "company": "Joy",
+      "source_url": "https://www.ycombinator.com/companies/joy"
+    },
+    {
+      "slug": "jumpcut",
+      "company": "Jumpcut",
+      "source_url": "https://www.ycombinator.com/companies/jumpcut"
+    },
+    {
+      "slug": "kenota",
+      "company": "Kenota (formerly ExVivo Labs)",
+      "source_url": "https://www.ycombinator.com/companies/kenota"
+    },
+    {
+      "slug": "legalist",
+      "company": "Legalist",
+      "source_url": "https://www.ycombinator.com/companies/legalist"
+    },
+    {
+      "slug": "lendsnap",
+      "company": "Lendsnap",
+      "source_url": "https://www.ycombinator.com/companies/lendsnap"
+    },
+    {
+      "slug": "livement",
+      "company": "Livement",
+      "source_url": "https://www.ycombinator.com/companies/livement"
+    },
+    {
+      "slug": "looklive",
+      "company": "Looklive",
+      "source_url": "https://www.ycombinator.com/companies/looklive"
+    },
+    {
+      "slug": "meesho",
+      "company": "Meesho",
+      "source_url": "https://www.ycombinator.com/companies/meesho"
+    },
+    {
+      "slug": "metapacket",
+      "company": "Metapacket",
+      "source_url": "https://www.ycombinator.com/companies/metapacket"
+    },
+    {
+      "slug": "mindori",
+      "company": "Mindori",
+      "source_url": "https://www.ycombinator.com/companies/mindori"
+    },
+    {
+      "slug": "miso",
+      "company": "Miso",
+      "source_url": "https://www.ycombinator.com/companies/miso"
+    },
+    {
+      "slug": "mosaix-ai",
+      "company": "Mosaix.ai",
+      "source_url": "https://www.ycombinator.com/companies/mosaix-ai"
+    },
+    {
+      "slug": "multiply-labs",
+      "company": "Multiply Labs",
+      "source_url": "https://www.ycombinator.com/companies/multiply-labs"
+    },
+    {
+      "slug": "neowize",
+      "company": "NeoWize",
+      "source_url": "https://www.ycombinator.com/companies/neowize"
+    },
+    {
+      "slug": "new-incentives",
+      "company": "New Incentives",
+      "source_url": "https://www.ycombinator.com/companies/new-incentives"
+    },
+    {
+      "slug": "nova-credit",
+      "company": "Nova Credit",
+      "source_url": "https://www.ycombinator.com/companies/nova-credit"
+    },
+    {
+      "slug": "nucypher-aka-threshold-network",
+      "company": "NuCypher (aka Threshold Network)",
+      "source_url": "https://www.ycombinator.com/companies/nucypher-aka-threshold-network"
+    },
+    {
+      "slug": "omg-digital",
+      "company": "OMG Digital",
+      "source_url": "https://www.ycombinator.com/companies/omg-digital"
+    },
+    {
+      "slug": "onechronos",
+      "company": "OneChronos",
+      "source_url": "https://www.ycombinator.com/companies/onechronos"
+    },
+    {
+      "slug": "opsolutely",
+      "company": "Opsolutely",
+      "source_url": "https://www.ycombinator.com/companies/opsolutely"
+    },
+    {
+      "slug": "patientbank",
+      "company": "PatientBank",
+      "source_url": "https://www.ycombinator.com/companies/patientbank"
+    },
+    {
+      "slug": "people-ai",
+      "company": "People.ai",
+      "source_url": "https://www.ycombinator.com/companies/people-ai"
+    },
+    {
+      "slug": "polymail",
+      "company": "Polymail",
+      "source_url": "https://www.ycombinator.com/companies/polymail"
+    },
+    {
+      "slug": "prime-lightworks",
+      "company": "Prime Lightworks",
+      "source_url": "https://www.ycombinator.com/companies/prime-lightworks"
+    },
+    {
+      "slug": "proxy",
+      "company": "Proxy",
+      "source_url": "https://www.ycombinator.com/companies/proxy"
+    },
+    {
+      "slug": "pursuit",
+      "company": "Pursuit",
+      "source_url": "https://www.ycombinator.com/companies/pursuit"
+    },
+    {
+      "slug": "quero-education",
+      "company": "Quero Education",
+      "source_url": "https://www.ycombinator.com/companies/quero-education"
+    },
+    {
+      "slug": "raptor-maps",
+      "company": "Raptor Maps",
+      "source_url": "https://www.ycombinator.com/companies/raptor-maps"
+    },
+    {
+      "slug": "ready-education",
+      "company": "Ready Education",
+      "source_url": "https://www.ycombinator.com/companies/ready-education"
+    },
+    {
+      "slug": "reebeez",
+      "company": "Reebeez",
+      "source_url": "https://www.ycombinator.com/companies/reebeez"
+    },
+    {
+      "slug": "rigplenish",
+      "company": "RigPlenish",
+      "source_url": "https://www.ycombinator.com/companies/rigplenish"
+    },
+    {
+      "slug": "robby-technologies",
+      "company": "Robby Technologies",
+      "source_url": "https://www.ycombinator.com/companies/robby-technologies"
+    },
+    {
+      "slug": "rocketlit",
+      "company": "RocketLit",
+      "source_url": "https://www.ycombinator.com/companies/rocketlit"
+    },
+    {
+      "slug": "rose-rocket",
+      "company": "Rose Rocket",
+      "source_url": "https://www.ycombinator.com/companies/rose-rocket"
+    },
+    {
+      "slug": "runkit",
+      "company": "RunKit",
+      "source_url": "https://www.ycombinator.com/companies/runkit"
+    },
+    {
+      "slug": "sage-care",
+      "company": "Sage Care",
+      "source_url": "https://www.ycombinator.com/companies/sage-care"
+    },
+    {
+      "slug": "saleswhale",
+      "company": "Saleswhale",
+      "source_url": "https://www.ycombinator.com/companies/saleswhale"
+    },
+    {
+      "slug": "scale-ai",
+      "company": "Scale AI",
+      "source_url": "https://www.ycombinator.com/companies/scale-ai"
+    },
+    {
+      "slug": "scanate-fellow",
+      "company": "Scanate/Fellow",
+      "source_url": "https://www.ycombinator.com/companies/scanate-fellow"
+    },
+    {
+      "slug": "seerslab",
+      "company": "Seerslab",
+      "source_url": "https://www.ycombinator.com/companies/seerslab"
+    },
+    {
+      "slug": "selfycart",
+      "company": "Selfycart",
+      "source_url": "https://www.ycombinator.com/companies/selfycart"
+    },
+    {
+      "slug": "seneca-systems",
+      "company": "Seneca Systems",
+      "source_url": "https://www.ycombinator.com/companies/seneca-systems"
+    },
+    {
+      "slug": "shield-bio",
+      "company": "Shield Bio",
+      "source_url": "https://www.ycombinator.com/companies/shield-bio"
+    },
+    {
+      "slug": "simplecitizen",
+      "company": "SimpleCitizen",
+      "source_url": "https://www.ycombinator.com/companies/simplecitizen"
+    },
+    {
+      "slug": "sixa",
+      "company": "Sixa",
+      "source_url": "https://www.ycombinator.com/companies/sixa"
+    },
+    {
+      "slug": "skylights",
+      "company": "SkyLights",
+      "source_url": "https://www.ycombinator.com/companies/skylights"
+    },
+    {
+      "slug": "smartpath",
+      "company": "SmartPath",
+      "source_url": "https://www.ycombinator.com/companies/smartpath"
+    },
+    {
+      "slug": "smartsite",
+      "company": "SmartSite",
+      "source_url": "https://www.ycombinator.com/companies/smartsite"
+    },
+    {
+      "slug": "squire-technologies",
+      "company": "Squire Technologies",
+      "source_url": "https://www.ycombinator.com/companies/squire-technologies"
+    },
+    {
+      "slug": "starcity",
+      "company": "Starcity",
+      "source_url": "https://www.ycombinator.com/companies/starcity"
+    },
+    {
+      "slug": "starsky-robotics",
+      "company": "Starsky Robotics",
+      "source_url": "https://www.ycombinator.com/companies/starsky-robotics"
+    },
+    {
+      "slug": "suiteness",
+      "company": "Suiteness",
+      "source_url": "https://www.ycombinator.com/companies/suiteness"
+    },
+    {
+      "slug": "sway-finance",
+      "company": "Sway Finance",
+      "source_url": "https://www.ycombinator.com/companies/sway-finance"
+    },
+    {
+      "slug": "symple",
+      "company": "Symple",
+      "source_url": "https://www.ycombinator.com/companies/symple"
+    },
+    {
+      "slug": "synvivia",
+      "company": "Synvivia",
+      "source_url": "https://www.ycombinator.com/companies/synvivia"
+    },
+    {
+      "slug": "techmate",
+      "company": "Techmate",
+      "source_url": "https://www.ycombinator.com/companies/techmate"
+    },
+    {
+      "slug": "the-athletic",
+      "company": "The Athletic",
+      "source_url": "https://www.ycombinator.com/companies/the-athletic"
+    },
+    {
+      "slug": "the-flex-company",
+      "company": "The Flex Company",
+      "source_url": "https://www.ycombinator.com/companies/the-flex-company"
+    },
+    {
+      "slug": "ubiq",
+      "company": "Ubiq",
+      "source_url": "https://www.ycombinator.com/companies/ubiq"
+    },
+    {
+      "slug": "upgraded",
+      "company": "Upgraded",
+      "source_url": "https://www.ycombinator.com/companies/upgraded"
+    },
+    {
+      "slug": "utilityscore",
+      "company": "UtilityScore (formerly Pando)",
+      "source_url": "https://www.ycombinator.com/companies/utilityscore"
+    },
+    {
+      "slug": "validere",
+      "company": "Validere",
+      "source_url": "https://www.ycombinator.com/companies/validere"
+    },
+    {
+      "slug": "vetcove",
+      "company": "Vetcove",
+      "source_url": "https://www.ycombinator.com/companies/vetcove"
+    },
+    {
+      "slug": "vidcode",
+      "company": "Vidcode",
+      "source_url": "https://www.ycombinator.com/companies/vidcode"
+    },
+    {
+      "slug": "vote-org",
+      "company": "Vote.org",
+      "source_url": "https://www.ycombinator.com/companies/vote-org"
+    },
+    {
+      "slug": "whyd",
+      "company": "Whyd",
+      "source_url": "https://www.ycombinator.com/companies/whyd"
+    },
+    {
+      "slug": "women-who-code",
+      "company": "Women Who Code",
+      "source_url": "https://www.ycombinator.com/companies/women-who-code"
+    },
+    {
+      "slug": "workramp",
+      "company": "WorkRamp",
+      "source_url": "https://www.ycombinator.com/companies/workramp"
+    },
+    {
+      "slug": "xberts",
+      "company": "Xberts",
+      "source_url": "https://www.ycombinator.com/companies/xberts"
+    },
+    {
+      "slug": "yoshi-mobility",
+      "company": "Yoshi Mobility",
+      "source_url": "https://www.ycombinator.com/companies/yoshi-mobility"
+    }
+  ]
+}

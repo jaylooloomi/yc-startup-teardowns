@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "batch": "S07",
+  "official_batch_name": "Summer 2007",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 19,
+  "sources": [
+    {
+      "slug": "anywhere-fm",
+      "company": "Anywhere.FM",
+      "source_url": "https://www.ycombinator.com/companies/anywhere-fm"
+    },
+    {
+      "slug": "appjet",
+      "company": "Appjet",
+      "source_url": "https://www.ycombinator.com/companies/appjet"
+    },
+    {
+      "slug": "biographicon",
+      "company": "Biographicon",
+      "source_url": "https://www.ycombinator.com/companies/biographicon"
+    },
+    {
+      "slug": "blue-frog-gaming",
+      "company": "Blue Frog Gaming",
+      "source_url": "https://www.ycombinator.com/companies/blue-frog-gaming"
+    },
+    {
+      "slug": "bountii",
+      "company": "Bountii",
+      "source_url": "https://www.ycombinator.com/companies/bountii"
+    },
+    {
+      "slug": "clickpass",
+      "company": "Clickpass",
+      "source_url": "https://www.ycombinator.com/companies/clickpass"
+    },
+    {
+      "slug": "contestmachine",
+      "company": "ContestMachine",
+      "source_url": "https://www.ycombinator.com/companies/contestmachine"
+    },
+    {
+      "slug": "disqus",
+      "company": "Disqus",
+      "source_url": "https://www.ycombinator.com/companies/disqus"
+    },
+    {
+      "slug": "dropbox",
+      "company": "Dropbox",
+      "source_url": "https://www.ycombinator.com/companies/dropbox"
+    },
+    {
+      "slug": "eivod",
+      "company": "Eivod",
+      "source_url": "https://www.ycombinator.com/companies/eivod"
+    },
+    {
+      "slug": "fuzzwich",
+      "company": "Fuzzwich",
+      "source_url": "https://www.ycombinator.com/companies/fuzzwich"
+    },
+    {
+      "slug": "hello-chair",
+      "company": "Hello Chair",
+      "source_url": "https://www.ycombinator.com/companies/hello-chair"
+    },
+    {
+      "slug": "ijigg-top440",
+      "company": "iJigg/Top440",
+      "source_url": "https://www.ycombinator.com/companies/ijigg-top440"
+    },
+    {
+      "slug": "meetyu",
+      "company": "Meetyu",
+      "source_url": "https://www.ycombinator.com/companies/meetyu"
+    },
+    {
+      "slug": "reble",
+      "company": "Reble",
+      "source_url": "https://www.ycombinator.com/companies/reble"
+    },
+    {
+      "slug": "socialpicks",
+      "company": "SocialPicks",
+      "source_url": "https://www.ycombinator.com/companies/socialpicks"
+    },
+    {
+      "slug": "songkick",
+      "company": "Songkick",
+      "source_url": "https://www.ycombinator.com/companies/songkick"
+    },
+    {
+      "slug": "splashup",
+      "company": "Splashup",
+      "source_url": "https://www.ycombinator.com/companies/splashup"
+    },
+    {
+      "slug": "zumodrive",
+      "company": "ZumoDrive",
+      "source_url": "https://www.ycombinator.com/companies/zumodrive"
+    }
+  ]
+}

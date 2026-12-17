@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "batch": "W07",
+  "official_batch_name": "Winter 2007",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 14,
+  "sources": [
+    {
+      "slug": "auctomatic",
+      "company": "Auctomatic",
+      "source_url": "https://www.ycombinator.com/companies/auctomatic"
+    },
+    {
+      "slug": "buxfer",
+      "company": "Buxfer",
+      "source_url": "https://www.ycombinator.com/companies/buxfer"
+    },
+    {
+      "slug": "heysan",
+      "company": "Heysan",
+      "source_url": "https://www.ycombinator.com/companies/heysan"
+    },
+    {
+      "slug": "octopart",
+      "company": "Octopart",
+      "source_url": "https://www.ycombinator.com/companies/octopart"
+    },
+    {
+      "slug": "parakey",
+      "company": "Parakey",
+      "source_url": "https://www.ycombinator.com/companies/parakey"
+    },
+    {
+      "slug": "socialmoth",
+      "company": "Socialmoth",
+      "source_url": "https://www.ycombinator.com/companies/socialmoth"
+    },
+    {
+      "slug": "tsumobi",
+      "company": "Tsumobi",
+      "source_url": "https://www.ycombinator.com/companies/tsumobi"
+    },
+    {
+      "slug": "twitch",
+      "company": "Twitch",
+      "source_url": "https://www.ycombinator.com/companies/twitch"
+    },
+    {
+      "slug": "view3",
+      "company": "View3",
+      "source_url": "https://www.ycombinator.com/companies/view3"
+    },
+    {
+      "slug": "virtualmin",
+      "company": "Virtualmin",
+      "source_url": "https://www.ycombinator.com/companies/virtualmin"
+    },
+    {
+      "slug": "weebly",
+      "company": "Weebly",
+      "source_url": "https://www.ycombinator.com/companies/weebly"
+    },
+    {
+      "slug": "whitenoise",
+      "company": "Whitenoise",
+      "source_url": "https://www.ycombinator.com/companies/whitenoise"
+    },
+    {
+      "slug": "writewith",
+      "company": "WriteWith",
+      "source_url": "https://www.ycombinator.com/companies/writewith"
+    },
+    {
+      "slug": "zenter",
+      "company": "Zenter",
+      "source_url": "https://www.ycombinator.com/companies/zenter"
+    }
+  ]
+}

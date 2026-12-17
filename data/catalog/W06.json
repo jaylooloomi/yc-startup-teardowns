@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "batch": "W06",
+  "official_batch_name": "Winter 2006",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 7,
+  "sources": [
+    {
+      "slug": "audiobeta",
+      "company": "Audiobeta",
+      "source_url": "https://www.ycombinator.com/companies/audiobeta"
+    },
+    {
+      "slug": "clustrix",
+      "company": "Clustrix",
+      "source_url": "https://www.ycombinator.com/companies/clustrix"
+    },
+    {
+      "slug": "flagr",
+      "company": "Flagr",
+      "source_url": "https://www.ycombinator.com/companies/flagr"
+    },
+    {
+      "slug": "inkling",
+      "company": "Inkling",
+      "source_url": "https://www.ycombinator.com/companies/inkling"
+    },
+    {
+      "slug": "project-wedding",
+      "company": "Project Wedding",
+      "source_url": "https://www.ycombinator.com/companies/project-wedding"
+    },
+    {
+      "slug": "snipshot",
+      "company": "Snipshot",
+      "source_url": "https://www.ycombinator.com/companies/snipshot"
+    },
+    {
+      "slug": "wufoo",
+      "company": "Wufoo",
+      "source_url": "https://www.ycombinator.com/companies/wufoo"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "batch": "W13",
+  "official_batch_name": "Winter 2013",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 47,
+  "sources": [
+    {
+      "slug": "airware",
+      "company": "Airware",
+      "source_url": "https://www.ycombinator.com/companies/airware"
+    },
+    {
+      "slug": "appcubator",
+      "company": "Appcubator",
+      "source_url": "https://www.ycombinator.com/companies/appcubator"
+    },
+    {
+      "slug": "beatdeck",
+      "company": "BeatDeck",
+      "source_url": "https://www.ycombinator.com/companies/beatdeck"
+    },
+    {
+      "slug": "bitnami",
+      "company": "Bitnami",
+      "source_url": "https://www.ycombinator.com/companies/bitnami"
+    },
+    {
+      "slug": "buildzoom",
+      "company": "BuildZoom",
+      "source_url": "https://www.ycombinator.com/companies/buildzoom"
+    },
+    {
+      "slug": "cheetah",
+      "company": "Cheetah",
+      "source_url": "https://www.ycombinator.com/companies/cheetah"
+    },
+    {
+      "slug": "circuitlab",
+      "company": "CircuitLab",
+      "source_url": "https://www.ycombinator.com/companies/circuitlab"
+    },
+    {
+      "slug": "coin",
+      "company": "Coin",
+      "source_url": "https://www.ycombinator.com/companies/coin"
+    },
+    {
+      "slug": "crowdmed",
+      "company": "CrowdMed",
+      "source_url": "https://www.ycombinator.com/companies/crowdmed"
+    },
+    {
+      "slug": "etleap",
+      "company": "Etleap",
+      "source_url": "https://www.ycombinator.com/companies/etleap"
+    },
+    {
+      "slug": "experiment",
+      "company": "Experiment",
+      "source_url": "https://www.ycombinator.com/companies/experiment"
+    },
+    {
+      "slug": "fivetran",
+      "company": "Fivetran",
+      "source_url": "https://www.ycombinator.com/companies/fivetran"
+    },
+    {
+      "slug": "flightcar",
+      "company": "FlightCar",
+      "source_url": "https://www.ycombinator.com/companies/flightcar"
+    },
+    {
+      "slug": "goldbelly",
+      "company": "Goldbelly",
+      "source_url": "https://www.ycombinator.com/companies/goldbelly"
+    },
+    {
+      "slug": "grepdata",
+      "company": "GrepData",
+      "source_url": "https://www.ycombinator.com/companies/grepdata"
+    },
+    {
+      "slug": "heap",
+      "company": "Heap",
+      "source_url": "https://www.ycombinator.com/companies/heap"
+    },
+    {
+      "slug": "influxdata",
+      "company": "InfluxData",
+      "source_url": "https://www.ycombinator.com/companies/influxdata"
+    },
+    {
+      "slug": "interana",
+      "company": "Scuba",
+      "source_url": "https://www.ycombinator.com/companies/interana"
+    },
+    {
+      "slug": "kalibrr",
+      "company": "Kalibrr",
+      "source_url": "https://www.ycombinator.com/companies/kalibrr"
+    },
+    {
+      "slug": "lawdingo",
+      "company": "Lawdingo",
+      "source_url": "https://www.ycombinator.com/companies/lawdingo"
+    },
+    {
+      "slug": "logiblock",
+      "company": "Logiblock",
+      "source_url": "https://www.ycombinator.com/companies/logiblock"
+    },
+    {
+      "slug": "lollipuff",
+      "company": "Lollipuff",
+      "source_url": "https://www.ycombinator.com/companies/lollipuff"
+    },
+    {
+      "slug": "medisas",
+      "company": "Medisas",
+      "source_url": "https://www.ycombinator.com/companies/medisas"
+    },
+    {
+      "slug": "medxt",
+      "company": "MedXT",
+      "source_url": "https://www.ycombinator.com/companies/medxt"
+    },
+    {
+      "slug": "meldium",
+      "company": "Meldium",
+      "source_url": "https://www.ycombinator.com/companies/meldium"
+    },
+    {
+      "slug": "north",
+      "company": "North",
+      "source_url": "https://www.ycombinator.com/companies/north"
+    },
+    {
+      "slug": "padlet",
+      "company": "Padlet",
+      "source_url": "https://www.ycombinator.com/companies/padlet"
+    },
+    {
+      "slug": "paytango",
+      "company": "PayTango",
+      "source_url": "https://www.ycombinator.com/companies/paytango"
+    },
+    {
+      "slug": "posmetrics",
+      "company": "Posmetrics",
+      "source_url": "https://www.ycombinator.com/companies/posmetrics"
+    },
+    {
+      "slug": "posthaven",
+      "company": "Posthaven",
+      "source_url": "https://www.ycombinator.com/companies/posthaven"
+    },
+    {
+      "slug": "prophecy-sciences",
+      "company": "Prophecy Sciences",
+      "source_url": "https://www.ycombinator.com/companies/prophecy-sciences"
+    },
+    {
+      "slug": "radar",
+      "company": "RADAR",
+      "source_url": "https://www.ycombinator.com/companies/radar"
+    },
+    {
+      "slug": "roverride",
+      "company": "RoverRide",
+      "source_url": "https://www.ycombinator.com/companies/roverride"
+    },
+    {
+      "slug": "screenhero",
+      "company": "Screenhero",
+      "source_url": "https://www.ycombinator.com/companies/screenhero"
+    },
+    {
+      "slug": "semantics3",
+      "company": "Semantics3",
+      "source_url": "https://www.ycombinator.com/companies/semantics3"
+    },
+    {
+      "slug": "simplyinsured",
+      "company": "SimplyInsured",
+      "source_url": "https://www.ycombinator.com/companies/simplyinsured"
+    },
+    {
+      "slug": "strikingly",
+      "company": "Strikingly",
+      "source_url": "https://www.ycombinator.com/companies/strikingly"
+    },
+    {
+      "slug": "styleup",
+      "company": "StyleUP",
+      "source_url": "https://www.ycombinator.com/companies/styleup"
+    },
+    {
+      "slug": "swapbox",
+      "company": "Swapbox",
+      "source_url": "https://www.ycombinator.com/companies/swapbox"
+    },
+    {
+      "slug": "swish",
+      "company": "Swish",
+      "source_url": "https://www.ycombinator.com/companies/swish"
+    },
+    {
+      "slug": "teespring",
+      "company": "Teespring",
+      "source_url": "https://www.ycombinator.com/companies/teespring"
+    },
+    {
+      "slug": "trainzen",
+      "company": "Trainzen",
+      "source_url": "https://www.ycombinator.com/companies/trainzen"
+    },
+    {
+      "slug": "vaycayhero",
+      "company": "VaycayHero",
+      "source_url": "https://www.ycombinator.com/companies/vaycayhero"
+    },
+    {
+      "slug": "watsi",
+      "company": "Watsi",
+      "source_url": "https://www.ycombinator.com/companies/watsi"
+    },
+    {
+      "slug": "wefunder",
+      "company": "Wefunder",
+      "source_url": "https://www.ycombinator.com/companies/wefunder"
+    },
+    {
+      "slug": "wevorce",
+      "company": "Wevorce",
+      "source_url": "https://www.ycombinator.com/companies/wevorce"
+    },
+    {
+      "slug": "zenefits",
+      "company": "Zenefits",
+      "source_url": "https://www.ycombinator.com/companies/zenefits"
+    }
+  ]
+}

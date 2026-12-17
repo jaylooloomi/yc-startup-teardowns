@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "batch": "S08",
+  "official_batch_name": "Summer 2008",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 22,
+  "sources": [
+    {
+      "slug": "anyvite",
+      "company": "Anyvite",
+      "source_url": "https://www.ycombinator.com/companies/anyvite"
+    },
+    {
+      "slug": "backtype",
+      "company": "BackType",
+      "source_url": "https://www.ycombinator.com/companies/backtype"
+    },
+    {
+      "slug": "claimspotting",
+      "company": "Claimspotting",
+      "source_url": "https://www.ycombinator.com/companies/claimspotting"
+    },
+    {
+      "slug": "cloudant",
+      "company": "Cloudant",
+      "source_url": "https://www.ycombinator.com/companies/cloudant"
+    },
+    {
+      "slug": "co2stats",
+      "company": "CO2Stats",
+      "source_url": "https://www.ycombinator.com/companies/co2stats"
+    },
+    {
+      "slug": "frogmetrics",
+      "company": "Frogmetrics",
+      "source_url": "https://www.ycombinator.com/companies/frogmetrics"
+    },
+    {
+      "slug": "job-alchemist",
+      "company": "Job Alchemist",
+      "source_url": "https://www.ycombinator.com/companies/job-alchemist"
+    },
+    {
+      "slug": "justspotted",
+      "company": "JustSpotted",
+      "source_url": "https://www.ycombinator.com/companies/justspotted"
+    },
+    {
+      "slug": "ohlife",
+      "company": "OhLife",
+      "source_url": "https://www.ycombinator.com/companies/ohlife"
+    },
+    {
+      "slug": "people-and-pages",
+      "company": "People & Pages",
+      "source_url": "https://www.ycombinator.com/companies/people-and-pages"
+    },
+    {
+      "slug": "picwing",
+      "company": "Picwing",
+      "source_url": "https://www.ycombinator.com/companies/picwing"
+    },
+    {
+      "slug": "playreader",
+      "company": "PlayReader",
+      "source_url": "https://www.ycombinator.com/companies/playreader"
+    },
+    {
+      "slug": "poll-everywhere",
+      "company": "Poll Everywhere",
+      "source_url": "https://www.ycombinator.com/companies/poll-everywhere"
+    },
+    {
+      "slug": "popcuts",
+      "company": "Popcuts",
+      "source_url": "https://www.ycombinator.com/companies/popcuts"
+    },
+    {
+      "slug": "posterous",
+      "company": "Posterous",
+      "source_url": "https://www.ycombinator.com/companies/posterous"
+    },
+    {
+      "slug": "precognate",
+      "company": "Precognate",
+      "source_url": "https://www.ycombinator.com/companies/precognate"
+    },
+    {
+      "slug": "slinkset",
+      "company": "Slinkset",
+      "source_url": "https://www.ycombinator.com/companies/slinkset"
+    },
+    {
+      "slug": "snipd",
+      "company": "Snipd",
+      "source_url": "https://www.ycombinator.com/companies/snipd"
+    },
+    {
+      "slug": "team-apart",
+      "company": "Team Apart",
+      "source_url": "https://www.ycombinator.com/companies/team-apart"
+    },
+    {
+      "slug": "ticket-stumbler",
+      "company": "Ticket Stumbler",
+      "source_url": "https://www.ycombinator.com/companies/ticket-stumbler"
+    },
+    {
+      "slug": "treehouse",
+      "company": "Treehouse",
+      "source_url": "https://www.ycombinator.com/companies/treehouse"
+    },
+    {
+      "slug": "youlicit",
+      "company": "Youlicit",
+      "source_url": "https://www.ycombinator.com/companies/youlicit"
+    }
+  ]
+}

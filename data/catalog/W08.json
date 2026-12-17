@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "batch": "W08",
+  "official_batch_name": "Winter 2008",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 21,
+  "sources": [
+    {
+      "slug": "280-north",
+      "company": "280 North",
+      "source_url": "https://www.ycombinator.com/companies/280-north"
+    },
+    {
+      "slug": "a-thinking-ape",
+      "company": "A Thinking Ape",
+      "source_url": "https://www.ycombinator.com/companies/a-thinking-ape"
+    },
+    {
+      "slug": "bitsample",
+      "company": "BitSample",
+      "source_url": "https://www.ycombinator.com/companies/bitsample"
+    },
+    {
+      "slug": "deluux",
+      "company": "Deluux",
+      "source_url": "https://www.ycombinator.com/companies/deluux"
+    },
+    {
+      "slug": "fathomdb",
+      "company": "FathomDB",
+      "source_url": "https://www.ycombinator.com/companies/fathomdb"
+    },
+    {
+      "slug": "heroku",
+      "company": "Heroku",
+      "source_url": "https://www.ycombinator.com/companies/heroku"
+    },
+    {
+      "slug": "insoshi",
+      "company": "Insoshi",
+      "source_url": "https://www.ycombinator.com/companies/insoshi"
+    },
+    {
+      "slug": "joberator",
+      "company": "Joberator",
+      "source_url": "https://www.ycombinator.com/companies/joberator"
+    },
+    {
+      "slug": "kirkland-north",
+      "company": "Kirkland North",
+      "source_url": "https://www.ycombinator.com/companies/kirkland-north"
+    },
+    {
+      "slug": "machine-zone",
+      "company": "Machine Zone",
+      "source_url": "https://www.ycombinator.com/companies/machine-zone"
+    },
+    {
+      "slug": "mightyquiz",
+      "company": "MightyQuiz",
+      "source_url": "https://www.ycombinator.com/companies/mightyquiz"
+    },
+    {
+      "slug": "mixwit",
+      "company": "Mixwit",
+      "source_url": "https://www.ycombinator.com/companies/mixwit"
+    },
+    {
+      "slug": "ninite",
+      "company": "Ninite",
+      "source_url": "https://www.ycombinator.com/companies/ninite"
+    },
+    {
+      "slug": "omnisio",
+      "company": "Omnisio",
+      "source_url": "https://www.ycombinator.com/companies/omnisio"
+    },
+    {
+      "slug": "rescuetime",
+      "company": "RescueTime",
+      "source_url": "https://www.ycombinator.com/companies/rescuetime"
+    },
+    {
+      "slug": "snaptalent",
+      "company": "Snaptalent",
+      "source_url": "https://www.ycombinator.com/companies/snaptalent"
+    },
+    {
+      "slug": "socialbrowse",
+      "company": "Socialbrowse",
+      "source_url": "https://www.ycombinator.com/companies/socialbrowse"
+    },
+    {
+      "slug": "tipjoy",
+      "company": "Tipjoy",
+      "source_url": "https://www.ycombinator.com/companies/tipjoy"
+    },
+    {
+      "slug": "trigger",
+      "company": "Trigger",
+      "source_url": "https://www.ycombinator.com/companies/trigger"
+    },
+    {
+      "slug": "wundrbar",
+      "company": "Wundrbar",
+      "source_url": "https://www.ycombinator.com/companies/wundrbar"
+    },
+    {
+      "slug": "yumdots",
+      "company": "YumDots",
+      "source_url": "https://www.ycombinator.com/companies/yumdots"
+    }
+  ]
+}

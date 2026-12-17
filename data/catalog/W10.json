@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "batch": "W10",
+  "official_batch_name": "Winter 2010",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 27,
+  "sources": [
+    {
+      "slug": "500friends",
+      "company": "500Friends",
+      "source_url": "https://www.ycombinator.com/companies/500friends"
+    },
+    {
+      "slug": "all-screen",
+      "company": "All Screen",
+      "source_url": "https://www.ycombinator.com/companies/all-screen"
+    },
+    {
+      "slug": "answerly",
+      "company": "Answerly",
+      "source_url": "https://www.ycombinator.com/companies/answerly"
+    },
+    {
+      "slug": "bitplay",
+      "company": "Bitplay",
+      "source_url": "https://www.ycombinator.com/companies/bitplay"
+    },
+    {
+      "slug": "cardpool",
+      "company": "Cardpool",
+      "source_url": "https://www.ycombinator.com/companies/cardpool"
+    },
+    {
+      "slug": "creative-market",
+      "company": "Creative Market",
+      "source_url": "https://www.ycombinator.com/companies/creative-market"
+    },
+    {
+      "slug": "crocodoc",
+      "company": "Crocodoc",
+      "source_url": "https://www.ycombinator.com/companies/crocodoc"
+    },
+    {
+      "slug": "cue",
+      "company": "Cue",
+      "source_url": "https://www.ycombinator.com/companies/cue"
+    },
+    {
+      "slug": "data-marketplace",
+      "company": "Data Marketplace",
+      "source_url": "https://www.ycombinator.com/companies/data-marketplace"
+    },
+    {
+      "slug": "embedly",
+      "company": "Embedly",
+      "source_url": "https://www.ycombinator.com/companies/embedly"
+    },
+    {
+      "slug": "etacts",
+      "company": "Etacts",
+      "source_url": "https://www.ycombinator.com/companies/etacts"
+    },
+    {
+      "slug": "fabricly",
+      "company": "Fabricly",
+      "source_url": "https://www.ycombinator.com/companies/fabricly"
+    },
+    {
+      "slug": "fithub",
+      "company": "Fithub",
+      "source_url": "https://www.ycombinator.com/companies/fithub"
+    },
+    {
+      "slug": "gamador",
+      "company": "Gamador",
+      "source_url": "https://www.ycombinator.com/companies/gamador"
+    },
+    {
+      "slug": "infoharmoni",
+      "company": "Infoharmoni",
+      "source_url": "https://www.ycombinator.com/companies/infoharmoni"
+    },
+    {
+      "slug": "launchhear",
+      "company": "LaunchHear",
+      "source_url": "https://www.ycombinator.com/companies/launchhear"
+    },
+    {
+      "slug": "mertado",
+      "company": "Mertado",
+      "source_url": "https://www.ycombinator.com/companies/mertado"
+    },
+    {
+      "slug": "mixed-media-labs",
+      "company": "Mixed Media Labs",
+      "source_url": "https://www.ycombinator.com/companies/mixed-media-labs"
+    },
+    {
+      "slug": "movity",
+      "company": "Movity",
+      "source_url": "https://www.ycombinator.com/companies/movity"
+    },
+    {
+      "slug": "newcope",
+      "company": "Newcope",
+      "source_url": "https://www.ycombinator.com/companies/newcope"
+    },
+    {
+      "slug": "newslabs",
+      "company": "Newslabs",
+      "source_url": "https://www.ycombinator.com/companies/newslabs"
+    },
+    {
+      "slug": "notifo",
+      "company": "Notifo",
+      "source_url": "https://www.ycombinator.com/companies/notifo"
+    },
+    {
+      "slug": "nowmov",
+      "company": "Nowmov",
+      "source_url": "https://www.ycombinator.com/companies/nowmov"
+    },
+    {
+      "slug": "optimizely",
+      "company": "Optimizely",
+      "source_url": "https://www.ycombinator.com/companies/optimizely"
+    },
+    {
+      "slug": "ownlocal",
+      "company": "OwnLocal",
+      "source_url": "https://www.ycombinator.com/companies/ownlocal"
+    },
+    {
+      "slug": "zencoder",
+      "company": "Zencoder",
+      "source_url": "https://www.ycombinator.com/companies/zencoder"
+    },
+    {
+      "slug": "zenedy",
+      "company": "Zenedy",
+      "source_url": "https://www.ycombinator.com/companies/zenedy"
+    }
+  ]
+}

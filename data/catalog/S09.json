@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "batch": "S09",
+  "official_batch_name": "Summer 2009",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 26,
+  "sources": [
+    {
+      "slug": "adthrow",
+      "company": "AdThrow",
+      "source_url": "https://www.ycombinator.com/companies/adthrow"
+    },
+    {
+      "slug": "bump",
+      "company": "Bump",
+      "source_url": "https://www.ycombinator.com/companies/bump"
+    },
+    {
+      "slug": "carwoo",
+      "company": "CarWoo",
+      "source_url": "https://www.ycombinator.com/companies/carwoo"
+    },
+    {
+      "slug": "dailybooth",
+      "company": "DailyBooth",
+      "source_url": "https://www.ycombinator.com/companies/dailybooth"
+    },
+    {
+      "slug": "directed-edge",
+      "company": "Directed Edge",
+      "source_url": "https://www.ycombinator.com/companies/directed-edge"
+    },
+    {
+      "slug": "fanchatter",
+      "company": "Fanchatter",
+      "source_url": "https://www.ycombinator.com/companies/fanchatter"
+    },
+    {
+      "slug": "flightcaster",
+      "company": "Flightcaster",
+      "source_url": "https://www.ycombinator.com/companies/flightcaster"
+    },
+    {
+      "slug": "graffitigeo",
+      "company": "GraffitiGeo",
+      "source_url": "https://www.ycombinator.com/companies/graffitigeo"
+    },
+    {
+      "slug": "highlightcam",
+      "company": "HighlightCam",
+      "source_url": "https://www.ycombinator.com/companies/highlightcam"
+    },
+    {
+      "slug": "instantq",
+      "company": "Instantq",
+      "source_url": "https://www.ycombinator.com/companies/instantq"
+    },
+    {
+      "slug": "jobspice",
+      "company": "Jobspice",
+      "source_url": "https://www.ycombinator.com/companies/jobspice"
+    },
+    {
+      "slug": "lingt",
+      "company": "Lingt",
+      "source_url": "https://www.ycombinator.com/companies/lingt"
+    },
+    {
+      "slug": "listia",
+      "company": "Listia",
+      "source_url": "https://www.ycombinator.com/companies/listia"
+    },
+    {
+      "slug": "lockitron",
+      "company": "Lockitron",
+      "source_url": "https://www.ycombinator.com/companies/lockitron"
+    },
+    {
+      "slug": "mixpanel",
+      "company": "Mixpanel",
+      "source_url": "https://www.ycombinator.com/companies/mixpanel"
+    },
+    {
+      "slug": "nudgepad",
+      "company": "NudgePad",
+      "source_url": "https://www.ycombinator.com/companies/nudgepad"
+    },
+    {
+      "slug": "olark",
+      "company": "Olark",
+      "source_url": "https://www.ycombinator.com/companies/olark"
+    },
+    {
+      "slug": "plurchase",
+      "company": "Plurchase",
+      "source_url": "https://www.ycombinator.com/companies/plurchase"
+    },
+    {
+      "slug": "renthop",
+      "company": "RentHop",
+      "source_url": "https://www.ycombinator.com/companies/renthop"
+    },
+    {
+      "slug": "rethinkdb",
+      "company": "RethinkDB",
+      "source_url": "https://www.ycombinator.com/companies/rethinkdb"
+    },
+    {
+      "slug": "robohr",
+      "company": "RoboHR",
+      "source_url": "https://www.ycombinator.com/companies/robohr"
+    },
+    {
+      "slug": "stackq",
+      "company": "Stackq",
+      "source_url": "https://www.ycombinator.com/companies/stackq"
+    },
+    {
+      "slug": "stripe",
+      "company": "Stripe",
+      "source_url": "https://www.ycombinator.com/companies/stripe"
+    },
+    {
+      "slug": "tuxebo",
+      "company": "Tuxebo",
+      "source_url": "https://www.ycombinator.com/companies/tuxebo"
+    },
+    {
+      "slug": "wakemate",
+      "company": "Wakemate",
+      "source_url": "https://www.ycombinator.com/companies/wakemate"
+    },
+    {
+      "slug": "wepay",
+      "company": "WePay",
+      "source_url": "https://www.ycombinator.com/companies/wepay"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "batch": "S06",
+  "official_batch_name": "Summer 2006",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 10,
+  "sources": [
+    {
+      "slug": "jamglue",
+      "company": "Jamglue",
+      "source_url": "https://www.ycombinator.com/companies/jamglue"
+    },
+    {
+      "slug": "jumpchat",
+      "company": "Jumpchat",
+      "source_url": "https://www.ycombinator.com/companies/jumpchat"
+    },
+    {
+      "slug": "likebetter",
+      "company": "Likebetter",
+      "source_url": "https://www.ycombinator.com/companies/likebetter"
+    },
+    {
+      "slug": "omgpop",
+      "company": "OMGPop",
+      "source_url": "https://www.ycombinator.com/companies/omgpop"
+    },
+    {
+      "slug": "pollground",
+      "company": "Pollground",
+      "source_url": "https://www.ycombinator.com/companies/pollground"
+    },
+    {
+      "slug": "scribd",
+      "company": "Scribd",
+      "source_url": "https://www.ycombinator.com/companies/scribd"
+    },
+    {
+      "slug": "shoutfit",
+      "company": "Shoutfit",
+      "source_url": "https://www.ycombinator.com/companies/shoutfit"
+    },
+    {
+      "slug": "thinkature",
+      "company": "Thinkature",
+      "source_url": "https://www.ycombinator.com/companies/thinkature"
+    },
+    {
+      "slug": "xobni",
+      "company": "Xobni",
+      "source_url": "https://www.ycombinator.com/companies/xobni"
+    },
+    {
+      "slug": "zanbazaar",
+      "company": "Zanbazaar",
+      "source_url": "https://www.ycombinator.com/companies/zanbazaar"
+    }
+  ]
+}

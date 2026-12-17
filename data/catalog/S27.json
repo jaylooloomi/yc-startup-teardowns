@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "batch": "S27",
+  "official_batch_name": "Summer 2027",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 1,
+  "sources": [
+    {
+      "slug": "memorable",
+      "company": "Memorable",
+      "source_url": "https://www.ycombinator.com/companies/memorable"
+    }
+  ]
+}

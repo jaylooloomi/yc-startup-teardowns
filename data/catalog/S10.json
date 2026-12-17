@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "batch": "S10",
+  "official_batch_name": "Summer 2010",
+  "as_of": "2026-12-14",
+  "coverage": "prior-directory-index",
+  "count": 36,
+  "sources": [
+    {
+      "slug": "1000memories",
+      "company": "1000Memories",
+      "source_url": "https://www.ycombinator.com/companies/1000memories"
+    },
+    {
+      "slug": "adgrok",
+      "company": "AdGrok",
+      "source_url": "https://www.ycombinator.com/companies/adgrok"
+    },
+    {
+      "slug": "aerofs",
+      "company": "AeroFS",
+      "source_url": "https://www.ycombinator.com/companies/aerofs"
+    },
+    {
+      "slug": "anylist",
+      "company": "AnyList",
+      "source_url": "https://www.ycombinator.com/companies/anylist"
+    },
+    {
+      "slug": "brushes",
+      "company": "Brushes",
+      "source_url": "https://www.ycombinator.com/companies/brushes"
+    },
+    {
+      "slug": "chartio",
+      "company": "Chartio",
+      "source_url": "https://www.ycombinator.com/companies/chartio"
+    },
+    {
+      "slug": "chirply",
+      "company": "Chirply",
+      "source_url": "https://www.ycombinator.com/companies/chirply"
+    },
+    {
+      "slug": "demandsphere",
+      "company": "DemandSphere",
+      "source_url": "https://www.ycombinator.com/companies/demandsphere"
+    },
+    {
+      "slug": "docker",
+      "company": "Docker",
+      "source_url": "https://www.ycombinator.com/companies/docker"
+    },
+    {
+      "slug": "fanvibe",
+      "company": "Fanvibe",
+      "source_url": "https://www.ycombinator.com/companies/fanvibe"
+    },
+    {
+      "slug": "fridge",
+      "company": "Fridge",
+      "source_url": "https://www.ycombinator.com/companies/fridge"
+    },
+    {
+      "slug": "futureadvisor",
+      "company": "FutureAdvisor",
+      "source_url": "https://www.ycombinator.com/companies/futureadvisor"
+    },
+    {
+      "slug": "gantto",
+      "company": "Gantto",
+      "source_url": "https://www.ycombinator.com/companies/gantto"
+    },
+    {
+      "slug": "gazehawk",
+      "company": "GazeHawk",
+      "source_url": "https://www.ycombinator.com/companies/gazehawk"
+    },
+    {
+      "slug": "habit-labs",
+      "company": "Habit Labs",
+      "source_url": "https://www.ycombinator.com/companies/habit-labs"
+    },
+    {
+      "slug": "hipmunk",
+      "company": "Hipmunk",
+      "source_url": "https://www.ycombinator.com/companies/hipmunk"
+    },
+    {
+      "slug": "homejoy",
+      "company": "Homejoy",
+      "source_url": "https://www.ycombinator.com/companies/homejoy"
+    },
+    {
+      "slug": "indinero",
+      "company": "inDinero",
+      "source_url": "https://www.ycombinator.com/companies/indinero"
+    },
+    {
+      "slug": "koduco",
+      "company": "Koduco",
+      "source_url": "https://www.ycombinator.com/companies/koduco"
+    },
+    {
+      "slug": "leftronic",
+      "company": "Leftronic",
+      "source_url": "https://www.ycombinator.com/companies/leftronic"
+    },
+    {
+      "slug": "messageparty",
+      "company": "MessageParty",
+      "source_url": "https://www.ycombinator.com/companies/messageparty"
+    },
+    {
+      "slug": "opzi",
+      "company": "Opzi",
+      "source_url": "https://www.ycombinator.com/companies/opzi"
+    },
+    {
+      "slug": "padmapper",
+      "company": "PadMapper",
+      "source_url": "https://www.ycombinator.com/companies/padmapper"
+    },
+    {
+      "slug": "pagerduty",
+      "company": "PagerDuty",
+      "source_url": "https://www.ycombinator.com/companies/pagerduty"
+    },
+    {
+      "slug": "post-fm",
+      "company": "Post.fm",
+      "source_url": "https://www.ycombinator.com/companies/post-fm"
+    },
+    {
+      "slug": "presto",
+      "company": "Presto",
+      "source_url": "https://www.ycombinator.com/companies/presto"
+    },
+    {
+      "slug": "pribbit",
+      "company": "Pribbit",
+      "source_url": "https://www.ycombinator.com/companies/pribbit"
+    },
+    {
+      "slug": "rapportive",
+      "company": "Rapportive",
+      "source_url": "https://www.ycombinator.com/companies/rapportive"
+    },
+    {
+      "slug": "ready-for-zero",
+      "company": "Ready For Zero",
+      "source_url": "https://www.ycombinator.com/companies/ready-for-zero"
+    },
+    {
+      "slug": "recurse-center",
+      "company": "Recurse Center",
+      "source_url": "https://www.ycombinator.com/companies/recurse-center"
+    },
+    {
+      "slug": "simperium",
+      "company": "Simperium",
+      "source_url": "https://www.ycombinator.com/companies/simperium"
+    },
+    {
+      "slug": "tapzilla",
+      "company": "Tapzilla",
+      "source_url": "https://www.ycombinator.com/companies/tapzilla"
+    },
+    {
+      "slug": "teevox",
+      "company": "Teevox",
+      "source_url": "https://www.ycombinator.com/companies/teevox"
+    },
+    {
+      "slug": "upbeat",
+      "company": "Upbeat",
+      "source_url": "https://www.ycombinator.com/companies/upbeat"
+    },
+    {
+      "slug": "whereoscope",
+      "company": "Whereoscope",
+      "source_url": "https://www.ycombinator.com/companies/whereoscope"
+    },
+    {
+      "slug": "workflowy",
+      "company": "WorkFlowy",
+      "source_url": "https://www.ycombinator.com/companies/workflowy"
+    }
+  ]
+}
