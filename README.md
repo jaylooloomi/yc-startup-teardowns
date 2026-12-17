@@ -1,53 +1,43 @@
-# YC Startup Teardowns｜YC 新創拆解
+# YC Startup Teardowns
 
-**Not sure what to build? Start with the latest YC startups.** Break down what they're building, borrow a pattern worth trying, and turn it into an idea you can actually test.
+**Out of startup ideas? Give your agent a YC company to take apart, then turn one of its choices into an idea you can test.**
 
-**想不到下一個點子？** 從最新一批 YC 新創開始拆解：看看它為什麼選這個問題、哪個做法值得借，然後把靈感變成一個能驗證的點子。每篇都分清楚公開證據、編輯推論和實驗結果。
+[English](README.md) · [繁體中文](README.zh-TW.md)
 
-Independent research. Not affiliated with Y Combinator.
+[![Agent Skills](https://img.shields.io/badge/Agent-Skills-5542c6)](skills/product-teardown/SKILL.md) [![JSON catalog](https://img.shields.io/badge/Catalog-JSON-177a5f)](data/catalog/index.json) [![2027 Winter](https://img.shields.io/badge/2027-Winter-e86525)](data/catalog/W27.json) [![2026 cohorts](https://img.shields.io/badge/Cohorts-2026-3b6ac5)](#2026)
 
-**Turn YC startups into ideas you can test, with reusable tools for AI agents.**
+![Startup evidence cards break into product features and become an experiment](docs/images/yc-teardowns-hero.png)
 
-## Start here: 2027 and 2026｜先看最新兩年
+## Start here: agent quickstart
 
-| Priority | YC cohorts | Where to start |
-|---|---|---|
-| **2027 · 最新** | **Winter 2027 (W27)** first. Other 2027 cohorts are shown only as they appear publicly. | [W27 official source links](sources/yc/W27/manifest.json) · [W27 teardowns](batches/W27/) |
-| **2026 · 近期** | **Fall → Summer → Spring → Winter 2026** | [YC official directory](https://www.ycombinator.com/companies). Historical index integration is shown separately from individually checked reviews. |
+Read [AGENTS.md](AGENTS.md) and the [product teardown skill](skills/product-teardown/SKILL.md). The lookup commands return JSON and run locally without fetching YC pages.
 
-The latest cohorts are the starting point, not a promise that an upcoming cohort is complete.
+```sh
+python tools/find_source.py --list-batches
+python tools/find_source.py --batch W27 --catalog
+python tools/find_source.py plyxl --batch W27
+python tools/find_source.py --batch F26 --catalog
+```
 
-## Winter 2027 · first three studies
+Use the returned official YC links for the original evidence. Separate what the sources say, what you infer, and how to test it. Never assume a catalog entry has been individually checked or that a proposed experiment has passed.
 
-| Company | Product wedge | Experiment status |
-|---|---|---|
-| [Plyxl](batches/W27/plyxl.md) | Turn a shop's existing workflow into custom software | Proposed |
-| [Operon](batches/W27/operon.md) | Make plant drawings usable across documents and revisions | Proposed |
-| [AgentWeb](batches/W27/agentweb.md) | Turn repeated authorized website actions into callable tools | Proposed |
+### 2027
 
-These are three selected cases, not an estimate for the batch. See [the study index](data/index.json).
+[Winter 2027 catalog](data/catalog/W27.json) has 30 companies in the December 14, 2026 snapshot. The [reviewed source manifest](sources/yc/W27/manifest.json) is a separate set of six individually checked companies. Start with [Plyxl](batches/W27/plyxl.md), [Operon](batches/W27/operon.md), or [AgentWeb](batches/W27/agentweb.md).
 
-## Repository layout｜專案資料夾
+### 2026
 
-| Path | Purpose |
-|---|---|
-| `data/index.json` | Index of published teardowns, not a complete YC company directory. |
-| `sources/` | Public source links and coverage manifests, not mirrored site pages. |
-| `batches/W27/` | Authored company teardowns ordered by cohort; imports never overwrite these. |
-| `experiments/` | Separately dated experiment proposals, methods, and results. |
-| `tools/` | Command-line collection and archive tooling written for agents and humans. |
-| `skills/product-teardown/` | Reusable workflow for extracting features, strengths, tradeoffs, cohort trends, and validation plans. |
-| `tests/` | Offline tests and synthetic fixtures. |
-| `docs/` | Usage, provenance, and source handling details. |
-| `raw/` | Local ignored area for full captures you are authorized to possess; not a public mirror. |
+854 companies in the same snapshot: [Fall](data/catalog/F26.json) · [Summer](data/catalog/S26.json) · [Spring](data/catalog/SP26.json) · [Winter](data/catalog/W26.json). The full historical catalog has 6,417 distinct records (2005–2027). These are snapshot counts, not a claim of live directory completeness.
 
-### Source coverage
+## Repository map
 
-The initial public source manifest contains six independently reviewed W27 source links; this is not the full W27 or historical directory. Keep authorization records with any local source export and verify permission to redistribute before putting any source bytes in a public repository. [YC's terms](https://www.ycombinator.com/legal/) restrict scraping and copying without express authorization.
+| Path | Use it for |
+| --- | --- |
+| `data/catalog/` | Machine-readable company and cohort index with source URLs. |
+| `sources/yc/` | Individually checked official source links, with provenance. |
+| `batches/`, `data/index.json` | Original teardowns and their index. |
+| `skills/` | Reusable analysis: product wedge, features, strengths, patterns, and feasibility. |
+| `experiments/` | Testable hypotheses and evidence; proposals are not results. |
+| `tools/`, `tests/` | CLI lookup, importing and validation. |
 
-## Use it with an agent
-
-- **Find sources (offline):** run `python tools/find_source.py plyxl --batch W27` or `python tools/find_source.py agent-infra --batch W27`. Read the returned `source_url` for the original on YC when needed. The [source manifest](sources/yc/W27/manifest.json) also works directly as a JSON input; it does not contain YC's original pages. For materials you are authorized to collect, see [archive notes](docs/yc-collection.md).
-- **Analyze:** load [the portable Agent Skill](skills/product-teardown/SKILL.md) in your client or ask the agent to read it. Its method is source-independent; the YC CLI is one input adapter.
-- **Verify:** `python -m unittest discover -s tests -v`. Fixtures verify the parser and safety properties without network calls. Live fetching requires access to official YC pages.
-- **Keep findings:** source snapshots and generated indexes must not overwrite authored analyses or experiment results. Do not treat a company claim as an experiment result.
+Independent research project, not affiliated with Y Combinator. This repo links to official sources; it does not mirror YC pages or assets.

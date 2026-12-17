@@ -1,35 +1,60 @@
 #!/usr/bin/env python3
-"""Find links in this repository's curated source index. No network access."""
+"""Read curated YC sources and the offline historical index. No network."""
 import argparse
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def emit(value):
+    print(json.dumps(value, ensure_ascii=True, indent=2))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("query", nargs="?", default="", help="Name, slug, or tag")
-    parser.add_argument("--batch", default="W27", help="Batch code, e.g. W27")
+    parser.add_argument("query", nargs="?", default="", help="Name, slug, or editorial tag")
+    parser.add_argument("--batch", default="W27", help="Cohort code, e.g. W27, F26, SP26")
+    parser.add_argument("--catalog", action="store_true", help="Include prior directory records")
+    parser.add_argument("--list-batches", action="store_true", help="Return batch codes and counts")
     args = parser.parse_args()
+    catalog = ROOT / "data" / "catalog"
+    if args.list_batches:
+        emit(read(catalog / "index.json"))
+        return
     code = args.batch.upper()
     if not code or not code.isascii() or not code.isalnum():
         parser.error("batch must be an ASCII alphanumeric code")
-    path = ROOT / "sources" / "yc" / code / "manifest.json"
-    if not path.is_file():
-        parser.error("batch not available")
-    manifest = json.loads(path.read_text(encoding="utf-8"))
+    curated_file = ROOT / "sources" / "yc" / code / "manifest.json"
+    historical_file = catalog / f"{code}.json"
+    curated = read(curated_file) if curated_file.exists() else None
+    older = read(historical_file) if historical_file.exists() and (args.catalog or curated is None) else None
+    if curated is None and older is None:
+        parser.error("batch not available; see --list-batches")
+    rows = {}
+    for dataset in (older, curated):
+        if dataset is None:
+            continue
+        for item in dataset["sources"]:
+            row = dict(item, evidence_status=dataset["coverage"], evidence_as_of=dataset["as_of"])
+            rows[row["slug"]] = row
     q = args.query.casefold()
     matches = [
-        row for row in manifest["sources"]
+        row for row in sorted(rows.values(), key=lambda item: item["slug"])
         if q in " ".join([row["slug"], row["company"], *row.get("tags", [])]).casefold()
     ]
-    print(json.dumps({
-        "batch": code,
-        "as_of": manifest["as_of"],
-        "coverage": manifest["coverage"],
-        "full_cohort": manifest["full_cohort"],
+    emit({
+        "schema_version": 1, "batch": code, "full_cohort": False,
+        "indexed_scope": "dated directory and curated entries" if older else "individually reviewed entries only",
+        "indexed_count": len(rows),
+        "source_dates": {k: v["as_of"] for k, v in (("historical", older), ("curated", curated)) if v},
         "matches": matches,
-    }, ensure_ascii=True, indent=2))
+    })
+
 
 if __name__ == "__main__":
     main()
