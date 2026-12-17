@@ -6,6 +6,15 @@
 
 Independent research. Not affiliated with Y Combinator.
 
+## Start here: 2027 and 2026｜先看最新兩年
+
+| Priority | YC cohorts | Where to start |
+|---|---|---|
+| **2027 · 最新** | **Winter 2027 (W27)** first. Other 2027 cohorts are shown only as they appear publicly. | [W27 official source links](sources/yc/W27/manifest.json) · [W27 teardowns](batches/W27/) |
+| **2026 · 近期** | **Fall → Summer → Spring → Winter 2026** | [YC official directory](https://www.ycombinator.com/companies). Historical index integration is shown separately from individually checked reviews. |
+
+The latest cohorts are the starting point, not a promise that an upcoming cohort is complete.
+
 ## Winter 2027 · first three studies
 
 | Company | Product wedge | Experiment status |
