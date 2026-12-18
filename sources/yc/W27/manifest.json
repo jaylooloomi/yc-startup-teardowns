@@ -5,7 +5,7 @@
   "coverage": "selected-reviewed-sources",
   "full_cohort": false,
   "raw_pages_redistributed": false,
-  "reviewed_count": 8,
+  "reviewed_count": 9,
   "sources": [
     {
       "slug": "plyxl",
@@ -115,6 +115,20 @@
       "tags": [
         "agent-infra",
         "go-to-market"
+      ],
+      "artifact": null
+    },
+    {
+      "slug": "phase-robotics",
+      "company": "Phase Robotics",
+      "source_url": "https://www.ycombinator.com/companies/phase-robotics",
+      "batch": "W27",
+      "checked_on": "2026-12-18",
+      "website": null,
+      "editorial_summary": "為機器人手部設計小型精密致動器。",
+      "tags": [
+        "robotics",
+        "hardware"
       ],
       "artifact": null
     }
