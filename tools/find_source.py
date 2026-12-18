@@ -33,10 +33,12 @@ def main():
     historical_file = catalog / f"{code}.json"
     curated = read(curated_file) if curated_file.exists() else None
     older = read(historical_file) if historical_file.exists() and (args.catalog or curated is None) else None
-    if curated is None and older is None:
+    supplements_file = catalog / "verified-supplements.json"
+    supplements = read(supplements_file)["batches"].get(code) if supplements_file.exists() else None
+    if curated is None and older is None and supplements is None:
         parser.error("batch not available; see --list-batches")
     rows = {}
-    for dataset in (older, curated):
+    for dataset in (older, supplements, curated):
         if dataset is None:
             continue
         for item in dataset["sources"]:
@@ -51,7 +53,7 @@ def main():
         "schema_version": 1, "batch": code, "full_cohort": False,
         "indexed_scope": "dated directory and curated entries" if older else "individually reviewed entries only",
         "indexed_count": len(rows),
-        "source_dates": {k: v["as_of"] for k, v in (("historical", older), ("curated", curated)) if v},
+        "source_dates": {k: v["as_of"] for k, v in (("historical", older), ("supplements", supplements), ("curated", curated)) if v},
         "matches": matches,
     })
 
