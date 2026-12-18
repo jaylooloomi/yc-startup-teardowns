@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "scope": "Individually verified additions to the frozen directory snapshot; not complete batch rosters.",
+  "batches": {
+    "W26": {
+      "as_of": "2026-12-18",
+      "coverage": "verified-public-profile-supplement",
+      "sources": [
+        {
+          "slug": "protent",
+          "company": "Protent",
+          "source_url": "https://www.ycombinator.com/companies/protent"
+        }
+      ]
+    },
+    "W25": {
+      "as_of": "2026-12-18",
+      "coverage": "verified-public-profile-supplement",
+      "sources": [
+        {
+          "slug": "bindwell",
+          "company": "Bindwell",
+          "source_url": "https://www.ycombinator.com/companies/bindwell"
+        }
+      ]
+    }
+  }
+}
