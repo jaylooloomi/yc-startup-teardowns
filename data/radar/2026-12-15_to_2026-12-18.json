@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2026-12-15",
+      "tz": "Asia/Taipei",
+      "coverage": "基線 6,417 家；Launch YC 完整列表無法讀取，未確認新發表。",
+      "items": [
+        {
+          "name": "Sculpta",
+          "batch": "W27",
+          "type": "baseline",
+          "source_url": "https://www.ycombinator.com/companies/sculpta",
+          "summary_zh": "藥物研發用的研究資料；在 12/14 基線已收錄。"
+        },
+        {
+          "name": "Trepo",
+          "batch": "F26",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/trepo",
+          "summary_zh": "記錄家中食材並推薦消耗和補貨。"
+        },
+        {
+          "name": "Grip",
+          "batch": "S26",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/grip",
+          "summary_zh": "回收場廢棄物的自動抓取與處理。"
+        },
+        {
+          "name": "Telamont",
+          "batch": "F26",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/telamont",
+          "summary_zh": "施工前比對圖文、合約與技術要求。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "tz": "Asia/Taipei",
+      "coverage": "名錄未能逐家比對；透過單一 Launch HN 確認一則發表，不能視作完整 Launch YC。",
+      "items": [
+        {
+          "name": "Sculpta",
+          "batch": "W27",
+          "type": "baseline",
+          "source_url": "https://www.ycombinator.com/companies/sculpta",
+          "summary_zh": "仍在同一份基線，不算當日新增。"
+        },
+        {
+          "name": "AgentJam",
+          "batch": "W25",
+          "type": "launch",
+          "source_url": "https://www.ycombinator.com/companies/agentjam",
+          "summary_zh": "AI 助理可搜尋與委派任務給其他專用助理。",
+          "launch_date": "2026-12-14",
+          "additional_source_url": "https://news.ycombinator.com/item?id=50891739"
+        },
+        {
+          "name": "OpEra",
+          "batch": "F26",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/opera",
+          "summary_zh": "工廠、倉庫及車隊的排程與作業協調。"
+        },
+        {
+          "name": "Doomersion",
+          "batch": "W26",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/doomersion",
+          "summary_zh": "能依程度瀏覽外語短影片。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "tz": "Asia/Taipei",
+      "coverage": "未核實新入列；差異含改名與索引缺漏。",
+      "items": [
+        {
+          "name": "Kimpton",
+          "batch": "SP26",
+          "type": "launch",
+          "source_url": "https://www.ycombinator.com/launches/a5H-koliseum-fund-manager-an-investment-management-benchmark-for-frontier-ai-models",
+          "summary_zh": "用模擬市場測試模型的投資管理決策。",
+          "launch_date": "2026-12-17"
+        },
+        {
+          "name": "Revyl",
+          "batch": "F24",
+          "type": "launch",
+          "source_url": "https://www.ycombinator.com/launches/a1Y-revyl-verification-infrastructure-for-cloud-agents",
+          "summary_zh": "給雲端開發 Agent 隔離的產品驗證環境。",
+          "launch_date": "2026-12-17"
+        },
+        {
+          "name": "Sotto",
+          "batch": "S25",
+          "type": "launch",
+          "source_url": "https://www.ycombinator.com/launches/a4C-sotto-a-ring-you-whisper-to-claude-with",
+          "summary_zh": "發表以低聲語音向助理下指令的戒指；上市規格未驗。",
+          "launch_date": "2026-12-16"
+        },
+        {
+          "name": "Klex Bots / stagewise",
+          "batch": "S25",
+          "type": "launch",
+          "source_url": "https://www.ycombinator.com/launches/ZyL-klex-bots",
+          "summary_zh": "各自保有身分與記憶的開源 AI 隊友。",
+          "launch_date": "2026-12-15"
+        },
+        {
+          "name": "HappyCAD / Energent AI",
+          "batch": "S23",
+          "type": "launch",
+          "source_url": "https://www.ycombinator.com/launches/ZxJ-happycad-simulation-fea-cfd-and-heat-transfer-inside-the-ai-teammate-that-designs-the-part",
+          "summary_zh": "在 3D 設計介面發起工程模擬。",
+          "launch_date": "2026-12-15"
+        },
+        {
+          "name": "Trellus",
+          "batch": "W22",
+          "type": "launch",
+          "source_url": "https://www.ycombinator.com/launches/Zvf-trellus-a-parallel-dialer-for-the-crm-you-built-yourself",
+          "summary_zh": "將既有 CRM 的電話連結整理成外撥佇列。",
+          "launch_date": "2026-12-15"
+        },
+        {
+          "name": "GoAI / GoLinks",
+          "batch": "W19",
+          "type": "launch",
+          "source_url": "https://www.ycombinator.com/launches/Zyv-your-always-on-proactive-assistant-meet-goai",
+          "summary_zh": "主動提供提示的企業助理。",
+          "launch_date": "2026-12-15"
+        },
+        {
+          "name": "Tilo",
+          "batch": "F26",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/tilo",
+          "summary_zh": "讓人和多個 Agent 共用 Linux 工作區。"
+        },
+        {
+          "name": "Plyxl",
+          "batch": "W27",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/plyxl",
+          "summary_zh": "以小型製造商原有試算表和流程作為客製營運系統起點。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "tz": "Asia/Taipei",
+      "coverage": "官方總數顯示 6,419、W27 32；追蹤快照差異不完整。未核實新的發表。",
+      "items": [
+        {
+          "name": "calmea",
+          "batch": "W27",
+          "type": "first_seen",
+          "source_url": "https://www.ycombinator.com/companies/calmea",
+          "summary_zh": "面向床墊廠的非接觸睡眠感測模組；首次在追蹤清單看見，非官方加入日期。"
+        },
+        {
+          "name": "Light Anchor",
+          "batch": "F26",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/light-anchor",
+          "summary_zh": "多品牌共用行銷、庫存與物流平台。"
+        },
+        {
+          "name": "Ordo Labs",
+          "batch": "F26",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/ordo-labs",
+          "summary_zh": "整理實驗室儀器資料與報告草稿，由人簽核。"
+        }
+      ]
+    }
+  ]
+}
