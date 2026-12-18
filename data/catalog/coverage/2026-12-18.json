@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-18",
+  "scope": "public company directory listings with YC batch years 2022–2027; not private or not-yet-published companies",
+  "directory_url": "https://www.ycombinator.com/companies",
+  "baseline": {
+    "path": "data/catalog/index.json",
+    "snapshot_date": "2026-12-14",
+    "scope_count": 3219,
+    "counts_by_year": {
+      "2022": 630,
+      "2023": 493,
+      "2024": 589,
+      "2025": 622,
+      "2026": 854,
+      "2027": 31
+    },
+    "batches": [
+      {
+        "batch": "W27",
+        "count": 30,
+        "path": "data/catalog/W27.json"
+      },
+      {
+        "batch": "S27",
+        "count": 1,
+        "path": "data/catalog/S27.json"
+      },
+      {
+        "batch": "W26",
+        "count": 197,
+        "path": "data/catalog/W26.json"
+      },
+      {
+        "batch": "F26",
+        "count": 239,
+        "path": "data/catalog/F26.json"
+      },
+      {
+        "batch": "S26",
+        "count": 226,
+        "path": "data/catalog/S26.json"
+      },
+      {
+        "batch": "SP26",
+        "count": 192,
+        "path": "data/catalog/SP26.json"
+      },
+      {
+        "batch": "W25",
+        "count": 165,
+        "path": "data/catalog/W25.json"
+      },
+      {
+        "batch": "F25",
+        "count": 146,
+        "path": "data/catalog/F25.json"
+      },
+      {
+        "batch": "S25",
+        "count": 168,
+        "path": "data/catalog/S25.json"
+      },
+      {
+        "batch": "SP25",
+        "count": 143,
+        "path": "data/catalog/SP25.json"
+      },
+      {
+        "batch": "W24",
+        "count": 248,
+        "path": "data/catalog/W24.json"
+      },
+      {
+        "batch": "F24",
+        "count": 94,
+        "path": "data/catalog/F24.json"
+      },
+      {
+        "batch": "S24",
+        "count": 247,
+        "path": "data/catalog/S24.json"
+      },
+      {
+        "batch": "W23",
+        "count": 274,
+        "path": "data/catalog/W23.json"
+      },
+      {
+        "batch": "S23",
+        "count": 219,
+        "path": "data/catalog/S23.json"
+      },
+      {
+        "batch": "W22",
+        "count": 397,
+        "path": "data/catalog/W22.json"
+      },
+      {
+        "batch": "S22",
+        "count": 233,
+        "path": "data/catalog/S22.json"
+      }
+    ]
+  },
+  "coverage_status": "incomplete_reconciliation",
+  "confirmed_additions": [
+    {
+      "slug": "calmea",
+      "company": "calmea",
+      "batch": "W27",
+      "source_url": "https://www.ycombinator.com/companies/calmea",
+      "checked_on": "2026-12-18",
+      "status": "verified_official_profile_missing_from_baseline"
+    }
+  ],
+  "verified_existing": [
+    {
+      "slug": "memorable",
+      "company": "Memorable",
+      "batch": "S27",
+      "source_url": "https://www.ycombinator.com/companies/memorable",
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "known_gaps": [
+    {
+      "batch": "W27",
+      "baseline_count": 30,
+      "official_count_observed": "32 (reported in 2026-12-18 radar)",
+      "verified_additions": 1,
+      "status": "Official roster not fully enumerated; count gap does not identify a company."
+    }
+  ],
+  "daily_archive": "data/radar/2026-12-15_to_2026-12-18.json"
+}
