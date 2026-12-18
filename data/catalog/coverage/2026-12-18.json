@@ -113,6 +113,15 @@
       "checked_on": "2026-12-18",
       "status": "verified_official_profile_missing_from_baseline",
       "indexed_in": "sources/yc/W27/manifest.json"
+    },
+    {
+      "slug": "pancake",
+      "company": "Pancake",
+      "batch": "W27",
+      "source_url": "https://www.ycombinator.com/companies/pancake",
+      "checked_on": "2026-12-18",
+      "status": "verified_official_profile_missing_from_baseline",
+      "indexed_in": "sources/yc/W27/manifest.json"
     }
   ],
   "verified_existing": [
@@ -129,9 +138,9 @@
       "batch": "W27",
       "baseline_count": 30,
       "official_count_observed": "32 (reported in 2026-12-18 radar)",
-      "verified_additions": 1,
-      "status": "Calmea verified and added to the searchable manifest; the official directory counter has shown 31 and 32 on different page responses. Official company slugs have not yet been fully reconciled.",
-      "agent_searchable_count": 31
+      "verified_additions": 2,
+      "status": "Agent searchable union is now 32, but public count equality is not roster reconciliation. Definite remains a lead pending directory verification. Clusy is not added separately from Fluid.",
+      "agent_searchable_count": 32
     },
     {
       "batch": "SP26",
@@ -156,5 +165,13 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18"
+  ],
+  "pending_roster_leads": [
+    {
+      "slug": "definite",
+      "batch": "W27",
+      "source_url": "https://www.ycombinator.com/companies/definite/jobs",
+      "status": "lead_pending_public_directory_verification_not_counted"
+    }
   ]
 }
