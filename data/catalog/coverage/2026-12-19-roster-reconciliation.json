@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "scope_years": [
+    2020,
+    2027
+  ],
+  "snapshot_as_of": "2026-12-14",
+  "scope_note": "Only batches known to the frozen catalogue or supplied evidence; no files modified.",
+  "batches": [
+    {
+      "batch": "W27",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 30,
+      "searchable_count": 33,
+      "status": "partial",
+      "source_url": "https://www.ycombinator.com/companies",
+      "checked_on": "2026-12-18",
+      "observed_count": 3,
+      "expected_count": null,
+      "matched_count": 3,
+      "verified_addition_candidates": [],
+      "possible_moves": [],
+      "conflicts": [],
+      "not_seen": null
+    },
+    {
+      "batch": "S27",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 1,
+      "searchable_count": 1,
+      "status": "partial",
+      "source_url": "https://www.ycombinator.com/companies",
+      "checked_on": "2026-12-18",
+      "observed_count": 1,
+      "expected_count": null,
+      "matched_count": 1,
+      "verified_addition_candidates": [],
+      "possible_moves": [],
+      "conflicts": [],
+      "not_seen": null
+    },
+    {
+      "batch": "W26",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 197,
+      "searchable_count": 198,
+      "status": "partial",
+      "source_url": "https://www.ycombinator.com/companies",
+      "checked_on": "2026-12-18",
+      "observed_count": 1,
+      "expected_count": null,
+      "matched_count": 1,
+      "verified_addition_candidates": [],
+      "possible_moves": [],
+      "conflicts": [],
+      "not_seen": null
+    },
+    {
+      "batch": "F26",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 239,
+      "searchable_count": 239,
+      "status": "not_checked"
+    },
+    {
+      "batch": "S26",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 226,
+      "searchable_count": 226,
+      "status": "not_checked"
+    },
+    {
+      "batch": "SP26",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 192,
+      "searchable_count": 192,
+      "status": "not_checked"
+    },
+    {
+      "batch": "W25",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 165,
+      "searchable_count": 166,
+      "status": "partial",
+      "source_url": "https://www.ycombinator.com/companies",
+      "checked_on": "2026-12-18",
+      "observed_count": 1,
+      "expected_count": null,
+      "matched_count": 1,
+      "verified_addition_candidates": [],
+      "possible_moves": [],
+      "conflicts": [],
+      "not_seen": null
+    },
+    {
+      "batch": "F25",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 146,
+      "searchable_count": 146,
+      "status": "not_checked"
+    },
+    {
+      "batch": "S25",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 168,
+      "searchable_count": 168,
+      "status": "not_checked"
+    },
+    {
+      "batch": "SP25",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 143,
+      "searchable_count": 143,
+      "status": "not_checked"
+    },
+    {
+      "batch": "W24",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 248,
+      "searchable_count": 248,
+      "status": "not_checked"
+    },
+    {
+      "batch": "F24",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 94,
+      "searchable_count": 94,
+      "status": "not_checked"
+    },
+    {
+      "batch": "S24",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 247,
+      "searchable_count": 247,
+      "status": "not_checked"
+    },
+    {
+      "batch": "W23",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 274,
+      "searchable_count": 274,
+      "status": "not_checked"
+    },
+    {
+      "batch": "S23",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 219,
+      "searchable_count": 219,
+      "status": "not_checked"
+    },
+    {
+      "batch": "W22",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 397,
+      "searchable_count": 397,
+      "status": "not_checked"
+    },
+    {
+      "batch": "S22",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 233,
+      "searchable_count": 233,
+      "status": "not_checked"
+    },
+    {
+      "batch": "W21",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 334,
+      "searchable_count": 334,
+      "status": "not_checked"
+    },
+    {
+      "batch": "S21",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 390,
+      "searchable_count": 390,
+      "status": "not_checked"
+    },
+    {
+      "batch": "W20",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 229,
+      "searchable_count": 229,
+      "status": "not_checked"
+    },
+    {
+      "batch": "S20",
+      "snapshot_as_of": "2026-12-14",
+      "snapshot_count": 209,
+      "searchable_count": 209,
+      "status": "not_checked"
+    }
+  ],
+  "evidence_file": "2026-12-19-profile-evidence.json",
+  "reconciliation_note": "This rerun uses six profiles individually checked on 2026-12-18, not a newly acquired official roster. One eligible scope year without a verified batch input is not a coverage claim."
+}
