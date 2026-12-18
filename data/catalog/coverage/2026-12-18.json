@@ -130,7 +130,29 @@
       "official_count_observed": "32 (reported in 2026-12-18 radar)",
       "verified_additions": 1,
       "status": "Official roster not fully enumerated; count gap does not identify a company."
+    },
+    {
+      "batch": "SP26",
+      "baseline_count": 192,
+      "official_count_observed": 191,
+      "status": "Different counts only; no specific company identified and no old row removed."
     }
   ],
-  "daily_archive": "data/radar/2026-12-15_to_2026-12-18.json"
+  "daily_archive": "data/radar/2026-12-15_to_2026-12-18.json",
+  "official_filter_counts": {
+    "W27": 32,
+    "S27": 1,
+    "F26": 239,
+    "S26": 226,
+    "SP26": 191,
+    "W26": 197,
+    "F25": 146
+  },
+  "method_note": "Filter counts are not enumerated rosters. Historical Demo Day or funded counts may include companies not currently listed and are not used as completeness targets.",
+  "daily_archive_verified_dates": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+  ]
 }
