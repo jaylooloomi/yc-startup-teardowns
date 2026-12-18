@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "cohort": "W27",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "coverage": "selected-reviewed-sources",
   "full_cohort": false,
   "raw_pages_redistributed": false,
-  "reviewed_count": 6,
+  "reviewed_count": 7,
   "sources": [
     {
       "slug": "plyxl",
@@ -89,6 +89,20 @@
       "checked_on": "2026-12-17",
       "artifact": null,
       "batch": "W27"
+    },
+    {
+      "slug": "calmea",
+      "company": "calmea",
+      "source_url": "https://www.ycombinator.com/companies/calmea",
+      "batch": "W27",
+      "checked_on": "2026-12-18",
+      "website": "https://www.calmea.com/",
+      "editorial_summary": "為床墊製造商提供感測與控制模組，讓床具可追蹤睡眠相關訊號。",
+      "tags": [
+        "sleep-tech",
+        "hardware"
+      ],
+      "artifact": null
     }
   ],
   "scope": "Y Combinator official company pages only"
