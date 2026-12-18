@@ -5,7 +5,7 @@
   "coverage": "selected-reviewed-sources",
   "full_cohort": false,
   "raw_pages_redistributed": false,
-  "reviewed_count": 7,
+  "reviewed_count": 8,
   "sources": [
     {
       "slug": "plyxl",
@@ -101,6 +101,20 @@
       "tags": [
         "sleep-tech",
         "hardware"
+      ],
+      "artifact": null
+    },
+    {
+      "slug": "pancake",
+      "company": "Pancake",
+      "source_url": "https://www.ycombinator.com/companies/pancake",
+      "batch": "W27",
+      "checked_on": "2026-12-18",
+      "website": "https://pancake.ai/",
+      "editorial_summary": "將行銷與銷售資料集中，讓 Agent 能依據同一套資料分析成效並執行工作流程。",
+      "tags": [
+        "agent-infra",
+        "go-to-market"
       ],
       "artifact": null
     }
