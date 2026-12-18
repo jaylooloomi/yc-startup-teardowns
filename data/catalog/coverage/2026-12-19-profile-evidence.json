@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "batches": {
+    "W27": {
+      "source_url": "https://www.ycombinator.com/companies",
+      "checked_on": "2026-12-18",
+      "complete": false,
+      "sources": [
+        {
+          "slug": "calmea",
+          "company": "calmea",
+          "source_url": "https://www.ycombinator.com/companies/calmea"
+        },
+        {
+          "slug": "pancake",
+          "company": "Pancake",
+          "source_url": "https://www.ycombinator.com/companies/pancake"
+        },
+        {
+          "slug": "phase-robotics",
+          "company": "Phase Robotics",
+          "source_url": "https://www.ycombinator.com/companies/phase-robotics"
+        }
+      ]
+    },
+    "W26": {
+      "source_url": "https://www.ycombinator.com/companies",
+      "checked_on": "2026-12-18",
+      "complete": false,
+      "sources": [
+        {
+          "slug": "protent",
+          "company": "Protent",
+          "source_url": "https://www.ycombinator.com/companies/protent"
+        }
+      ]
+    },
+    "W25": {
+      "source_url": "https://www.ycombinator.com/companies",
+      "checked_on": "2026-12-18",
+      "complete": false,
+      "sources": [
+        {
+          "slug": "bindwell",
+          "company": "Bindwell",
+          "source_url": "https://www.ycombinator.com/companies/bindwell"
+        }
+      ]
+    },
+    "S27": {
+      "source_url": "https://www.ycombinator.com/companies",
+      "checked_on": "2026-12-18",
+      "complete": false,
+      "sources": [
+        {
+          "slug": "memorable",
+          "company": "Memorable",
+          "source_url": "https://www.ycombinator.com/companies/memorable"
+        }
+      ]
+    }
+  }
+}
