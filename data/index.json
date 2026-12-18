@@ -19,5 +19,68 @@
     "batch": "W27",
     "teardown": "batches/W27/agentweb.md",
     "experiment_status": "proposed"
+  },
+  {
+    "slug": "godpack",
+    "name": "Godpack",
+    "batch": "W27",
+    "teardown": "batches/W27/godpack.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "infinilearn",
+    "name": "Infinilearn",
+    "batch": "W27",
+    "teardown": "batches/W27/infinilearn.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "luminary",
+    "name": "Luminary",
+    "batch": "W27",
+    "teardown": "batches/W27/luminary.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "xulux",
+    "name": "Xulux",
+    "batch": "W27",
+    "teardown": "batches/W27/xulux.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "spita-labs",
+    "name": "SPITA Labs",
+    "batch": "W27",
+    "teardown": "batches/W27/spita-labs.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "vibe-robotics",
+    "name": "Vibe Robotics",
+    "batch": "W27",
+    "teardown": "batches/W27/vibe-robotics.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "nuum-robotics",
+    "name": "Nuum Robotics",
+    "batch": "W27",
+    "teardown": "batches/W27/nuum-robotics.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "risklytics",
+    "name": "Risklytics",
+    "batch": "W27",
+    "teardown": "batches/W27/risklytics.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "asterline",
+    "name": "Asterline",
+    "batch": "W27",
+    "teardown": "batches/W27/asterline.md",
+    "experiment_status": "proposed"
   }
 ]
