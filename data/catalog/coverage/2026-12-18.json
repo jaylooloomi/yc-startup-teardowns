@@ -138,8 +138,8 @@
       "batch": "W26",
       "source_url": "https://www.ycombinator.com/companies/protent",
       "checked_on": "2026-12-18",
-      "status": "verified_official_profile_pending_search_index",
-      "indexed_in": null
+      "status": "verified_official_profile_missing_from_baseline",
+      "indexed_in": "data/catalog/verified-supplements.json"
     },
     {
       "slug": "bindwell",
@@ -147,8 +147,8 @@
       "batch": "W25",
       "source_url": "https://www.ycombinator.com/companies/bindwell",
       "checked_on": "2026-12-18",
-      "status": "verified_official_profile_pending_search_index",
-      "indexed_in": null,
+      "status": "verified_official_profile_missing_from_baseline",
+      "indexed_in": "data/catalog/verified-supplements.json",
       "batch_evidence_url": "https://www.ycombinator.com/companies/industry/Therapeutics"
     }
   ],
@@ -201,5 +201,9 @@
       "source_url": "https://www.ycombinator.com/companies/definite/jobs",
       "status": "lead_pending_public_directory_verification_not_counted"
     }
+  ],
+  "target_reconciliation_years": [
+    2020,
+    2027
   ]
 }
