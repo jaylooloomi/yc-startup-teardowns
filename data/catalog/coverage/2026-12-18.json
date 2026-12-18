@@ -111,7 +111,8 @@
       "batch": "W27",
       "source_url": "https://www.ycombinator.com/companies/calmea",
       "checked_on": "2026-12-18",
-      "status": "verified_official_profile_missing_from_baseline"
+      "status": "verified_official_profile_missing_from_baseline",
+      "indexed_in": "sources/yc/W27/manifest.json"
     }
   ],
   "verified_existing": [
@@ -129,7 +130,8 @@
       "baseline_count": 30,
       "official_count_observed": "32 (reported in 2026-12-18 radar)",
       "verified_additions": 1,
-      "status": "Official roster not fully enumerated; count gap does not identify a company."
+      "status": "Calmea verified and added to the searchable manifest; the official directory counter has shown 31 and 32 on different page responses. Official company slugs have not yet been fully reconciled.",
+      "agent_searchable_count": 31
     },
     {
       "batch": "SP26",
