@@ -122,6 +122,34 @@
       "checked_on": "2026-12-18",
       "status": "verified_official_profile_missing_from_baseline",
       "indexed_in": "sources/yc/W27/manifest.json"
+    },
+    {
+      "slug": "phase-robotics",
+      "company": "Phase Robotics",
+      "batch": "W27",
+      "source_url": "https://www.ycombinator.com/companies/phase-robotics",
+      "checked_on": "2026-12-18",
+      "status": "verified_official_profile_missing_from_baseline",
+      "indexed_in": "sources/yc/W27/manifest.json"
+    },
+    {
+      "slug": "protent",
+      "company": "Protent",
+      "batch": "W26",
+      "source_url": "https://www.ycombinator.com/companies/protent",
+      "checked_on": "2026-12-18",
+      "status": "verified_official_profile_pending_search_index",
+      "indexed_in": null
+    },
+    {
+      "slug": "bindwell",
+      "company": "Bindwell",
+      "batch": "W25",
+      "source_url": "https://www.ycombinator.com/companies/bindwell",
+      "checked_on": "2026-12-18",
+      "status": "verified_official_profile_pending_search_index",
+      "indexed_in": null,
+      "batch_evidence_url": "https://www.ycombinator.com/companies/industry/Therapeutics"
     }
   ],
   "verified_existing": [
@@ -138,9 +166,9 @@
       "batch": "W27",
       "baseline_count": 30,
       "official_count_observed": "32 (reported in 2026-12-18 radar)",
-      "verified_additions": 2,
-      "status": "Agent searchable union is now 32, but public count equality is not roster reconciliation. Definite remains a lead pending directory verification. Clusy is not added separately from Fluid.",
-      "agent_searchable_count": 32
+      "verified_additions": 3,
+      "status": "Agent searchable union now contains 33 entries; older public counts and named profiles are from differing source snapshots, not a verified full roster. Definite remains a lead not counted. Clusy is not added separately from Fluid.",
+      "agent_searchable_count": 33
     },
     {
       "batch": "SP26",
