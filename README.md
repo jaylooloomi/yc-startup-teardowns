@@ -36,6 +36,7 @@ Use the returned official YC links for the original evidence. Separate what the 
 | `data/catalog/` | Machine-readable company and cohort index with source URLs. |
 | `sources/yc/` | Individually checked official source links, with provenance. |
 | `batches/`, `data/index.json` | Original teardowns and their index. |
+| `reports/` | Cohort trend reports with stated denominators, e.g. [W27 agent infrastructure](reports/W27-agent-infra.md). |
 | `skills/` | Reusable analysis: product wedge, features, strengths, patterns, and feasibility. |
 | `experiments/` | Testable hypotheses and evidence; proposals are not results. |
 | `tools/`, `tests/` | CLI lookup, importing and validation. Run `python -m unittest discover -s tests` and `python tools/check_consistency.py`. |

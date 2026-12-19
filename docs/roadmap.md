@@ -8,6 +8,7 @@
 - W27 来源 manifest：9 个逐一确认的连结，与拆解是两个独立集合，非完整批次。
 - 实验：17 个均为 `proposed`；Plyxl 实验材料已备妥，待真人执行。
 - 测试：已覆盖所有工具；`tools/check_consistency.py` 检查 index、manifest 与 catalog 一致（方向 2、5 第一步已完成）。
+- 趋势：第一份报告 [W27 Agent 基础设施](../reports/W27-agent-infra.md)（34/34 已分类：基础设施 7、应用 6、其他 20、未知 1）；下一步是用同一规则做跨批次比较。
 
 ## 方向
 
