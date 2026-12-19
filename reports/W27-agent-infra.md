@@ -3,6 +3,7 @@
 - **As of:** 2026-12-20
 - **類型:** 桌面研究趨勢報告；不是市場規模估計，也不是實驗結果
 - **資料來源:** 34 家公司的官方 YC 頁（全部於 2026-12-20 讀取成功）；其中 17 家另有完整拆解（[data/index.json](../data/index.json)）
+- **版本:** 第二版，依 [F26 報告](F26-vs-W27-agent-infra.md)「邊界規則」一節重審（見「第二版變更」）
 
 ## 範圍定義
 
@@ -23,39 +24,56 @@
 
 | 分類 | 數量（/34） | 比例 | 公司 |
 |---|---|---|---|
-| Agent 基礎設施 | **7** | 21% | AgentWeb、Tesser、Pancake、Sisyphus Labs、Luminary、Xulux、Lucebox |
-| Agent 驅動的應用 | **6** | 18% | Melso、Asterline、Care GP、LinkLane、Rote、Render |
-| 其他 | 20 | 59% | 見附錄 |
+| Agent 基礎設施 | **5** | 15% | AgentWeb、Tesser、Pancake、Luminary、Xulux |
+| Agent 驅動的應用 | **7** | 21% | Melso、Asterline、Care GP、LinkLane、Rote、Render、Sisyphus Labs |
+| 其他 | 21 | 62% | 見附錄 |
 | 未知 | 1 | 3% | Opsis |
 
-**兩類合計 13/34（38%）的公司，主要產品直接建立在 agent 上。**
+**兩類合計 12/34（35%）的公司，主要產品直接建立在 agent 上。**
 
-**敏感度：** 有 4 家是邊界案例（見下）。把邊界案例全部往外或往內調整，Agent 基礎設施的數量落在 **5 到 9 家（15%–26%）**（下限排除 Sisyphus Labs、Lucebox；上限納入 Jog 與未知的 Opsis）。結論「約五分之一」在這個範圍內都成立。
+**敏感度：** 有 8 家是邊界案例（見下與附錄）。把邊界案例全部往外或往內調整，Agent 基礎設施的數量落在 **4 到 10 家（12%–29%）**（下限排除 Pancake；上限納入 Sisyphus Labs、Lucebox、Jog、Fluid 與未知的 Opsis）。
 
-| 邊界案例 | 本報告歸類 | 理由 |
+| 邊界案例 | 本報告歸類 | 適用規則／理由 |
 |---|---|---|
-| Sisyphus Labs | 基礎設施 | Dori 是給終端使用者的 agent（候補中），但已上線的 OmO 與 Doriterm 是執行 agent 的開發者工具。 |
-| Lucebox | 基礎設施 | 本地推論工作站；YC 頁明寫讓開發者把 Claude Code、Codex、OpenCode 指向自己的硬體。也可視為一般 AI 硬體。 |
-| Jog | 其他 | 更便宜的 CI；YC 頁說「agent 越來越強，讓 CI 問題更嚴重」——agent 是需求來源，但使用者是跑 CI 的團隊。 |
+| Sisyphus Labs | 應用 | YC 頁的主要產品是 Dori（「super-agent」）；開發者直接使用的自主 agent 產品歸應用（同 F26 的 Reason、Voyager）。已上線的 OmO、Doriterm 屬執行 agent 的工具，若以它們為主則歸基礎設施。 |
+| Lucebox | 其他 | 本地推論工作站；YC 頁提到開發者可把 Claude Code 等指向自己的硬體，但標語未寫「為 agent 打造」——可被 agent 使用的 AI 運算歸其他（同 F26 的 Nodus Compute）。 |
+| Pancake | 基礎設施 | 「給 agent 的 GTM 資料倉儲」，主要通路是客戶自己的 agent（同 F26 的 Plek AI）。官網也描述自家 agent 執行外聯，可視為應用（同 F26 的 Frontrunner）。 |
+| Jog | 其他 | 更便宜的 CI；agent 是需求來源，但頁面未寫「為 agent 打造」（對照 F26 的 Graphide 歸基礎設施）。 |
 | Render | 應用 | 「AI CMO」自主執行行銷；頁面沒用 agent 一詞，但描述的是自主代辦服務。 |
+| Fluid | 其他 | 給 AI 工作負載的運算，頁面未提 agent（同 F26 的 Nodus Compute）。 |
+| Sculpta | 其他 | 給模型的訓練資料（同 F26 的訓練資料／RL 環境類）。 |
+| ProtoFlow AI | 其他 | 工程師在同一工作區與 AI 協作的設計工具，不是 agent 代勞（對照 F26 的 Confetti 歸應用）。 |
+
+## 第二版變更
+
+第一版（commit `53d3d80`）的分類早於 F26 報告，邊界判斷未成文。第二版逐一套用 F26 報告的邊界規則：
+
+| 公司 | 第一版 | 第二版 | 原因 |
+|---|---|---|---|
+| Sisyphus Labs | 基礎設施 | 應用（邊界） | 以 YC 頁的主要產品 Dori 為準，適用「開發者直接使用的自主 agent 產品」 |
+| Lucebox | 基礎設施 | 其他（邊界） | 適用「可被 agent 使用的 AI 運算」 |
+| Pancake | 基礎設施 | 基礎設施（標為邊界） | 適用「主要通路是客戶自己的 agent」 |
+| Fluid、Sculpta、ProtoFlow AI | 其他 | 其他（標為邊界） | 與 F26 同類公司的邊界標記一致 |
+
+結果：基礎設施 7 → 5（21% → 15%），應用 6 → 7，兩類合計 13 → 12（38% → 35%）。第一版「約五分之一」的結論改為「約六分之一」，但仍在 F26 的區間（13%–29%）內。
 
 ## Agent 基礎設施：在堆疊中的位置
 
 | 層 | 解決的問題 | 公司 |
 |---|---|---|
-| 運算／執行環境 | Agent 在哪裡跑程式、測試、推論 | Tesser（雲端開發機）、Lucebox（本地推論工作站） |
+| 運算／執行環境 | Agent 在哪裡跑程式、測試 | Tesser（雲端開發機） |
 | 工具／動作 | Agent 如何可靠地操作網站 | AgentWeb |
 | 資料／上下文 | Agent 從哪裡拿到跨工具的資料 | Pancake |
-| 編排與管理 | 誰分派工作、怎麼追蹤與驗收 | Luminary、Sisyphus Labs |
+| 編排與管理 | 誰分派工作、怎麼追蹤與驗收 | Luminary |
 | 可用性測試 | 別人的工具，agent 找不找得到、用不用得了 | Xulux |
 
-7 家分布在 5 層，只有運算層有兩家，且一家在雲端、一家在本地，彼此不直接競爭。**編輯推論：** 這比較像 agent 堆疊各層同時出現新公司，而不是擠在單一賽道。所有功能均為公司宣稱。
+5 家各在一層，沒有兩家做同一件事。**編輯推論：** 這比較像 agent 堆疊各層同時出現新公司，而不是擠在單一賽道（F26 已出現同層競爭者，見比較報告）。所有功能均為公司宣稱。
 
-**相鄰的訊號（不計入基礎設施）：** Jog（agent 帶來的 CI 負載）與 Fluid（「給 AI 工作負載的可攜、有狀態運算」，頁面未提 agent）都在處理 AI／agent 造成的運算需求。若把定義放寬到「因 agent 而產生的需求」，這一類會更大。
+**相鄰的訊號（不計入基礎設施）：** Jog（agent 帶來的 CI 負載）、Fluid（給 AI 工作負載的運算）與 Lucebox（可跑 coding agent 的本地推論工作站）都在處理 AI／agent 造成的運算需求；Sisyphus Labs 的 OmO 與 Doriterm 是執行 agent 的工具。若把定義放寬，這一類會更大。
 
 ## Agent 驅動的應用：取代一整個部門或事務所
 
-6 家中有 4 家的 YC 頁把產品描述成取代一個外包單位或職位：
+7 家中有 4 家的 YC 頁把產品描述成取代一個外包單位或職位：
 
 | 公司 | 取代的對象（依 YC 頁用語） | 產業 |
 |---|---|---|
@@ -64,7 +82,7 @@
 | Rote | 汽車鈑金廠的「保險部門」 | 保險理賠 |
 | Render | 行銷長（CMO） | 行銷 |
 
-另外兩家：Care GP（替基層診所跑營運）、Asterline（用 agent 做量化研究）。
+另外三家：Care GP（替基層診所跑營運）、Asterline（用 agent 做量化研究）、Sisyphus Labs（替使用者完成整件工作的 Dori）。
 
 **編輯推論：** 這些公司賣的是「做完的工作」而不是軟體，定價對標的是事務所或人力，而非 SaaS 席位。共同的風險是錯誤成本由公司承擔——Melso 用確定性引擎算稅、由專業人員申報，就是一種回應。
 
@@ -100,11 +118,10 @@
 |---|---|---|---|
 | [AgentWeb](https://www.ycombinator.com/companies/agentweb) | 基礎設施 | 拆解 | 把網站操作變成 agent 可呼叫的動作 |
 | [Tesser](https://www.ycombinator.com/companies/tesser) | 基礎設施 | 拆解 | 給 coding agent 的拋棄式雲端開發機 |
-| [Pancake](https://www.ycombinator.com/companies/pancake) | 基礎設施 | 拆解 | 給 agent 用的 GTM 資料倉儲 |
-| [Sisyphus Labs](https://www.ycombinator.com/companies/sisyphus-labs) | 基礎設施（邊界） | 拆解 | Dori／OmO／Doriterm：agent 與其執行工具 |
+| [Pancake](https://www.ycombinator.com/companies/pancake) | 基礎設施（邊界） | 拆解 | 給 agent 用的 GTM 資料倉儲 |
 | [Luminary](https://www.ycombinator.com/companies/luminary) | 基礎設施 | 拆解 | 組織記憶、agent 分派與交付驗收 |
 | [Xulux](https://www.ycombinator.com/companies/xulux) | 基礎設施 | 拆解 | 測試開發工具在各 agent 環境中是否可用 |
-| [Lucebox](https://www.ycombinator.com/companies/lucebox) | 基礎設施（邊界） | YC 頁 | 跑 coding agent 的本地推論工作站 |
+| [Sisyphus Labs](https://www.ycombinator.com/companies/sisyphus-labs) | 應用（邊界） | 拆解 | Dori（super-agent）；另有 OmO／Doriterm 等執行工具 |
 | [Melso](https://www.ycombinator.com/companies/melso) | 應用 | 拆解 | 自動駕駛的記帳、報稅與薪資事務所 |
 | [Asterline](https://www.ycombinator.com/companies/asterline) | 應用 | 拆解 | 用 agent 做預測市場的量化研究 |
 | [Care GP](https://www.ycombinator.com/companies/care-gp) | 應用 | YC 頁 | 用 agent 替基層診所跑營運 |
@@ -123,12 +140,13 @@
 | [Before Health](https://www.ycombinator.com/companies/before-health) | 其他 | YC 頁 | 「最後一個穿戴裝置」（頁面只有標語） |
 | [Colony](https://www.ycombinator.com/companies/colony) | 其他 | YC 頁 | 長程無人機資料蒐集網路 |
 | [DataNode](https://www.ycombinator.com/companies/datanode) | 其他 | YC 頁 | 大宗商品市場的量化基礎模型 |
-| [Fluid](https://www.ycombinator.com/companies/fluid) | 其他 | YC 頁 | 給 AI 工作負載的可攜、有狀態運算 |
+| [Fluid](https://www.ycombinator.com/companies/fluid) | 其他（邊界） | YC 頁 | 給 AI 工作負載的可攜、有狀態運算 |
 | [HIRO Industries](https://www.ycombinator.com/companies/hiro-industries) | 其他 | YC 頁 | 遙控結合 AI 的雙臂工作機器人 |
 | [Jog](https://www.ycombinator.com/companies/jog) | 其他（邊界） | YC 頁 | 更便宜的 GitHub Actions CI |
-| [ProtoFlow AI](https://www.ycombinator.com/companies/protoflow-ai) | 其他 | YC 頁 | AI 原生 PCB 設計工具 |
+| [ProtoFlow AI](https://www.ycombinator.com/companies/protoflow-ai) | 其他（邊界） | YC 頁 | AI 原生 PCB 設計工具 |
 | [Rook Space](https://www.ycombinator.com/companies/rook-space) | 其他 | YC 頁 | 衛星雷射下行通訊 |
-| [Sculpta](https://www.ycombinator.com/companies/sculpta) | 其他 | YC 頁 | 給生物 AI 的訓練資料 |
+| [Lucebox](https://www.ycombinator.com/companies/lucebox) | 其他（邊界） | YC 頁 | 可跑 coding agent 的本地推論工作站 |
+| [Sculpta](https://www.ycombinator.com/companies/sculpta) | 其他（邊界） | YC 頁 | 給生物 AI 的訓練資料 |
 | [Phase Robotics](https://www.ycombinator.com/companies/phase-robotics) | 其他 | YC 頁 | 機器手用的小型精密致動器 |
 | [Brookset](https://www.ycombinator.com/companies/brookset) | 其他 | YC 頁 | 企業在受監管交易所的避險基礎設施 |
 | [Opsis](https://www.ycombinator.com/companies/opsis) | 未知 | YC 頁 | 「Autocomplete. Everything.」（頁面只有標語） |
