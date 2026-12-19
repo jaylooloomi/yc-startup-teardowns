@@ -1,0 +1,11 @@
+order_id,customer,part,material,qty,unit_price,due_date,notes
+SYN-001,Fictional Fixtures Co,Bracket A-12,6061 aluminum,40,18.50,2027-01-15,deburr edges
+SYN-002,Example Pump Works,Shaft S-300,4140 steel,12,96.00,2027-01-18,heat treat
+SYN-003,Sample Marine Ltd,Cover Plate C-7,316 stainless,25,42.75,2027-01-20,
+SYN-004,Fictional Fixtures Co,Spacer SP-4,Delrin,200,1.90,2027-01-21,bag in 50s
+SYN-005,Demo Robotics,Gear Housing GH-2,6061 aluminum,8,210.00,2027-01-25,anodize black
+SYN-006,Test Agritech,Pin P-55,1018 steel,500,0.85,2027-01-26,
+SYN-007,Example Pump Works,Impeller I-9,bronze,6,155.40,2027-02-01,balance check
+SYN-008,Sample Marine Ltd,Hinge H-3,316 stainless,60,12.30,2027-02-03,passivate
+SYN-009,Demo Robotics,Motor Mount MM-1,6061 aluminum,30,37.60,2027-02-05,
+SYN-010,Test Agritech,Bushing B-14,bronze,120,4.25,2027-02-08,ream to size
