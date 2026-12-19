@@ -5,7 +5,7 @@
 | Cohort | Searchable count from index layers | Official evidence observed | Roster status |
 | --- | ---: | --- | --- |
 | W27 | 34 | [34 launched public listings](https://www.ycombinator.com/companies?batch=Winter+2027) | 34/34 slugs verified at 16:15 |
-| S27 | 1 | [1 directory facet](https://www.ycombinator.com/companies) | Not reconciled |
+| S27 | 1 | [1 public listing](https://www.ycombinator.com/companies?batch=Summer+2027) | 1/1 slug verified at 17:40 |
 | W26 | 198 | [198 directory facet](https://www.ycombinator.com/companies) | Not reconciled |
 | F26 | 239 | [239 directory facet](https://www.ycombinator.com/companies) | Not reconciled |
 | S26 | 226 | [226 directory facet](https://www.ycombinator.com/companies) | Not reconciled |
@@ -36,3 +36,7 @@ The requested scope now contains **3,225 searchable index entries across 17 snap
 **W27: verified 34/34 currently launched public directory entries.** The [live W27 directory](https://www.ycombinator.com/companies?batch=Winter+2027) explicitly displayed 34 of 34 launched companies. The 34 distinct displayed company URL slugs match the combined frozen catalogue, reviewed manifest and verified supplement exactly: 0 missing, 0 extra. The directory says more companies will be added as they launch; this is not a claim about the final or unpublished cohort. No catalogue rows changed in this pass.
 
 [2022–2024 partial name-level checks](./yc-public-directory-reconciliation-2022-2024.md): 240 displayed rows across W22, S22, S23 and F24 matched existing entries after two verified aliases. Other batches and rows remain open. Continue from company-level comparisons rather than assuming equal totals certify completeness.
+
+## 17:40 Taipei: live Summer 2027 check
+
+The [Summer 2027 directory](https://www.ycombinator.com/companies?batch=Summer+2027) displayed 1 of 1 company, [Memorable](https://www.ycombinator.com/companies/memorable), matching the frozen S27 slug. Together with W27, all 35 currently displayed 2027 company slugs reconcile. The 2027 official schedule also identifies upcoming Spring and Fall cohorts, but the rendered directory exposed no public company rows for those cohorts at this check. Do not mark unpublished future rosters complete.
