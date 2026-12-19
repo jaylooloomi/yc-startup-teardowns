@@ -38,6 +38,7 @@ Use the returned official YC links for the original evidence. Separate what the 
 | `batches/`, `data/index.json` | Original teardowns and their index. |
 | `skills/` | Reusable analysis: product wedge, features, strengths, patterns, and feasibility. |
 | `experiments/` | Testable hypotheses and evidence; proposals are not results. |
-| `tools/`, `tests/` | CLI lookup, importing and validation. |
+| `tools/`, `tests/` | CLI lookup, importing and validation. Run `python -m unittest discover -s tests` and `python tools/check_consistency.py`. |
+| `docs/` | [Architecture](docs/architecture.md), [roadmap](docs/roadmap.md), and source handling notes. |
 
 Independent research project, not affiliated with Y Combinator. This repo links to official sources; it does not mirror YC pages or assets.
