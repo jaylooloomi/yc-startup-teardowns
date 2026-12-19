@@ -70,6 +70,10 @@ def check_catalog(root, errors):
         catalog[code] = {row["slug"] for row in rows}
     if total + index.get("unassigned", 0) != index.get("total"):
         errors.append("data/catalog/index.json: total != sum of batch counts + unassigned")
+    supplements = base / "verified-supplements.json"
+    data = load(supplements, errors) if supplements.is_file() else None
+    for code, batch in (data or {}).get("batches", {}).items():
+        catalog.setdefault(code, set()).update(row["slug"] for row in batch.get("sources", []))
     return catalog
 
 
@@ -92,8 +96,9 @@ def check_index(root, manifests, catalog, errors):
         source = manifests.get(batch, {}).get(slug)
         if source is not None and source.get("artifact") != teardown:
             errors.append(f"{where} manifest artifact {source.get('artifact')!r} != {teardown!r}")
-        if catalog and slug not in catalog.get(batch, set()):
-            errors.append(f"{where} not found in data/catalog/{batch}.json")
+        # Known companies = frozen snapshot + verified supplements + reviewed manifest (as in find_source.py).
+        if catalog and source is None and slug not in catalog.get(batch, set()):
+            errors.append(f"{where} not found in data/catalog/{batch}.json, supplements, or manifest")
 
 
 def check(root=ROOT):

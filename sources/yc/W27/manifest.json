@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "cohort": "W27",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-20",
   "coverage": "selected-reviewed-sources",
   "full_cohort": false,
   "raw_pages_redistributed": false,
@@ -59,35 +59,35 @@
         "dev-environment"
       ],
       "source_url": "https://www.ycombinator.com/companies/tesser",
-      "checked_on": "2026-12-17",
-      "artifact": null,
+      "checked_on": "2026-12-20",
+      "artifact": "batches/W27/tesser.md",
       "batch": "W27"
     },
     {
       "slug": "sisyphus-labs",
       "company": "Sisyphus Labs",
-      "website": null,
-      "editorial_summary": "開發名為 Dori 的通用 Agent；此筆只整理 YC 官方頁所列定位。",
+      "website": "https://sisyphuslabs.ai",
+      "editorial_summary": "開發 Agent 與其執行工具：Dori（通用 Agent）、OmO（終端機 Agent 框架）、Doriterm（跨機器操作）。",
       "tags": [
         "agent-infra"
       ],
       "source_url": "https://www.ycombinator.com/companies/sisyphus-labs",
-      "checked_on": "2026-12-17",
-      "artifact": null,
+      "checked_on": "2026-12-20",
+      "artifact": "batches/W27/sisyphus-labs.md",
       "batch": "W27"
     },
     {
       "slug": "melso",
       "company": "Melso",
-      "website": null,
+      "website": "https://melso.ai",
       "editorial_summary": "將記帳、報稅和薪資流程包成服務及 API，用專門的帳務引擎處理計算。",
       "tags": [
         "accounting",
         "vertical-ai"
       ],
       "source_url": "https://www.ycombinator.com/companies/melso",
-      "checked_on": "2026-12-17",
-      "artifact": null,
+      "checked_on": "2026-12-20",
+      "artifact": "batches/W27/melso.md",
       "batch": "W27"
     },
     {
@@ -95,28 +95,28 @@
       "company": "calmea",
       "source_url": "https://www.ycombinator.com/companies/calmea",
       "batch": "W27",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-20",
       "website": "https://www.calmea.com/",
       "editorial_summary": "為床墊製造商提供感測與控制模組，讓床具可追蹤睡眠相關訊號。",
       "tags": [
         "sleep-tech",
         "hardware"
       ],
-      "artifact": null
+      "artifact": "batches/W27/calmea.md"
     },
     {
       "slug": "pancake",
       "company": "Pancake",
       "source_url": "https://www.ycombinator.com/companies/pancake",
       "batch": "W27",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-20",
       "website": "https://pancake.ai/",
       "editorial_summary": "將行銷與銷售資料集中，讓 Agent 能依據同一套資料分析成效並執行工作流程。",
       "tags": [
         "agent-infra",
         "go-to-market"
       ],
-      "artifact": null
+      "artifact": "batches/W27/pancake.md"
     },
     {
       "slug": "phase-robotics",

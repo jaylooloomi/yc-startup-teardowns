@@ -125,6 +125,15 @@ class ConsistencyTests(unittest.TestCase):
         errors = check_consistency.check(self.tmp)
         self.assertTrue(any("not found in data/catalog" in e for e in errors), errors)
 
+    def test_accepts_manifest_verified_company_outside_snapshot(self):
+        index = json.loads((self.tmp / "data" / "index.json").read_text(encoding="utf-8"))
+        manifest = json.loads((self.tmp / "sources" / "yc" / "W27" / "manifest.json").read_text(encoding="utf-8"))
+        snapshot = {r["slug"] for r in json.loads((self.tmp / "data" / "catalog" / "W27.json").read_text(encoding="utf-8"))["sources"]}
+        outside = [s["slug"] for s in manifest["sources"] if s["slug"] not in snapshot and s.get("artifact")]
+        self.assertTrue(outside, "fixture needs a manifest-only teardown")
+        self.assertTrue(set(outside) <= {i["slug"] for i in index})
+        self.assertEqual(check_consistency.check(self.tmp), [])
+
     def test_detects_catalog_count_mismatch(self):
         self.edit("data/catalog/W27.json", lambda d: d.update(count=d["count"] + 1))
         self.assertTrue(any("count mismatch" in e for e in check_consistency.check(self.tmp)))

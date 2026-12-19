@@ -82,5 +82,40 @@
     "batch": "W27",
     "teardown": "batches/W27/asterline.md",
     "experiment_status": "proposed"
+  },
+  {
+    "slug": "tesser",
+    "name": "Tesser",
+    "batch": "W27",
+    "teardown": "batches/W27/tesser.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "sisyphus-labs",
+    "name": "Sisyphus Labs",
+    "batch": "W27",
+    "teardown": "batches/W27/sisyphus-labs.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "melso",
+    "name": "Melso",
+    "batch": "W27",
+    "teardown": "batches/W27/melso.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "calmea",
+    "name": "calmea",
+    "batch": "W27",
+    "teardown": "batches/W27/calmea.md",
+    "experiment_status": "proposed"
+  },
+  {
+    "slug": "pancake",
+    "name": "Pancake",
+    "batch": "W27",
+    "teardown": "batches/W27/pancake.md",
+    "experiment_status": "proposed"
   }
 ]
