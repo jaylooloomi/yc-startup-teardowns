@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2026-12-19",
+      "tz": "Asia/Taipei",
+      "checked_at": "2026-12-19T01:24:29.688Z",
+      "coverage": "官方名錄與 Launch YC 索引未能讀取完整清單；逐頁核對可見候選。官方搜尋索引顯示 W27 34，但尚無第 34 個不重複且獲官方批次確認的公司；第三方 34 家清單相對本地 33 家只多列 Definite，而可讀 YC 公司頁為 S26，故不列 W27 增量。非官方 latest.json 可讀版本產生於 2026-08-10，不當今日差分。沒有已核實的首次入名錄或同期新發表；不視為全站零新增。以下是輪替的既有項目。",
+      "items": [
+        {
+          "name": "Enact",
+          "batch": "S26",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/enact",
+          "summary_zh": "在實體環境重現機器人容易失敗的任務，再收集如何復原的資料，用來訓練及驗證模型。",
+          "additional_source_url": "https://www.ycombinator.com/launches/SaG-enact-post-training-infrastructure-for-robotics-models"
+        },
+        {
+          "name": "Mosaic",
+          "batch": "S26",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/mosaic-inc",
+          "summary_zh": "讓團隊和程式 Agent 跨工作階段共用上下文，接手時能知道做了什麼、為何這樣決定。"
+        },
+        {
+          "name": "Carbonfact",
+          "batch": "S21",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/carbonfact",
+          "summary_zh": "替服飾與鞋類公司計算並管理產品碳足跡，把減碳追蹤帶進商品流程。"
+        }
+      ]
+    }
+  ]
+}
