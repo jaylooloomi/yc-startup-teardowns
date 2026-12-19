@@ -67,15 +67,17 @@ def compare(root, evidence, start=2020, end=2027):
         if not BATCH.fullmatch(code) or entry["path"] != code + ".json":
             continue  # non-cohort metadata (e.g. unassigned)
         known.add(code)
-        if not start <= entry["year"] <= end:
-            continue
         data = read(cat / (code + ".json"))
         if data["batch"] != code or len(data["sources"]) != entry["count"]:
             raise ValueError("inconsistent frozen catalogue: " + code)
         snapshots[code] = data["as_of"]
         older[code] = rows(data["sources"], aliases)
     in_scope = {c for c in known | set(manifests) if start <= 2000 + int(c[-2:]) <= end}
-    for code in in_scope:
+    curated_codes = {p.parent.name for p in (root / "sources" / "yc").glob("*/manifest.json")
+                     if BATCH.fullmatch(p.parent.name)}
+    # The year range filters reports, not identities already present in the catalogue.
+    supplement_codes = {code for code in supp if BATCH.fullmatch(code)}
+    for code in known | supplement_codes | curated_codes | in_scope:
         curated = root / "sources" / "yc" / code / "manifest.json"
         layers = [older.get(code, {}), rows(supp.get(code, {}).get("sources", []), aliases)]
         if curated.is_file():
@@ -87,14 +89,14 @@ def compare(root, evidence, start=2020, end=2027):
     incoming = defaultdict(set)
     for code in in_scope & manifests.keys():
         batch = manifests[code]
-        official(batch["source_url"])
+        directory = official(batch["source_url"])
         date.fromisoformat(batch["checked_on"])
         members = rows(batch["sources"], aliases, verify=True)
         expected = batch.get("expected_count")
         complete = batch.get("complete") is True
         if complete and (type(expected) is not int or expected != len(members)
                          or expected < 1 or len(batch["sources"]) != expected
-                         or urlsplit(batch["source_url"]).path.startswith("/companies/")):
+                         or directory.path.rstrip("/") != "/companies"):
             raise ValueError("complete roster requires matching unique count and directory evidence: " + code)
         supplied[code] = members
         for slug in members:

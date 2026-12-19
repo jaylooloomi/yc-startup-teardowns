@@ -26,9 +26,9 @@ class ReconcileTest(unittest.TestCase):
             "source_url": "https://www.ycombinator.com/companies?batch=Winter%202027",
             "checked_on": "2026-12-18", "sources": [row("a"), row("supp"), row("new"), row("moved")]}}}
 
-    def run_comparison(self):
+    def run_comparison(self, **options):
         with patch.object(yc, "read", side_effect=lambda p: self.known[p.name]):
-            return yc.compare(self.root, self.input)["batches"]
+            return yc.compare(self.root, self.input, **options)["batches"]
 
     def test_partial_with_addition_move_and_unchecked(self):
         winter, old = self.run_comparison()
@@ -37,6 +37,26 @@ class ReconcileTest(unittest.TestCase):
         self.assertEqual(winter["possible_moves"], [{"slug": "moved", "from": ["W20"], "to": "W27"}])
         self.assertIsNone(winter["not_seen"])
         self.assertEqual(old["status"], "not_checked")
+
+    def test_narrow_scope_keeps_out_of_range_index_and_supplement_identities(self):
+        self.known["verified-supplements.json"]["batches"]["S21"] = {"sources": [row("other_supp")]}
+        self.input["batches"]["W27"]["sources"].append(row("other_supp"))
+        reports = self.run_comparison(start=2027, end=2027)
+        self.assertEqual([batch["batch"] for batch in reports], ["W27"])
+        self.assertEqual(reports[0]["verified_addition_candidates"], [row("new")])
+        self.assertEqual(reports[0]["possible_moves"], [
+            {"slug": "moved", "from": ["W20"], "to": "W27"},
+            {"slug": "other_supp", "from": ["S21"], "to": "W27"},
+        ])
+
+    def test_complete_accepts_directory_slash_but_not_profile_url(self):
+        batch = self.input["batches"]["W27"]
+        batch.update(complete=True, expected_count=4,
+                     source_url="https://www.ycombinator.com/companies/?batch=Winter%202027")
+        self.assertEqual(self.run_comparison()[0]["status"], "enumerated")
+        batch["source_url"] = "https://www.ycombinator.com/companies/a/"
+        with self.assertRaises(ValueError):
+            self.run_comparison()
 
     def test_complete_unseen_is_not_a_removal(self):
         self.input["batches"]["W27"].update(complete=True, expected_count=4)
