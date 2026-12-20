@@ -95,5 +95,14 @@ def semantic_search(query: str, limit: int = 5) -> list[dict]:
     return retrieve(query)[:limit]
 
 
+@app.tool()
+def generate_ideas(query: str, limit: int = 5) -> list[dict]:
+    """Generate testable product hypotheses with proposed MVPs, guardrails and references."""
+    from discovery import generate
+    if not 1 <= limit <= 20:
+        raise ValueError("limit must be 1..20")
+    return generate(query)[:limit]
+
+
 if __name__ == "__main__":
     app.run(transport="stdio")

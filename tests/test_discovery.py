@@ -20,3 +20,12 @@ class Discovery(unittest.TestCase):
             self.assertEqual(r["title"], title)
             self.assertTrue(r["examples"][0]["url"].startswith("https://www.ycombinator.com/"))
         self.assertEqual(query("semantic", "zzzzqqqq"), [])
+
+    def test_generation(self):
+        ideas = query("ideas", "房務交班清單")
+        self.assertEqual(len({i["title"] for i in ideas}), 5)
+        self.assertEqual(len({i["mvp"] for i in ideas}), 5)
+        for i in ideas:
+            self.assertEqual(i["status"], "proposed")
+            self.assertTrue(i["examples"] and i["alternatives"] and i["stop"])
+        self.assertFalse(query("ideas", "zzzzqqqq"))
