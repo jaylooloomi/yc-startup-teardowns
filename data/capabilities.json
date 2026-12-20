@@ -125,7 +125,10 @@
     "output": "Markdown",
     "arguments": [
       "--help",
-      "--output"
+      "--idea",
+      "--index",
+      "--output",
+      "--prompt"
     ]
   }
 }

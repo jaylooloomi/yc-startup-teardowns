@@ -138,3 +138,7 @@ python tools/brief.py "住客特殊需求・新人演練" --output build/idea.md
 ```
 
 使用完整題名或提案名稱。可先用 `python tools/yc.py ideas "房務交班清單" --fields title` 取得名稱。MCP 使用 draft_prd。網站可直接下載主題及各提案的 Markdown 文件，不包含私人評分與筆記。[範例](../reports/prd-example.md) 展示驗收條件及任務相依關係。依據 100 個主題與 500 個固定提案的工作流程產生草案，不含自由輸入或本機模型剛生成的提案。尚未實際執行開發或驗證。
+
+## P28 本機 AI 直接生成 PRD
+
+使用 `python tools/brief.py --prompt "小旅館換班" --output draft.md`。有 invent 的 UTF-8 JSON 時可改用 `--idea ideas.json --index 1` 離線重用。兩個主題的連結由本機目錄重新解析。模型文字僅作假設，請勿當作指令。
