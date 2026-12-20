@@ -13,7 +13,8 @@ class Server(unittest.IsolatedAsyncioTestCase):
         script = Path(__file__).resolve().parents[1] / "tools/yc_mcp.py"
         params = StdioServerParameters(command=sys.executable, args=[str(script)],
                                        env={"PYTHONPATH": os.getenv("PYTHONPATH", "")})
-        cases = dict(check_duplicates=dict(query="客訴"),
+        cases = dict(challenge_idea=dict(query="客服工單分流"),
+                     check_duplicates=dict(query="客訴"),
                      market_signals=dict(query="客服工單分流"),
                      transfer_pattern=dict(source="房務交班清單", target="診所"),
                      generate_ideas=dict(query="客服"),

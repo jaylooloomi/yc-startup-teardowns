@@ -131,5 +131,14 @@ def check_duplicates(query: str, limit: int = 5) -> list[dict]:
     return dedup(query)[:limit]
 
 
+@app.tool()
+def challenge_idea(query: str, limit: int = 5) -> list[dict]:
+    """Identify assumptions, alternatives, overlap and rejection tests before investment."""
+    from discovery import review
+    if not 1 <= limit <= 20:
+        raise ValueError("limit must be 1..20")
+    return review(query)[:limit]
+
+
 if __name__ == "__main__":
     app.run(transport="stdio")

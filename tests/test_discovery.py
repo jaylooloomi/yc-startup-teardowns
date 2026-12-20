@@ -52,6 +52,8 @@ class Discovery(unittest.TestCase):
         from datetime import date
         rows = query("demand", "*", "--limit", "100")
         self.assertEqual(len(rows), 100)
+        archive = json.loads((ROOT / "sources/demand/discussions.json").read_text(encoding="utf8"))
+        self.assertEqual(sum(r["total_threads"] for r in rows), len(archive["items"]))
         self.assertTrue(any(r["evidence"] == "unknown" for r in rows))
         for row in rows:
             self.assertEqual(row["total_threads"], len({s["url"] for s in row["signals"]}))
@@ -70,3 +72,22 @@ class Discovery(unittest.TestCase):
             self.assertNotEqual(p["left"], p["right"])
             self.assertEqual(p["left"].split("・")[1], p["right"].split("・")[1])
             self.assertTrue(p["reasons"])
+
+    def test_review(self):
+        row = query("review", "客服工單分流")[0]
+        self.assertGreater(row["direct_alternatives"], 0)
+        self.assertTrue(row["overlap"])
+        self.assertTrue(all(r["test"] and r["reject_if"] for r in row["risks"]))
+        self.assertEqual(query("review", "住客特殊需求・新人演練")[0]["title"], "房務交班清單")
+        self.assertEqual(query("review", "zzzzqqqq"), [])
+
+    def test_negative_scenario(self):
+        import tempfile
+        profile = json.loads((ROOT / "docs/founder-example.json").read_text())
+        profile["price_twd"] = 1
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "negative.json"
+            path.write_text(json.dumps(profile))
+            case = query("plan", str(path), "--top", "1")[0]["countercase"]
+            self.assertEqual(case["status"], "pause_economics")
+            self.assertEqual(case["risks"][-1]["key"], "economics")

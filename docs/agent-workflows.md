@@ -72,3 +72,20 @@ python tools/yc.py transfer "房務交班清單" "診所" --fields title,mvp,con
 - transfer / transfer_pattern：採用首個搜尋結果的工作方式，搭配[24 個目標領域](../data/transfer-sectors.json)之一。排除同領域和已有相同工作方式的題目，若沒有合適組合則回傳空陣列。請檢查兩邊的公司和替代方案，確認承辦人、識別碼和責任界線可對應。兩端案例是靈感來源，沒有聲稱這些公司已經實作移植方案。
 
 維護時以題名連回 opportunity-rules.json。變更概念表後執行 `python tools/studio.py`、`python tools/agent_index.py` 及本機測試。可用 `python -m unittest discover -s tests -p test_discovery.py` 單獨檢查。MCP 的三個新工具 limit 預設 5，最多 20 筆。
+
+## P19–P21 研究需求、去重與反證
+
+```sh
+python tools/yc.py demand "客服工單分流"
+python tools/yc.py demand "*" --fields topic,evidence,total_threads --limit 100
+python tools/yc.py dedup "客訴|客人抱怨|住客特殊需求・收件預檢"
+python tools/yc.py dedup "*" --limit 100
+python tools/yc.py review "對帳異常清單"
+python tools/yc.py plan docs/founder-example.json --top 1 --fields title,countercase
+```
+
+- demand / market_signals 讀取[公開討論](../reports/demand.md)，不自動擷取新貼文。新增資料請保留主題、討論網址、日期及證據關係。unknown 只表示未收錄。
+- dedup / check_duplicates 用半形直線分隔多個輸入。正規化全半形、大小寫與標點後，重複的標題回傳 duplicate 和 keep。已存在的標題回傳 existing。口語輸入依首個檢索結果提出相近候選，review 一律需要人工確認，unmatched 不代表原創。
+- dedup "*" 比較 100 個種子間的 4,950 組配對，僅將相同切入方式的提案相互比較。共同流程群加 0.45、相同領域及處理方式各加 0.2、相同角色加 0.15，另加主題物件與痛點詞彙的 Jaccard 相似度乘 0.3。總分達 0.45 的 80 組列為複核對象。流程群是編輯假設，分數不代表機率。不同切入方式可能仍有重疊。保留全部 500 個提案，不自動刪除。
+- review / challenge_idea 評估頻率、替代方案、重疊、交付及付款假設。提案標題沿用種子層級的證據。plan 的 countercase 另依財務情境標示 test_first、missing_costs 或 pause_economics。門檻是建議，沒有執行訪談，也不改寫原排名。
+- [離線選題室](index.html) 在每題展示公開訊號、相似題目與反證測試。MCP 工具預設只回傳前五筆。

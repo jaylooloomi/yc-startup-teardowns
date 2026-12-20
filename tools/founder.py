@@ -1,6 +1,7 @@
 """Offline scenario generation. Assumptions are planning inputs, not forecasts."""
 import math
 from economics import scenario
+from discovery import catalog, challenge
 from personalize import requirements, validate, personalize
 
 from graph import NEEDS
@@ -29,6 +30,7 @@ def plans(profile):
     evidence = {r["slug"]: r["pages"] for r in commercial()}
     price = profile["price_twd"]
     customers = math.ceil(profile["target_mrr_twd"] / price)
+    context = {row["title"]: row for row, *_ in catalog()[0]}
     result = []
     for t in topics(True, profile["team_size"] == 1):
         title = t["title"]
@@ -46,7 +48,10 @@ def plans(profile):
                            inferred_buyer=r["customer"], inferred_model=r["revenue_model"],
                            commercial_pages=evidence.get(r["slug"], [])) for r in peers]
         local = competitors(title, exact=True)
-        result.append(dict(title=title, founder_fit=fit_detail, priority=priority, finance=scenario(profile, cash) if 'finance' in profile else None, base_score=t["score"], weights=t["weights"],
+        financials = scenario(profile, cash) if "finance" in profile else None
+        result.append(dict(title=title, founder_fit=fit_detail, priority=priority,
+                           finance=financials, countercase=challenge(context[title], financials),
+                           base_score=t["score"], weights=t["weights"],
                            matched_signals=fit, signals_possible=2 * len(peers), priced=t["priced"],
                            hypothesis=need, user=user, references=references,
                            local_competition=dict(status="candidates" if local else "unknown",
