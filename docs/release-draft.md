@@ -31,7 +31,7 @@
 
 ### 已驗證
 
-- `python -m unittest discover -s tests`：42 項測試全部通過（本機 Python 3.14.2，Windows）。
+- `python -m unittest discover -s tests`：89 項測試全部通過（本機 Python 3.14.2，Windows）。
 
 ### 尚未有的
 

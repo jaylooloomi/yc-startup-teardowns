@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey" alt="platform Windows | Linux">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB" alt="Python 3.12">
   <a href="skills/product-teardown/SKILL.md"><img src="https://img.shields.io/badge/Claude%20Code-skill-D97757" alt="Claude Code skill"></a>
-  <a href="tests"><img src="https://img.shields.io/badge/tests-42%20passing-brightgreen" alt="tests 42 passing"></a>
+  <a href="tests"><img src="https://img.shields.io/badge/tests-89%20passing-brightgreen" alt="tests 89 passing"></a>
   <a href="README.md"><img src="https://img.shields.io/badge/lang-English-green" alt="English"></a>
 </p>
 
@@ -73,7 +73,7 @@ python tools/find_source.py --batch F26 --catalog     # 2026 秋季班名單
 
 以下是截至 2026-12-20 repo 實際執行過的內容，不是任何新創產品的實測成效。
 
-- **測試：** 執行 `python -m unittest discover -s tests`，42 項全部通過（本機 Python 3.14.2，Windows）。
+- **測試：** 執行 `python -m unittest discover -s tests`，89 項全部通過（本機 Python 3.14.2，Windows）。
 - **拆解：** 目前有 17 篇公司拆解，全部來自 2027 冬季班，位於 [`batches/W27/`](batches/W27/)。
 - **實驗：** 有 17 筆實驗紀錄，**全部為 `proposed`（提案），尚未執行**，因此沒有任何實驗結果可以宣稱。
 - **名單索引：** 2026-12-14 快照收錄 6,417 筆不重複紀錄（2005 至 2027），其中 2026 各班 854 家。這些是快照數字，不代表即時完整。

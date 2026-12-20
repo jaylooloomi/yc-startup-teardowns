@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey" alt="platform Windows | Linux">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB" alt="Python 3.12">
   <a href="skills/product-teardown/SKILL.md"><img src="https://img.shields.io/badge/Claude%20Code-skill-D97757" alt="Claude Code skill"></a>
-  <a href="tests"><img src="https://img.shields.io/badge/tests-42%20passing-brightgreen" alt="tests 42 passing"></a>
+  <a href="tests"><img src="https://img.shields.io/badge/tests-89%20passing-brightgreen" alt="tests 89 passing"></a>
   <a href="README.zh-TW.md"><img src="https://img.shields.io/badge/lang-繁體中文-green" alt="繁體中文"></a>
 </p>
 
@@ -73,7 +73,7 @@ Beyond lookup, `tools/yc.py` runs offline research, idea and planning commands. 
 
 What the repository has actually run, as of 2026-12-20. Nothing here is a measured result for a startup's product.
 
-- **Tests:** `python -m unittest discover -s tests` ran 42 tests, all passing (local run on Python 3.14.2, Windows).
+- **Tests:** `python -m unittest discover -s tests` ran 89 tests, all passing (local run on Python 3.14.2, Windows).
 - **Teardowns:** 17 company teardowns, all from the Winter 2027 batch, live in [`batches/W27/`](batches/W27/).
 - **Experiments:** 17 experiment records exist. **All 17 are `proposed`. None has been executed**, so no experiment result is claimed.
 - **Catalog:** the snapshot dated 2026-12-14 lists 6,417 distinct records from 2005 to 2027, and 854 companies from the 2026 batches. These are snapshot counts, not a claim of live completeness.
