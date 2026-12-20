@@ -45,3 +45,9 @@ Use the returned official YC links for the original evidence. Separate what the 
 | `docs/` | [Architecture](docs/architecture.md), [roadmap](docs/roadmap.md), and source handling notes. |
 
 Independent research project, not affiliated with Y Combinator. This repo links to official sources; it does not mirror YC pages or assets.
+
+## License
+
+MIT — free to use, modify, and use commercially; just keep the author credit and a link to this repo.
+
+See [LICENSE](LICENSE). Author: jaylooloomi · Repo: https://github.com/jaylooloomi/yc-startup-teardowns
