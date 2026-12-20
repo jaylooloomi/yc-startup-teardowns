@@ -97,7 +97,7 @@ def from_idea(row):
         raise ValueError("Expected two catalog references")
     b, other = [brief(r["topic"]) for r in refs]
     for k in ("examples", "alternatives", "discussions"):
-        b[k].extend(r for r in other[k] if r not in b[k])
+        b[k] = b[k] + [r for r in other[k] if r not in b[k]]
     b.update(seeds=[b["seed"], other["seed"]], seed=b["seed"] + "、" + other["seed"], title=row["title"], buyer=row["buyer"],
              user="待訪談確認，可能與採購人不同", hypothesis=row["problem"],
              baseline="待訪談記錄現行流程與耗時", mvp=row["mechanism"] + "。差異假設為" + row["difference"],
@@ -116,16 +116,16 @@ def from_idea(row):
 
 
 def resolve(args):
-    import json
     if args.prompt is not None:
         from local_ai import invent
         return from_idea(invent(args.prompt, 1)[0])
     if args.idea:
-        obj = json.loads(args.idea.read_text("utf-8-sig"))
-        rows = obj.get("items", [obj]) if isinstance(obj, dict) else obj
+        from idea_exchange import load_items
+        rows = load_items(args.idea)
         if not isinstance(rows, list) or not 1 <= args.index <= len(rows):
             raise ValueError("Invalid idea index")
-        return from_idea(rows[args.index-1])
+        item = rows[args.index-1]
+        return from_idea(item) if item["idea_kind"] == "ai" else brief(item["title"])
     return brief(args.title)
 
 

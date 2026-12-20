@@ -192,3 +192,26 @@ python tools/venture.py "房務交班清單" --market sources/market/tw-hotels.j
 ```
 
 [範例企劃書](../reports/venture-example.md) 整合競品、報價測試、市場情境、同價打平缺口、MVP、PRD 與來源。省略 --profile 使用公開範例假設。省略 --market 會標記市場未知，其他產業請提供相符的 P32 檔案。輸出只建立新檔。私人資料請輸出到版本庫外。
+
+## P38–P40 跨工具交換與比較
+
+從 [Agent 入口](../AGENTS.md) 或[工具能力表](../data/capabilities.json) 找到目的、範例、輸出與後續工具。從專案根目錄執行下列指令，請使用尚不存在的輸出檔。
+
+```sh
+python tools/idea_exchange.py "房務交班清單" "住客特殊需求・收件預檢" --output shortlist.json
+python tools/decision.py --ideas shortlist.json
+python tools/brief.py --idea shortlist.json --index 2
+python tools/venture.py --idea shortlist.json --index 2 --plan build/shortlist-plan.md
+```
+
+semantic、ideas、invent 和對應 MCP 工具回傳[單筆格式](../data/idea.schema.json)。儲存完整 UTF-8 JSON，不要用 --fields 裁掉 AI 內容。idea_exchange.py --input FILE 支援舊版完整輸出、單筆、陣列或 items 清單，可重複指定。輸出保留額外欄位，目錄資料和連結由本機重新解析。私人提案存到版本庫外。編號從 1 起算。
+
+idea_id 以類型與完整題名產生，AI 另含買方、痛點、機制、差異、實驗及兩個依序排列的來源主題。相同內容重匯維持相同 ID，重新命名或修改核心內容會得到新 ID。請保留原始檔，重複 ID 或不一致的來源會被拒絕。
+
+```sh
+python tools/decision.py "房務交班清單" "住客特殊需求・收件預檢" --ideas ai.json
+```
+
+ai.json 可使用 invent 完整輸出。可重複指定 --ideas。origin 的 catalog 取原始五項分數，inherited 沿用母題，source_mean 對兩個來源逐項平均，任一來源缺值則該項未知。後兩者只是參考，無法證明提案表現更好。manual 表示 --custom 提供的獨立評分，以 idea_id 為鍵並使用 P31 的五欄物件，可含小數。分數以本次權重重算，與公開榜單的權重可能不同。
+
+missing 列出未知項目，coverage_pct 是可用權重占比。分母只計已知權重，完全缺失時 score 為 null 並排在最後。不同覆蓋率的分數需另查缺失證據。同分依題名排序。P34 plan 可附 idea_id，AI 僅以 ID 套用回饋，其他類型仍相容舊版題名紀錄。

@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Idea exchange item v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "idea_id",
+    "idea_kind",
+    "title",
+    "source_topics",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "idea_id": {
+      "type": "string",
+      "pattern": "^idea_[a-f0-9]{32}$"
+    },
+    "idea_kind": {
+      "enum": [
+        "topic",
+        "proposal",
+        "ai"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_topics": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "status": {
+      "const": "proposed"
+    }
+  },
+  "if": {
+    "properties": {
+      "idea_kind": {
+        "const": "ai"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "buyer",
+      "problem",
+      "mechanism",
+      "difference",
+      "experiment"
+    ],
+    "properties": {
+      "buyer": {
+        "type": "string",
+        "minLength": 1
+      },
+      "problem": {
+        "type": "string",
+        "minLength": 1
+      },
+      "mechanism": {
+        "type": "string",
+        "minLength": 1
+      },
+      "difference": {
+        "type": "string",
+        "minLength": 1
+      },
+      "experiment": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source_topics": {
+        "minItems": 2
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "source_topics": {
+        "maxItems": 1
+      }
+    }
+  }
+}

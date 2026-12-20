@@ -7,6 +7,22 @@ import re
 from research import DATA, ROOT, read, records, roster
 
 
+ROUTES = {
+    "idea_exchange": ("Normalize titles and saved ideas", '"房務交班清單"', "items[] per data/idea.schema.json", ["decision", "brief", "venture"]),
+    "find_source": ("Locate dated YC records", "--batch W27 --catalog", "JSON", ["yc"]),
+    "research": ("Audit cohort evidence", "--help", "Depends on subcommand", []),
+    "opportunities": ("Inspect scoring rules", "--help", "See CLI help", ["yc"]),
+    "yc": ("Search and brainstorm", 'ideas "房務交班清單"', "items[] with total and offset", ["brief", "venture"]),
+    "daily": ("Daily inspiration", "--help", "Markdown", ["yc"]),
+    "benchmark": ("Check retrieval accuracy", "--help", "JSON", []),
+    "board": ("Private shortlist", "--help", "Local board", []),
+    "brief": ("PRD, specs, Codex tasks or MVP", '"房務交班清單"', "Markdown or new directory", ["venture"]),
+    "decision": ("Compare, size markets or track trials", "--market sources/market/tw-hotels.json", "JSON", ["venture"]),
+    "venture": ("Competition, pricing and plan", '"房務交班清單" --profile docs/founder-example.json',
+                "JSON or new Markdown file with --plan", []),
+}
+
+
 def outputs():
     from graph import views
     from yc import COMMANDS
@@ -28,12 +44,13 @@ def outputs():
         "teardowns": ["data/index.json", len(read(DATA / "index.json")), None, "authored analyses"],
     }
     commands = {}
-    for name in ("find_source", "research", "opportunities", "yc", "benchmark", "daily", "board", "brief", "decision", "venture"):
+    for name, (purpose, example, result, next_tools) in ROUTES.items():
         path = f"tools/{name}.py"
         if (ROOT / path).exists():
             help_text = subprocess.check_output([sys.executable, path, "--help"], cwd=ROOT,
                                                 encoding="utf8")
-            commands[path] = dict(commands=COMMANDS if name == "yc" else (
+            commands[path] = dict(purpose=purpose, example=f"python {path} {example}", result=result,
+                                  next_tools=[f"tools/{n}.py" for n in next_tools], commands=COMMANDS if name == "yc" else (
                 "query report dashboard sample blind compare".split() if name == "research" else []), input="CLI arguments", output="Markdown" if name in ("daily", "brief") else "JSON by default" if name != "research"
                                   else "query JSON, report Markdown, dashboard HTML, review CSV",
                                   arguments=sorted(set(re.findall(r"--[a-z][a-z-]*", help_text))))

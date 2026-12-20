@@ -154,6 +154,9 @@ def main():
         p.error("year applies to trends, market and solo to opportunities")
     rows = run(a)
     page = rows[a.offset:a.offset + a.limit]
+    if a.command in ("semantic", "ideas", "invent"):
+        from idea_exchange import normalize
+        page = [normalize(row) for row in page]
     if a.fields:
         page = [{k: r.get(k) for k in a.fields.split(",")} for r in page]
     print(json.dumps(dict(total=len(rows), offset=a.offset, items=page), ensure_ascii=False))

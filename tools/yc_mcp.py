@@ -92,7 +92,8 @@ def semantic_search(query: str, limit: int = 5) -> list[dict]:
     from discovery import retrieve
     if not 1 <= limit <= 20:
         raise ValueError("limit must be 1..20")
-    return retrieve(query)[:limit]
+    from idea_exchange import normalize
+    return [normalize(row) for row in retrieve(query)[:limit]]
 
 
 @app.tool()
@@ -101,7 +102,8 @@ def generate_ideas(query: str, limit: int = 5) -> list[dict]:
     from discovery import generate
     if not 1 <= limit <= 20:
         raise ValueError("limit must be 1..20")
-    return generate(query)[:limit]
+    from idea_exchange import normalize
+    return [normalize(row) for row in generate(query)[:limit]]
 
 
 @app.tool()
@@ -160,7 +162,8 @@ def vector_search_ideas(query: str, limit: int = 5) -> list[dict]:
 def invent_ideas(query: str, limit: int = 3) -> list[dict]:
     """Use installed local Ollama models for fresh cross-sector proposals. Limit 1–5."""
     from local_ai import invent
-    return invent(query, limit)
+    from idea_exchange import normalize
+    return [normalize(row) for row in invent(query, limit)]
 
 
 @app.tool()

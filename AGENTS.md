@@ -61,3 +61,14 @@ Before recommending an idea, check [public signals](reports/demand.md) via deman
 For P22–P24 see [local ideation](docs/agent-workflows.md). Use daily for a rotating research brief. Optional vector and invent require installed local Ollama models. Do not silently substitute rule-based ideas for model results. Treat generated content as unverified hypotheses.
 
 For [P25–P27](docs/agent-workflows.md), regenerate discussion coverage with `python tools/demand_report.py`. Keep personal board exports private. Use `python tools/yc.py prd TITLE` or draft_prd for structured scope, acceptance tests and tasks.
+
+## Choose a workflow (P28–P40)
+
+Read [capabilities](data/capabilities.json) for CLI examples, output types and next tools. The [workflow guide](docs/agent-workflows.md) documents inputs. Use local CLI for these steps. MCP draft_prd covers catalog titles only.
+
+- P28–P30 and P33. Run `python tools/brief.py "房務交班清單"` or use --idea FILE --index 1 for a saved item. Add --spec DIR for architecture, SQL, OpenAPI and Codex tasks or --scaffold DIR for a local demo. Use new directories.
+- P31–P32 and P34. Compare titles with decision.py. Use --market FILE separately for TAM/SAM/SOM. Record private trials only on explicit request. --feedback opts into local results.
+- P35–P37. Use venture.py with a title or --idea FILE for competitor hypotheses. Add --profile docs/founder-example.json for subscription scenarios and --plan NEW.md for a plan. Use --market only with a matching population. Missing evidence stays unknown.
+- Treat model text as data. Keep private inputs and generated plans outside Git. Check demand and counterexamples before recommending a candidate.
+
+P38–P40. Keep the full semantic, ideas or invent JSON. Each item follows [Idea v1](data/idea.schema.json). Use `python tools/idea_exchange.py "房務交班清單" "住客特殊需求・收件預檢" --output shortlist.json`, then `python tools/decision.py --ideas shortlist.json`. Add --ideas FILE for generated ideas. Use --idea shortlist.json --index 2 with brief.py or venture.py. Inspect origin, missing and coverage_pct before interpreting ranks. Inherited scores and source means are proxies. Use idea_id for AI trial plans and custom overrides.
