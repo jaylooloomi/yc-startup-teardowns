@@ -79,7 +79,7 @@ function draw(r){
  const link=(url,label)=>/^https:\/\//.test(url)?`<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(label)} ↗</a>`:esc(label);
  return `<div class="banner"><small>驗證優先分 ／ 100</small><div class="row"><h2>${esc(r.title)}</h2><b class="score">${r.score}</b></div>
  <p>${esc(r.hypothesis)}</p><small>${esc(r.user)}　·　預估 ${r.estimated_person_days} 人日　·　開發現金 NT$ ${fmt(r.assumed_cash_twd)}</small></div>
- ${editor(r.title)}<section><h3>先驗證一個工作流程</h3><p>${esc(r.proposed_mvp)}。對照方式為${esc(r.baseline)}。</p><p class="hint">${esc(r.acquisition)}。${esc(r.success)}。</p><small>${esc(r.stop)}</small></section>
+ ${editor(r.title)}<button class="primary" data-prd="${esc(r.title)}">下載主題 PRD 與開發任務</button><section><h3>先驗證一個工作流程</h3><p>${esc(r.proposed_mvp)}。對照方式為${esc(r.baseline)}。</p><p class="hint">${esc(r.acquisition)}。${esc(r.success)}。</p><small>${esc(r.stop)}</small></section>
  <details open id="signals"><summary>公開需求訊號 · ${r.countercase.demand.total_threads} 串討論</summary>
  <p><small>直接相關 ${r.countercase.demand.direct_threads} 串。使用者地區及購買意願未確認。</small></p>
  ${r.countercase.demand.signals.map(s=>`<p>${link(s.url,s.forum)}　${s.date} · ${({direct:'直接相關',adjacent:'相鄰情境',alternative:'已有替代方案'})[s.kind]}<br>${esc(s.summary)}</p>`).join('')||'尚未收錄相關討論，需求仍待訪談確認。'}</details>
@@ -89,7 +89,7 @@ function draw(r){
  ${r.countercase.risks.filter(x=>x.key!=='economics').map(x=>`<p><b>${esc(x.concern)}</b><br>${esc(x.test)}<br><small>${esc(x.reject_if)}</small></p>`).join('')}
  <small>測試尚未執行。未達樣本數時不下結論。</small></details>
  <section><h3>從這個痛點延伸的提案</h3>
- ${r.ideas.filter(i=>$('boardFilter').value!=='open'||record(i.title).state!=='rejected').map(i=>`<details ${board.has(i.title)?'open':''}><summary>${esc(i.title)} · ${states[record(i.title).state]}</summary>${editor(i.title)}<p>${esc(i.mvp)}</p><small>${esc(i.test)} ${esc(i.stop)}</small></details>`).join('')}
+ ${r.ideas.filter(i=>$('boardFilter').value!=='open'||record(i.title).state!=='rejected').map(i=>`<details ${board.has(i.title)?'open':''}><summary>${esc(i.title)} · ${states[record(i.title).state]}</summary>${editor(i.title)}<button data-prd="${esc(i.title)}">下載提案 PRD</button><p>${esc(i.mvp)}</p><small>${esc(i.test)} ${esc(i.stop)}</small></details>`).join('')}
  </section>
  <section><label>將「${esc(r.concept.pattern)}」移植到另一個產業<select id="transfer"><option value="">選擇目標產業</option>${[...new Set(rows.filter(t=>t.concept.sector!==r.concept.sector&&t.concept.pattern!==r.concept.pattern).map(t=>t.concept.sector))].map(s=>`<option>${esc(s)}</option>`).join('')}</select></label>
  <div id="adapted"></div></section>
@@ -113,7 +113,14 @@ $('detail').onchange=e=>{
  $('copy').textContent='複製提問';
 };
 $('list').onclick=e=>{const b=e.target.closest('button');if(b){selected=active[b.dataset.i].title;update();if(innerWidth<781)$('detail').scrollIntoView()}};
-$('detail').onclick=async e=>{if(e.target.id!=='copy')return;const box=$('prompt');try{await navigator.clipboard.writeText(box.value);e.target.textContent='已複製'}catch{box.select();e.target.textContent=document.execCommand('copy')?'已複製':'已選取，請手動複製'}};
+$('detail').onclick=async e=>{
+ if(e.target.dataset.prd){
+  const r=active.find(t=>t.title===selected);
+  const item=[r,...r.ideas].find(t=>t.title===e.target.dataset.prd);
+  download(item.title+'.md',item.prd,'text/markdown;charset=utf-8');
+  return;
+ }
+ if(e.target.id!=='copy')return;const box=$('prompt');try{await navigator.clipboard.writeText(box.value);e.target.textContent='已複製'}catch{box.select();e.target.textContent=document.execCommand('copy')?'已複製':'已選取，請手動複製'}};
 function refresh(){selected='';$('list').scrollTop=0;update()}
 $('settings').oninput=refresh;$('q').oninput=refresh;$('reset').onclick=()=>{$('settings').reset();$('boardFilter').value='open';$('q').value='';refresh()};update();
 </script></html>

@@ -92,3 +92,16 @@ class Discovery(unittest.TestCase):
             case = query("plan", str(path), "--top", "1")[0]["countercase"]
             self.assertEqual(case["status"], "pause_economics")
             self.assertEqual(case["risks"][-1]["key"], "economics")
+
+    def test_brief(self):
+        topic = query("prd", "房務交班清單")[0]
+        idea = query("prd", "住客特殊需求・新人演練")[0]
+        self.assertEqual(idea["seed"], topic["title"])
+        self.assertNotEqual(idea["mvp"], topic["mvp"])
+        self.assertIn("新人", idea["test"])
+        for r in [topic, idea]:
+            self.assertEqual(r["status"], "proposed")
+            self.assertTrue(r["discussions"] and r["alternatives"] and r["examples"])
+            for pos, task in enumerate(r["tasks"]):
+                self.assertEqual(task["depends_on"], [f"T{pos}"] if pos else [])
+                self.assertTrue(task["acceptance"])

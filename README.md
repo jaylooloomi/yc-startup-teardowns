@@ -65,3 +65,5 @@ See [LICENSE](LICENSE). Author: jaylooloomi · Repo: https://github.com/jayloolo
 [Demand evidence and rejection tests](reports/demand.md) · `python tools/yc.py review "客服工單分流"`
 
 [Daily research briefs, local embedding search and AI ideation](docs/agent-workflows.md) · `python tools/yc.py daily`
+
+[Demand coverage, private shortlists and product briefs](docs/agent-workflows.md) · [PRD](reports/prd-example.md)

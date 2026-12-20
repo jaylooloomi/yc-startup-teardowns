@@ -129,3 +129,12 @@ python tools/board.py restore "房務交班清單"
 ```
 
 CLI 預設存入 ~/.yc-teardowns/board.json，另可指定 --file。edit 可只改評分或備註，test 改為驗證中。可保存任意自訂題名。網站顯示已收錄的題目與提案，兩端以同格式 JSON 手動交換，不自動同步。清單不會經 MCP 公開。
+
+## P27 產生 PRD 與開發待辦
+
+```sh
+python tools/yc.py prd "房務交班清單" --fields title,mvp,tasks
+python tools/brief.py "住客特殊需求・新人演練" --output build/idea.md
+```
+
+使用完整題名或提案名稱。可先用 `python tools/yc.py ideas "房務交班清單" --fields title` 取得名稱。MCP 使用 draft_prd。網站可直接下載主題及各提案的 Markdown 文件，不包含私人評分與筆記。[範例](../reports/prd-example.md) 展示驗收條件及任務相依關係。依據 100 個主題與 500 個固定提案的工作流程產生草案，不含自由輸入或本機模型剛生成的提案。尚未實際執行開發或驗證。

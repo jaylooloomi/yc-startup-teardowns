@@ -63,3 +63,5 @@ MIT 授權：可自由使用、修改與商用，只要附上作者與來源連�
 [公開討論、點子去重與反證測試](reports/demand.md) · `python tools/yc.py review "客服工單分流"`
 
 [每日靈感報告、本機向量檢索與 AI 點子生成](docs/agent-workflows.md) · `python tools/yc.py daily`
+
+[公開討論、私人收藏、評分與 PRD 下載](docs/agent-workflows.md) · [PRD](reports/prd-example.md)

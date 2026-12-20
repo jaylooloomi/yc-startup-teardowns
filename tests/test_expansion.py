@@ -41,6 +41,10 @@ class Expansion(unittest.TestCase):
         doc = (ROOT / "docs/index.html").read_text(encoding="utf8")
         rows = json.loads(doc.split("const {rows,profile}=")[1].split(";\n")[0])["rows"]
         self.assertEqual(len(rows), 100)
+        for topic in rows:
+            for item in [topic, *topic["ideas"]]:
+                self.assertTrue(item["prd"].startswith("# " + item["title"]))
+                self.assertEqual(item["prd"].count("- [ ] T"), 6)
         self.assertEqual(len({idea["title"] for r in rows for idea in r["ideas"]}), 500)
         self.assertTrue(all(r["local_competition"]["candidates"] for r in rows))
         self.assertTrue(all(r["countercase"]["title"] == r["title"] for r in rows))

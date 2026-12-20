@@ -14,7 +14,7 @@ class Server(unittest.IsolatedAsyncioTestCase):
         params = StdioServerParameters(command=sys.executable, args=[str(script)],
                                        env={k: os.environ[k] for k in ("PYTHONPATH", "YC_CHAT_MODEL", "YC_EMBED_MODEL",
                                            "YC_VECTOR_CACHE", "YC_OLLAMA_PORT", "YC_GPU_LAYERS") if k in os.environ})
-        cases = dict(daily_inspiration={}, challenge_idea=dict(query="客服工單分流"),
+        cases = dict(draft_prd=dict(title="房務交班清單"), daily_inspiration={}, challenge_idea=dict(query="客服工單分流"),
                      check_duplicates=dict(query="客訴"),
                      market_signals=dict(query="客服工單分流"),
                      transfer_pattern=dict(source="房務交班清單", target="診所"),

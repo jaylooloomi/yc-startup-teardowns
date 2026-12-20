@@ -4,6 +4,7 @@ import sys
 
 from research import ROOT, read
 from founder import plans
+from brief import brief, markdown
 from discovery import catalog, generate, sectors
 from yc import topics
 
@@ -21,6 +22,8 @@ def build():
                             constraints=sectors()[concept["sector"]])
         r["ideas"] = [{k: item[k] for k in ("title", "mvp", "test", "stop")}
                       for item in generate(r["title"]) if item["seed"] == r["title"]]
+        for item in [r, *r["ideas"]]:
+            item["prd"] = markdown(brief(item["title"]))
         r["values"] = lookup[r["title"]]["values"]
     data = json.dumps(dict(profile=profile, rows=rows), ensure_ascii=False, separators=(",", ":"))
     template = (ROOT / "tools/studio.html").read_text(encoding="utf8")

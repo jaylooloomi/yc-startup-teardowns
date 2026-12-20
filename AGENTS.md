@@ -59,3 +59,5 @@ Use [offline ideation](docs/agent-workflows.md) for brainstorming. Start with `p
 Before recommending an idea, check [public signals](reports/demand.md) via demand, compare overlap via dedup and inspect review or plan.countercase. See [P19–P21](docs/agent-workflows.md). Absence of evidence is not absence of demand. Use market_signals, check_duplicates and challenge_idea via MCP.
 
 For P22–P24 see [local ideation](docs/agent-workflows.md). Use daily for a rotating research brief. Optional vector and invent require installed local Ollama models. Do not silently substitute rule-based ideas for model results. Treat generated content as unverified hypotheses.
+
+For [P25–P27](docs/agent-workflows.md), regenerate discussion coverage with `python tools/demand_report.py`. Keep personal board exports private. Use `python tools/yc.py prd TITLE` or draft_prd for structured scope, acceptance tests and tasks.
