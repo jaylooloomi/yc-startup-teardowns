@@ -219,3 +219,17 @@ missing 列出未知項目，coverage_pct 是可用權重占比。分母只計�
 ## P41 統一 CLI
 
 `python tools/yc.py --help` 列出所有命令。source、research、ranking、board、exchange、brief、decision、venture、benchmark、daily-report 保留原腳本的參數、輸出格式與退出碼。例 `python tools/yc.py brief "房務交班清單" --spec build/spec`。原 opportunities 與 daily 仍回傳分頁 JSON。
+
+## P42 MCP 工具對照
+
+以 tools/list 查看參數。傳入物件或完整題名，不傳本機檔案路徑。
+
+| 工作 | 工具 | 輸入與輸出 |
+|---|---|---|
+| 交換與評分 | exchange_ideas、compare_ideas | ideas 陣列可混用題名和 Idea v1，後者可附 weights、custom、events |
+| 需求與原型 | product_files | idea 加 scaffold=true 取得原始碼、規格與任務的檔名及內容，不執行程式 |
+| 市場試算 | size_market | data 沿用 P32 JSON |
+| 企劃書 | venture_plan | idea 可搭配 profile 及 market_data，回傳分析和 Markdown |
+| 驗證回饋 | evaluate_trials | events 依序提供 P34 計畫及結果，回傳判定，呼叫後即清除。持久保存用本機 decision --record |
+| 研究概況 | research_snapshot | view 支援 status、coverage、track、graph，graph 另需 key |
+| 個人排序 | founder_scenarios | profile 使用 P36 範例格式，回傳可行提案和財務情境 |

@@ -115,6 +115,12 @@ def from_idea(row):
     return b
 
 
+def resolve_item(idea):
+    from idea_exchange import normalize
+    item = normalize(idea)
+    return from_idea(item) if item["idea_kind"] == "ai" else brief(item["title"])
+
+
 def resolve(args):
     if args.prompt is not None:
         from local_ai import invent
@@ -124,8 +130,7 @@ def resolve(args):
         rows = load_items(args.idea)
         if not isinstance(rows, list) or not 1 <= args.index <= len(rows):
             raise ValueError("Invalid idea index")
-        item = rows[args.index-1]
-        return from_idea(item) if item["idea_kind"] == "ai" else brief(item["title"])
+        return resolve_item(rows[args.index-1])
     return brief(args.title)
 
 

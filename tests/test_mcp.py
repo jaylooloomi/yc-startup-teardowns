@@ -25,6 +25,19 @@ class Server(unittest.IsolatedAsyncioTestCase):
                      find_similar_companies=dict(slug="atlia"), discover_pain_points={},
                      get_market_trends=dict(year=2026), rank_opportunities={},
                      generate_mvp_plan=dict(title="房務交班清單"), get_evidence=dict(slug="atlia"))
+        title = "房務交班清單"
+        pair = [title, "住客特殊需求・收件預檢"]
+        import json
+        profile = json.loads((script.parents[1] / "docs/founder-example.json").read_bytes())
+        cases.update(research_snapshot=dict(view="graph", key="atlia"),
+                     founder_scenarios=dict(profile=profile, limit=1), exchange_ideas=dict(ideas=pair), compare_ideas=dict(ideas=pair),
+                     product_files=dict(idea=title, scaffold=True), venture_plan=dict(idea=title),
+                     evaluate_trials=dict(events=[dict(kind="plan", id="test", title=title, hypothesis="h",
+                         baseline="b", conditions="7d", metric="min", guardrail="safe", reference="demo",
+                         direction="lte", minimum=5, target=4),
+                         dict(kind="result", id="test", observed=3, n=5, safe=True, evidence="fixture")]),
+                     size_market=dict(data=dict(scope="test", period=2025, units=100, source="https://example.com",
+                         assumptions=[dict(monthly_twd=20, eligible_pct=50, capture_pct=10, capacity=4)])))
         async with stdio_client(params) as streams, ClientSession(*streams) as client:
             await client.initialize()
             optional = dict(invent_ideas=dict(query="小旅館房務交接", limit=1), vector_search_ideas=dict(query="飯店交班", limit=1))
@@ -35,8 +48,15 @@ class Server(unittest.IsolatedAsyncioTestCase):
                 result = await client.call_tool(name, args)
                 self.assertFalse(result.isError, result.content)
                 self.assertTrue(result.content, name)
+                if name in ("product_files", "evaluate_trials", "size_market"):
+                    payload = result.structuredContent or json.loads(result.content[0].text)
+                if name == "product_files":
+                    self.assertIn("app.py", payload)
+                if name == "evaluate_trials":
+                    self.assertEqual(payload["items"][0]["status"], "passed")
+                if name == "size_market":
+                    self.assertEqual(payload["scenarios"][0]["accounts"]["SOM"], 4)
                 if name == "invent_ideas":
-                    import json
                     idea = json.loads(result.content[0].text)
                     self.assertEqual(idea["status"], "proposed")
                     self.assertEqual(len(idea["references"]), 2)
