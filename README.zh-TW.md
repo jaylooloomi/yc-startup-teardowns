@@ -43,3 +43,9 @@ python tools/find_source.py --batch F26 --catalog
 | `tools/`、`tests/` | Agent 可呼叫的查詢、匯入與驗證工具 |
 
 本專案是獨立研究，與 Y Combinator 無隸屬關係。只連回官方原文，不在這裡鏡像官方網頁或圖片。
+
+## 授權
+
+MIT 授權：可自由使用、修改與商用，只要附上作者與來源連結即可。
+
+詳見 [LICENSE](LICENSE)。作者：jaylooloomi · 倉庫：https://github.com/jaylooloomi/yc-startup-teardowns
