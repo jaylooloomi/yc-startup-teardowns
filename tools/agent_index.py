@@ -28,7 +28,7 @@ def outputs():
         "teardowns": ["data/index.json", len(read(DATA / "index.json")), None, "authored analyses"],
     }
     commands = {}
-    for name in ("find_source", "research", "opportunities", "yc", "benchmark", "daily"):
+    for name in ("find_source", "research", "opportunities", "yc", "benchmark", "daily", "board"):
         path = f"tools/{name}.py"
         if (ROOT / path).exists():
             help_text = subprocess.check_output([sys.executable, path, "--help"], cwd=ROOT,

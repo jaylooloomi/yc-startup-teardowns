@@ -23,7 +23,9 @@ def build():
                       for item in generate(r["title"]) if item["seed"] == r["title"]]
         r["values"] = lookup[r["title"]]["values"]
     data = json.dumps(dict(profile=profile, rows=rows), ensure_ascii=False, separators=(",", ":"))
-    return (ROOT / "tools/studio.html").read_text(encoding="utf8").replace("/*PUBLIC*/", data.replace("<", r"\u003c"))
+    template = (ROOT / "tools/studio.html").read_text(encoding="utf8")
+    template = template.replace("/*BOARD*/", (ROOT / "tools/board.js").read_text(encoding="utf8"))
+    return template.replace("/*PUBLIC*/", data.replace("<", r"\u003c"))
 
 
 if __name__ == "__main__":

@@ -116,3 +116,16 @@ python tools/yc.py invent "小旅館的晚班常常漏看住客需求" --top 1
 ## P25 需求來源覆蓋
 
 [需求報告](../reports/demand.md) 逐題列出公開討論、日期及關聯類型。更新 sources/demand/discussions.json 後執行 `python tools/demand_report.py`、`python tools/agent_index.py`、`python tools/studio.py`。所有主題都有比較線索，仍需訪談採購方。
+
+## P26 私人清單
+
+在選題室調整主題或展開提案後選擇收藏、驗證中、淘汰與 1–5 分。切換「已淘汰」後選「未決定」即可復原。預設隱藏淘汰項目。分數篩選按每組最高個人評分排序，不改研究分。重設範例會保留私人清單。瀏覽器依檔案位置或網站保存資料，換機或更新前請匯出。匯入相同題名時採用較新紀錄，備份含私人備註，請勿提交。
+
+```sh
+python tools/board.py save "房務交班清單" --rating 4 --note "約訪旅宿主管"
+python tools/board.py list --state saved
+python tools/board.py reject "房務交班清單" --note "預算不足"
+python tools/board.py restore "房務交班清單"
+```
+
+CLI 預設存入 ~/.yc-teardowns/board.json，另可指定 --file。edit 可只改評分或備註，test 改為驗證中。可保存任意自訂題名。網站顯示已收錄的題目與提案，兩端以同格式 JSON 手動交換，不自動同步。清單不會經 MCP 公開。

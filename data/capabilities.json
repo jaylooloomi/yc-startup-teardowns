@@ -105,5 +105,17 @@
       "--help",
       "--output"
     ]
+  },
+  "tools/board.py": {
+    "commands": [],
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--file",
+      "--help",
+      "--note",
+      "--rating",
+      "--state"
+    ]
   }
 }

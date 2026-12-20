@@ -17,6 +17,9 @@ label{font-size:13px;color:#43584d}input,select,textarea{display:block;width:100
 section{margin:20px 0}.stats div{border-radius:10px;padding:13px;background:#f2f5ee}.stats b{display:block;font-size:20px}.hint{background:#fff5d9;border-radius:10px;padding:12px}
 .bar{background:#e4eae2;height:7px;border-radius:9px;overflow:hidden;margin:5px 0 12px}.bar span{display:block;height:100%;background:#328264}textarea{min-height:155px}footer{padding:12px 0 40px}#detail{overflow-wrap:anywhere}
 @media(max-width:780px){.grid{grid-template-columns:minmax(0,1fr)}#list{max-height:285px}.card,.banner{padding:14px}.fields,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}h2{font-size:20px}}
+.editor{display:grid;grid-template-columns:1fr 1fr 2fr;gap:8px;background:#f2f5ee;padding:12px;border-radius:10px;margin:12px 0}
+.board-tools{margin-top:16px}.board-tools select{width:auto}.board-tools input{max-width:235px}
+@media(max-width:720px){.editor{grid-template-columns:1fr 1fr}.editor label:last-child{grid-column:1/-1}}
 </style>
 <header><b><i>↗</i>創業選題室</b><small>YC Startup Teardowns　 /　台灣 · 單人創業</small></header>
 <main><div class="row hero"><div><h1>下一個值得驗證的點子</h1><div class="muted">從 100 個工作情境出發，按你的條件找出第一個能做的實驗。</div></div><button id="reset">重設範例</button></div>
@@ -29,6 +32,8 @@ section{margin:20px 0}.stats div{border-radius:10px;padding:13px;background:#f2f
 <small>基本偏好為 B2B 訂閱制。技能與客群等每項占 7.5%，未填保留原分。可用頓號分隔多個詞。</small></details>
 <details><summary>02　財務假設　<small>月費、目標營收、成本與流失率</small></summary><div class="fields" id="money"></div></details></form>
 <div id="error" role="alert"></div>
+<div class="row board-tools"><select id="boardFilter" aria-label="個人清單"><option value="open">未淘汰</option><option value="saved">已收藏</option><option value="testing">驗證中</option><option value="rated">依個人評分</option><option value="rejected">已淘汰</option><option value="all">全部</option></select>
+ <button id="exportBoard">匯出個人清單</button><label>匯入備份<input type="file" id="importBoard" accept=".json"></label><small id="notice" role="status">收藏與評分只存本機</small></div>
 <div class="grid"><aside class="card"><div class="row"><h3>機會排名</h3><small id="count" aria-live="polite"></small></div><input type="search" id="q" aria-label="搜尋題目" placeholder="試試：帳對不起來、客人抱怨"><div id="list"></div></aside><div class="card" id="detail"></div></div>
 <footer><small>2026-12-20 資料快照 · 排名代表驗證優先序。財務數字為假設，未含稅及未列成本。未確認的計費及市場需求請另外查核。此頁不傳送個人資料。</small></footer></main>
 <script>
@@ -51,14 +56,15 @@ function match(r){
  }
  return {...r,score:Math.round((r.priority*(1-.075*a)+7.5*b+1e-9)*100)/100,why};
 }
+/*BOARD*/
 function update(){
  const valid=$('settings').checkValidity();
  $('error').textContent=valid?'':'請檢查預算、週數或財務欄位，金額使用整數，流失基點介於 0 與 10,000。';
  const q=$('q').value.trim().toLowerCase();
- active=valid?rows.filter(r=>r.assumed_cash_twd<=num('budget')&&r.estimated_person_days<=5*num('weeks')&&([r.title,r.user,r.hypothesis].join(' ').toLowerCase().includes(q)||r.concept.terms.some(t=>q.includes(t))||r.references.some(x=>x.slug===q))).map(match).sort((a,b)=>b.score-a.score||(a.title<b.title?-1:1)):[];
+ active=valid?rows.filter(r=>visible(r)&&r.assumed_cash_twd<=num('budget')&&r.estimated_person_days<=5*num('weeks')&&([r.title,r.user,r.hypothesis].join(' ').toLowerCase().includes(q)||r.concept.terms.some(t=>q.includes(t))||r.references.some(x=>x.slug===q))).map(match).sort((a,b)=>($('boardFilter').value==='rated'?personal(b)-personal(a):0)||b.score-a.score||(a.title<b.title?-1:1)):[];
  $('count').textContent=active.length+' / '+rows.length;
  if(!active.some(r=>r.title===selected))selected=active[0]?.title;
- $('list').innerHTML=active.map((r,i)=>`<button data-i="${i}" class="${r.title===selected?'current':''}" aria-pressed="${r.title===selected}"><small>${String(i+1).padStart(2,'0')}</small><span>${esc(r.title)}<small>${esc(r.user)} · ${r.estimated_person_days} 人日</small></span><strong>${r.score}</strong></button>`).join('');
+ $('list').innerHTML=active.map((r,i)=>`<button data-i="${i}" class="${r.title===selected?'current':''}" aria-pressed="${r.title===selected}"><small>${String(i+1).padStart(2,'0')}</small><span>${esc(r.title)}<small>${personal(r)?"★ "+personal(r)+" · ":""}${esc(r.user)} · ${r.estimated_person_days} 人日</small></span><strong>${r.score}</strong></button>`).join('');
  const r=active.find(x=>x.title===selected);
  $('detail').innerHTML=r?draw(r):'沒有符合條件的題目。請放寬預算、開發週數或清除搜尋。';
 }
@@ -73,7 +79,7 @@ function draw(r){
  const link=(url,label)=>/^https:\/\//.test(url)?`<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(label)} ↗</a>`:esc(label);
  return `<div class="banner"><small>驗證優先分 ／ 100</small><div class="row"><h2>${esc(r.title)}</h2><b class="score">${r.score}</b></div>
  <p>${esc(r.hypothesis)}</p><small>${esc(r.user)}　·　預估 ${r.estimated_person_days} 人日　·　開發現金 NT$ ${fmt(r.assumed_cash_twd)}</small></div>
- <section><h3>先驗證一個工作流程</h3><p>${esc(r.proposed_mvp)}。對照方式為${esc(r.baseline)}。</p><p class="hint">${esc(r.acquisition)}。${esc(r.success)}。</p><small>${esc(r.stop)}</small></section>
+ ${editor(r.title)}<section><h3>先驗證一個工作流程</h3><p>${esc(r.proposed_mvp)}。對照方式為${esc(r.baseline)}。</p><p class="hint">${esc(r.acquisition)}。${esc(r.success)}。</p><small>${esc(r.stop)}</small></section>
  <details open id="signals"><summary>公開需求訊號 · ${r.countercase.demand.total_threads} 串討論</summary>
  <p><small>直接相關 ${r.countercase.demand.direct_threads} 串。使用者地區及購買意願未確認。</small></p>
  ${r.countercase.demand.signals.map(s=>`<p>${link(s.url,s.forum)}　${s.date} · ${({direct:'直接相關',adjacent:'相鄰情境',alternative:'已有替代方案'})[s.kind]}<br>${esc(s.summary)}</p>`).join('')||'尚未收錄相關討論，需求仍待訪談確認。'}</details>
@@ -82,8 +88,8 @@ function draw(r){
  <h3>相似題目</h3><p>${r.countercase.overlap.map(esc).join('、')||'未達重疊門檻，仍需人工複核。'}</p>
  ${r.countercase.risks.filter(x=>x.key!=='economics').map(x=>`<p><b>${esc(x.concern)}</b><br>${esc(x.test)}<br><small>${esc(x.reject_if)}</small></p>`).join('')}
  <small>測試尚未執行。未達樣本數時不下結論。</small></details>
- <section><h3>從這個痛點延伸 5 個提案</h3>
- ${r.ideas.map(i=>`<details><summary>${esc(i.title)}</summary><p>${esc(i.mvp)}</p><small>${esc(i.test)} ${esc(i.stop)}</small></details>`).join('')}
+ <section><h3>從這個痛點延伸的提案</h3>
+ ${r.ideas.filter(i=>$('boardFilter').value!=='open'||record(i.title).state!=='rejected').map(i=>`<details ${board.has(i.title)?'open':''}><summary>${esc(i.title)} · ${states[record(i.title).state]}</summary>${editor(i.title)}<p>${esc(i.mvp)}</p><small>${esc(i.test)} ${esc(i.stop)}</small></details>`).join('')}
  </section>
  <section><label>將「${esc(r.concept.pattern)}」移植到另一個產業<select id="transfer"><option value="">選擇目標產業</option>${[...new Set(rows.filter(t=>t.concept.sector!==r.concept.sector&&t.concept.pattern!==r.concept.pattern).map(t=>t.concept.sector))].map(s=>`<option>${esc(s)}</option>`).join('')}</select></label>
  <div id="adapted"></div></section>
@@ -109,5 +115,5 @@ $('detail').onchange=e=>{
 $('list').onclick=e=>{const b=e.target.closest('button');if(b){selected=active[b.dataset.i].title;update();if(innerWidth<781)$('detail').scrollIntoView()}};
 $('detail').onclick=async e=>{if(e.target.id!=='copy')return;const box=$('prompt');try{await navigator.clipboard.writeText(box.value);e.target.textContent='已複製'}catch{box.select();e.target.textContent=document.execCommand('copy')?'已複製':'已選取，請手動複製'}};
 function refresh(){selected='';$('list').scrollTop=0;update()}
-$('settings').oninput=refresh;$('q').oninput=refresh;$('reset').onclick=()=>{$('settings').reset();$('q').value='';refresh()};update();
+$('settings').oninput=refresh;$('q').oninput=refresh;$('reset').onclick=()=>{$('settings').reset();$('boardFilter').value='open';$('q').value='';refresh()};update();
 </script></html>
