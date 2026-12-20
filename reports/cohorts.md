@@ -21,9 +21,9 @@
 |F26|239|171|68|13 (19.1%)|24 (35.3%)|31 (45.6%)|0 (0.0%)|29 (42.6%)|8 (11.8%)|23 (33.8%)|
 |W27|34|0|34|5 (14.7%)|7 (20.6%)|21 (61.8%)|1 (2.9%)|8 (23.5%)|1 (2.9%)|9 (26.5%)|
 
-industry · 未研究 663 / software 4 / manufacturing 4 / finance 3 / horizontal 2 / commerce 1 / education 1 / hospitality 1 / healthcare 1
+industry · software 181 / horizontal 102 / finance 98 / manufacturing 72 / healthcare 60 / other 20 / commerce 20 / construction 17 / media 16 / logistics 16 / aerospace 14 / legal 13 / real_estate 12 / defense 11 / hospitality 9 / education 8 / energy 6 / unknown 3 / agriculture 2
 
-customer · 未研究 663 / business 10 / unknown 6 / consumer 1
+customer · business 451 / unknown 184 / consumer 36 / government 6 / mixed 3
 
 revenue_model · 未研究 663 / unknown 16 / subscription 1
 

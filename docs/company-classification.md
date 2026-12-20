@@ -22,7 +22,7 @@
 
 ## 初始資料與檢查
 
-以下為初版狀態。[擴樣後](research.md) 已有 680 筆，W27 的 17 篇拆解已補三個欄位。
+以下為初版狀態。[擴樣後](research.md) 已有 680 筆，[產業與客群](../reports/industry-customer.md) 已全數評估，收費模式只評估了 W27 的 17 篇拆解。
 
 2026-12-20 的 [S26](../data/classifications/S26.json)、[F26](../data/classifications/F26.json)、[W27](../data/classifications/W27.json) 共 170 筆，沿用三份報告附錄與訓練端名單，未重新查頁或獨立複核。產業、客群、收費模式均尚未研究。例見 W27 的 AgentWeb（基礎設施）與 Opsis（資訊不足）。分類分歧沿用 [F26 邊界規則](../reports/F26-vs-W27-agent-infra.md)。
 

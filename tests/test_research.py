@@ -23,7 +23,10 @@ class ResearchTests(unittest.TestCase):
 
     def test_baseline(self):
         self.assertEqual([680, 90, 169, 419, 2, 220, 28, 143], r.counts(self.rows))
-        self.assertEqual(17, sum(x["industry"] is not None for x in self.rows))
+        for field, unknown in (("industry", 3), ("customer", 184)):
+            self.assertTrue(all(row[field] is not None for row in self.rows))
+            self.assertEqual(unknown, sum(row[field] == "unknown" for row in self.rows))
+        self.assertEqual(17, sum(row["revenue_model"] is not None for row in self.rows))
         self.assertEqual(680, len({x["slug"] for x in self.rows}))
 
     def test_filter_and_markdown(self):
