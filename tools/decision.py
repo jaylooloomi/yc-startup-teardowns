@@ -61,11 +61,23 @@ def main():
     parser.add_argument("--weights", type=int, nargs=5, default=[1]*5, metavar=KEYS)
     parser.add_argument("--custom", type=Path)
     parser.add_argument("--market", type=Path)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--record", type=Path)
+    mode.add_argument("--history", action="store_true")
+    mode.add_argument("--feedback", action="store_true")
     args = parser.parse_args()
     try:
-        if args.market and (args.titles or args.custom):
+        from trials import adjust, history
+        if args.record or args.history:
+            if args.market or args.titles or args.custom:
+                parser.error("Record or inspect trials separately")
+            print(json.dumps(history(read(args.record)) if args.record else history(), ensure_ascii=False, indent=2))
+            return
+        if args.market and (args.titles or args.custom or args.feedback):
             parser.error("Use --market separately")
         result = market(read(args.market)) if args.market else matrix(args.titles, args.weights, read(args.custom) if args.custom else {})
+        if args.feedback:
+            adjust(result, history())
         print(json.dumps(result, ensure_ascii=False, indent=2))
     except (ValueError, OSError) as exc:
         parser.error(str(exc))

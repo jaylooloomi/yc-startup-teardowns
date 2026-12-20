@@ -139,8 +139,11 @@
     "output": "JSON by default",
     "arguments": [
       "--custom",
+      "--feedback",
       "--help",
+      "--history",
       "--market",
+      "--record",
       "--weights"
     ]
   }

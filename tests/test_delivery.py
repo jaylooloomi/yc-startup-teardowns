@@ -66,3 +66,18 @@ class Delivery(unittest.TestCase):
         scaffold(self.b, self.out, "draft")
         self.assertIn("&lt;script&gt;", (self.out / "index.html").read_text("utf8"))
         subprocess.run([sys.executable, "-m", "unittest"], cwd=self.out, check=True, timeout=20)
+
+    def test_feedback(self):
+        from trials import history, adjust, outcome
+        plan = dict(kind="plan", id="demo", title="x", hypothesis="h", baseline="b", conditions="7d",
+                    metric="minutes", guardrail="accuracy", reference="prd", direction="lte", target=4, minimum=5)
+        r = dict(kind="result", id="demo", observed=4, safe=True, n=5, evidence="synthetic")
+        self.assertRaises(ValueError, history, r, self.out)
+        self.assertEqual(history(plan, self.out)[0]["status"], "proposed")
+        self.assertRaises(ValueError, history, plan, self.out)
+        self.assertEqual(outcome(plan, dict(r, n=2)), "inconclusive")
+        self.assertEqual(outcome(plan, dict(r, safe=False)), "failed")
+        trials = history(r, self.out)
+        self.assertRaises(ValueError, history, r, self.out)
+        result = adjust(dict(ranking=[dict(title="x", score=50)]), trials)
+        self.assertEqual(result["ranking"][0]["score"], 55)

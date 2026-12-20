@@ -67,3 +67,5 @@ See [LICENSE](LICENSE). Author: jaylooloomi · Repo: https://github.com/jayloolo
 [Daily research briefs, local embedding search and AI ideation](docs/agent-workflows.md) · `python tools/yc.py daily`
 
 [Demand coverage, private shortlists and product briefs](docs/agent-workflows.md) · [PRD](reports/prd-example.md)
+
+[From idea to prototype and validation (P28–P34)](docs/agent-workflows.md#p28-本機-ai-直接生成-prd) · python tools/brief.py --help · python tools/decision.py --help

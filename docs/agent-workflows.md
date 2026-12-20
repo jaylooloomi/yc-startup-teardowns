@@ -162,3 +162,17 @@ P29 同時輸出 TASKS.md。可指示 Codex「讀取架構、API 和 TASKS.md，
 ## P33 產生可執行骨架
 
 `python tools/brief.py "房務交班清單" --scaffold build/demo`，進入新目錄執行 `python -m unittest`、`python app.py`，開啟 http://127.0.0.1:8765。只提供本機單人新增、核准、撤銷、匯出，資料在 demo.sqlite。特定產業規則需依 TASKS.md 補上。請將私人草案輸出到版本庫外。
+
+## P34 驗證紀錄與評分回饋
+
+先用 `python tools/decision.py --record plan.json` 登記，再於實測後用 `--record result.json`。以下是格式示意，請勿匯入示例當成實測。將輸入檔放在 experiments/local/ 或儲存庫外。
+
+```json
+{"kind":"plan","id":"hotel-01","title":"房務交班清單","hypothesis":"減少交班時間","baseline":"人工 10 分鐘","conditions":"7 天，主管交替處理相同案例","metric":"中位分鐘","guardrail":"房號零錯誤","reference":"reports/prd-example.md","direction":"lte","target":7,"minimum":5}
+```
+
+```json
+{"kind":"result","id":"hotel-01","observed":6,"n":5,"safe":true,"evidence":"示意，改為實測紀錄路徑"}
+```
+
+lte 表示不高於，gte 表示不低於。safe 為人工查核護欄的結果。違反護欄直接失敗，其餘樣本不足維持未定。每次重測使用新 id。以 `python tools/decision.py --history` 查 UTC 登記時間與判定。資料庫位於 Git 忽略的 experiments/local/，不會核實自報證據。P31 加上 `--feedback` 才依完全相同題名調整排序，每次通過加 5，失敗扣 5，累計調整限正負 10，總分限 0–100。這是研究優先度的編輯假設，不改寫公開分數。
