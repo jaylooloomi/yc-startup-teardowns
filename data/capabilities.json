@@ -155,6 +155,7 @@
       "--help",
       "--idea",
       "--index",
+      "--profile",
       "--prompt"
     ]
   }

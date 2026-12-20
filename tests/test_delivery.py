@@ -89,3 +89,16 @@ class Delivery(unittest.TestCase):
         self.assertIn("TRAIWAN", [x["name"] for x in result["candidates"]])
         self.assertEqual(competition(dict(self.b, seed="missing"))["candidates"], [])
         self.assertTrue(competition(dict(self.b, seeds=["missing", self.b["seed"]]))["candidates"])
+
+    def test_business(self):
+        from venture import business, read, ROOT
+        p = read(ROOT / "docs/founder-example.json")
+        rows = business(self.b, p)["scenarios"]
+        self.assertEqual([r["price_twd"] for r in rows], [1592, 1990, 2388])
+        self.assertEqual(rows[1]["steady_break_even_accounts"], 17)
+        p["finance"]["new_accounts"] = 0
+        self.assertIsNone(business(self.b, p)["scenarios"][0]["steady_break_even_accounts"])
+        p["finance"]["variable_per_account_twd"] = 5000
+        p["finance"]["new_accounts"] = 5
+        self.assertTrue(business(self.b, p)["scenarios"][0]["break_even_note"])
+        self.assertRaises(ValueError, business, self.b, dict(p, preferred_model="sales"))

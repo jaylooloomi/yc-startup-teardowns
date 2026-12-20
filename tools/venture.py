@@ -31,6 +31,30 @@ def competition(b):
                 caveat="功能與報價為歷史廠商資料，關聯為推論。未收錄不代表不存在。方案範圍與計價期間可能不同。")
 
 
+def business(b, profile):
+    from economics import scenario
+    if not isinstance(profile, dict) or profile.get("preferred_model", "subscription") != "subscription":
+        raise ValueError("Expected a monthly subscription profile")
+    base = scenario(profile)
+    price = base["price_twd"]
+    options = []
+    for p in sorted({max(1, price * 80 // 100), price, (price * 120 + 99) // 100}):
+        s = scenario(dict(profile, price_twd=p))
+        reason = None
+        if s["monthly_surplus_twd"] is None:
+            reason = "流失率非零但無新增帳戶可估算獲客成本"
+        elif s["steady_break_even_accounts"] is None:
+            reason = "扣除變動與補客成本後，單戶貢獻不為正"
+        options.append(dict(s, break_even_note=reason, is_base=p == price))
+    return dict(status="hypothetical", model="每帳戶月訂閱", payer=b["buyer"],
+                value=b["mvp"], acquisition=f"邀請{b['user']}示範現行工作，透過訪談轉介預算決策者。",
+                target_mrr_twd=profile["target_mrr_twd"], scenarios=options,
+                strategy=f"先以每月 NT$ {price:,} 試報價，對相似客群分組測試上下約 20% 的價格。"
+                         "固定功能與支援條件，分別記錄付費試點率、服務工時及拒絕理由。"
+                         "排除單戶貢獻非正的方案，資料不足時不指定最佳價。",
+                limits="穩態模型以獲客成本補足流失，假定各價格的成本與流失率相同。未含一次性建置費與稅，未驗證需求。")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     src = parser.add_mutually_exclusive_group(required=True)
@@ -38,10 +62,13 @@ def main():
     src.add_argument("--idea", type=Path)
     src.add_argument("--prompt")
     parser.add_argument("--index", type=int, default=1)
+    parser.add_argument("--profile", type=Path)
     args = parser.parse_args()
     try:
         b = resolve(args)
         result = dict(title=b["title"], competition=competition(b))
+        if args.profile:
+            result["business"] = business(b, read(args.profile))
         print(json.dumps(result, ensure_ascii=False, indent=2))
     except (OSError, ValueError) as exc:
         parser.error(str(exc))
