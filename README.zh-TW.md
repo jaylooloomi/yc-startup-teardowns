@@ -8,6 +8,8 @@
 
 ![把新創資料拆成產品特徵，再轉成可驗證的實驗](docs/images/yc-teardowns-hero.png)
 
+[公司分類規範與資料](docs/company-classification.md)
+
 ## Agent 快速開始
 
 先讀 [AGENTS.md](AGENTS.md) 和[產品拆解 Skill](skills/product-teardown/SKILL.md)。下面指令在本機輸出 JSON，不會連上 YC 網站批次抓取。

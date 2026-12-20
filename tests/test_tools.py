@@ -89,7 +89,7 @@ class ImportDirectoryTests(unittest.TestCase):
 class ConsistencyTests(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp()) / "repo"
-        for part in ("data", "sources", "batches"):
+        for part in ("data", "sources", "batches", "schemas", "reports"):
             shutil.copytree(ROOT / part, self.tmp / part)
         self.addCleanup(shutil.rmtree, self.tmp.parent)
 

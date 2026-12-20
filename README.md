@@ -8,6 +8,8 @@
 
 ![Startup evidence cards break into product features and become an experiment](docs/images/yc-teardowns-hero.png)
 
+[Company classification schema and data](docs/company-classification.md)
+
 ## Start here: agent quickstart
 
 Read [AGENTS.md](AGENTS.md) and the [product teardown skill](skills/product-teardown/SKILL.md). The lookup commands return JSON and run locally without fetching YC pages.

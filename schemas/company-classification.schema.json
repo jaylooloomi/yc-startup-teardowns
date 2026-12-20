@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "YC company classifications v1 by batch",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "schema_version",
+      "batch",
+      "slug",
+      "as_of",
+      "source_url",
+      "report",
+      "evidence_kind",
+      "rationale",
+      "agent_role",
+      "borderline",
+      "training_supplier",
+      "industry",
+      "customer",
+      "revenue_model"
+    ],
+    "properties": {
+      "schema_version": {
+        "const": 1
+      },
+      "batch": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "slug": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "as_of": {
+        "type": "string",
+        "format": "date"
+      },
+      "source_url": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "report": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "evidence_kind": {
+        "enum": [
+          "observed",
+          "claimed",
+          "inferred",
+          "unknown"
+        ]
+      },
+      "rationale": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "agent_role": {
+        "enum": [
+          "infrastructure",
+          "application",
+          "other",
+          "unknown"
+        ]
+      },
+      "borderline": {
+        "type": "boolean"
+      },
+      "training_supplier": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "industry": {
+        "enum": [
+          "horizontal",
+          "software",
+          "finance",
+          "healthcare",
+          "legal",
+          "commerce",
+          "manufacturing",
+          "logistics",
+          "energy",
+          "education",
+          "construction",
+          "real_estate",
+          "hospitality",
+          "agriculture",
+          "media",
+          "aerospace",
+          "defense",
+          "other",
+          "unknown",
+          null
+        ]
+      },
+      "customer": {
+        "enum": [
+          "business",
+          "consumer",
+          "government",
+          "mixed",
+          "unknown",
+          null
+        ]
+      },
+      "revenue_model": {
+        "enum": [
+          "subscription",
+          "usage",
+          "transaction",
+          "licensing",
+          "sales",
+          "services",
+          "advertising",
+          "mixed",
+          "other",
+          "unknown",
+          null
+        ]
+      }
+    }
+  }
+}

@@ -2,6 +2,8 @@
 """Check that the teardown index, source manifests, and catalog agree. No network access."""
 import argparse
 import json
+import re
+from datetime import date
 import sys
 from pathlib import Path
 
@@ -101,12 +103,66 @@ def check_index(root, manifests, catalog, errors):
             errors.append(f"{where} not found in data/catalog/{batch}.json, supplements, or manifest")
 
 
+def check_classifications(root, manifests, catalog, errors):
+    """Check the v1 field vocabulary and repository references offline."""
+    directory = root / "data" / "classifications"
+    if not directory.exists():
+        return
+    schema = load(root / "schemas" / "company-classification.schema.json", errors)
+    if schema is None:
+        return
+    fields = schema["items"]["properties"]
+    for path in sorted(directory.glob("*.json")):
+        rows = load(path, errors)
+        if not isinstance(rows, list) or not rows:
+            errors.append(f"{path}: expected a nonempty list")
+            continue
+        seen = set()
+        for i, row in enumerate(rows):
+            where = f"{path.name}[{i}]"
+            if not isinstance(row, dict) or row.keys() != fields.keys():
+                errors.append(f"{where}: invalid classification fields")
+                continue
+            for key, spec in fields.items():
+                value = row[key]
+                if "enum" in spec:
+                    valid = value in spec["enum"]
+                elif "const" in spec:
+                    valid = type(value) is int and value == spec["const"]
+                elif spec["type"] == "string":
+                    valid = isinstance(value, str) and bool(value.strip())
+                else:
+                    valid = isinstance(value, bool) or (value is None and "null" in spec["type"])
+                if not valid:
+                    errors.append(f"{where}: invalid {key}")
+            batch, slug = row["batch"], row["slug"]
+            if batch != path.stem or not isinstance(slug, str):
+                errors.append(f"{where}: invalid batch or slug")
+                continue
+            if slug in seen:
+                errors.append(f"{where}: duplicate slug {slug}")
+            seen.add(slug)
+            if slug not in catalog.get(batch, set()) and slug not in manifests.get(batch, {}):
+                errors.append(f"{where}: unindexed {slug}")
+            if row["source_url"] != f"https://www.ycombinator.com/companies/{slug}":
+                errors.append(f"{where}: source URL mismatch")
+            report = str(row["report"])
+            if not re.fullmatch(r"reports/[\w.-]+\.md", report) or not (root / report).is_file():
+                errors.append(f"{where}: invalid report")
+            try:
+                if date.fromisoformat(row["as_of"]).isoformat() != row["as_of"]:
+                    raise ValueError
+            except (ValueError, TypeError):
+                errors.append(f"{where}: invalid as_of")
+
+
 def check(root=ROOT):
     root = Path(root)
     errors = []
     manifests = check_manifests(root, errors)
     catalog = check_catalog(root, errors)
     check_index(root, manifests, catalog, errors)
+    check_classifications(root, manifests, catalog, errors)
     return errors
 
 
