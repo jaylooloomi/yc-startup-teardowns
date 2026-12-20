@@ -102,7 +102,6 @@ Most startup lists tell you *who* is in a batch. They rarely tell you *what* a c
 |---|---|
 | Python | 3.12 in CI; 3.14.2 used for the local test run |
 | Operating systems | Windows (local test run); Linux (`ubuntu-latest` in CI) |
-| macOS | Not tested |
 | Dependencies | Python standard library only |
 
 ## What's in the box

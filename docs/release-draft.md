@@ -14,9 +14,9 @@
 
 ## Topics（9 個）
 
-`yc` · `y-combinator` · `startup-teardown` · `product-analysis` · `competitive-analysis` · `startup-ideas` · `ai-agents` · `agent-skills` · `claude-code`
+`yc` · `y-combinator` · `startup-teardown` · `product-analysis` · `competitive-analysis` · `startup-ideas` · `ai-agents` · `agent-skills`
 
-> `claude-code` 依據 `skills/product-teardown/SKILL.md` 的格式而列；實際是否由 Claude Code 載入，尚未測試。若不確定，可以移除。
+> 依主人指示移除 `claude-code`（未實測）。
 
 ## Release notes（中文草稿）
 
@@ -41,12 +41,11 @@
 
 ### 已知限制
 
-- macOS 未測試。
+- 平台只列實測過的系統（Windows、Linux 的 CI）；macOS 未測試，故不列。
 - 拆解與實驗的結論尚未由使用者驗證。
 
 ## 發布前待確認
 
 1. 版本號與是否打 tag。
-2. `claude-code` topic 是否保留。
-3. 英文 description 是否採用，或改用中文。
-4. hero 圖沒有「前後對比」與吉祥物的分格設計，目前沿用既有插圖。是否需要另外製作？
+2. 英文 description 是否採用，或改用中文。
+3. hero 圖沒有「前後對比」與吉祥物的分格設計，目前沿用既有插圖，依主人指示不另外製作。

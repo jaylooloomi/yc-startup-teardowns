@@ -102,7 +102,6 @@ python tools/find_source.py --batch F26 --catalog     # 2026 秋季班名單
 |---|---|
 | Python | CI 使用 3.12；本機測試使用 3.14.2 |
 | 作業系統 | Windows（本機測試）；Linux（CI 使用 `ubuntu-latest`） |
-| macOS | 尚未測試 |
 | 相依套件 | 僅 Python 標準函式庫 |
 
 ## 專案內容
