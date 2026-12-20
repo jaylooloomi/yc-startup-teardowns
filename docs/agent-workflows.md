@@ -89,3 +89,26 @@ python tools/yc.py plan docs/founder-example.json --top 1 --fields title,counter
 - dedup "*" 比較 100 個種子間的 4,950 組配對，僅將相同切入方式的提案相互比較。共同流程群加 0.45、相同領域及處理方式各加 0.2、相同角色加 0.15，另加主題物件與痛點詞彙的 Jaccard 相似度乘 0.3。總分達 0.45 的 80 組列為複核對象。流程群是編輯假設，分數不代表機率。不同切入方式可能仍有重疊。保留全部 500 個提案，不自動刪除。
 - review / challenge_idea 評估頻率、替代方案、重疊、交付及付款假設。提案標題沿用種子層級的證據。plan 的 countercase 另依財務情境標示 test_first、missing_costs 或 pause_economics。門檻是建議，沒有執行訪談，也不改寫原排名。
 - [離線選題室](index.html) 在每題展示公開訊號、相似題目與反證測試。MCP 工具預設只回傳前五筆。
+
+## P22 每日靈感
+
+```sh
+python tools/yc.py daily
+python tools/yc.py daily 2026-12-20 --fields title,sector
+python tools/daily.py --output build/today.md
+```
+
+以台北日期輪選三個主題，跨完一輪再輪替切入方式。同一版資料和日期得到相同結果。這是既有研究的每日練習，未新增或查核新聞。[範例](../reports/daily-example.md)。預設輸出到終端，指定 --output 會寫入指定檔案。沒有排程。MCP 工具為 daily_inspiration。
+
+## P23 與 P24 選用本機模型
+
+```sh
+python tools/yc.py vector "unpaid invoices are piling up" --fields title,cosine,concept_boost --top 3
+python tools/yc.py invent "小旅館的晚班常常漏看住客需求" --top 1
+```
+
+需要運行中的本機 Ollama 及已安裝模型。可用 `ollama list` 查看。若缺少，另行執行 `ollama pull nomic-embed-text` 與 `ollama pull qwen2.5:3b`。工具本身不下載模型、呼叫雲端或送出提案。沒有模型時可用原本 semantic、ideas、transfer。Ollama 只連線 127.0.0.1，YC_OLLAMA_PORT 預設 11434。MCP 工具為 vector_search_ideas 及 invent_ideas。
+
+- vector 將 100 個主題的痛點、角色與詞彙編碼，使用餘弦相似度搭配概念加分。relevance 可大於 1，不能當機率。少數簡短中文情境會加上雙語提示詞。預設 YC_EMBED_MODEL 為 nomic-embed-text。首次建立索引耗時較長，快取位於 ~/.cache/yc-teardowns 或 YC_VECTOR_CACHE，依模型識別碼和文本區隔。只快取公開題目向量，不寫入查詢。
+- invent 從向量結果選首個題目，再選另一領域、不同工作方式的題目。將兩組工作假設及你的需求交給 YC_CHAT_MODEL 生成 JSON，程式補上參考案例與討論來源。只傳遞本機輸入，請勿填寫個資。預設三個，--top 可選 1 到 5，不支援分頁。會檢查欄位、網址、標題與機制重複、主要欄位是否包含中文，無效時補試一次。付費停止門檻由程式統一附上，避免模型把成功條件誤當成放棄條件。YC_GPU_LAYERS 預設為 0，以 CPU 生成，可依硬體調整。核對的是格式及字面重複，無法保證原創性或可行性。不要將模型文字視為已驗證事實或操作指示。
+- 將 YC_TEST_LOCAL_AI 設為 1 再執行 MCP 測試可以實際呼叫本機模型。一般測試不要求 Ollama。靜態網站維持離線，不直接連線模型。

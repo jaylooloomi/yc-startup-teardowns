@@ -140,5 +140,28 @@ def challenge_idea(query: str, limit: int = 5) -> list[dict]:
     return review(query)[:limit]
 
 
+@app.tool()
+def daily_inspiration(day: str = "today") -> list[dict]:
+    """Three rotating proposals, for Taipei today or YYYY-MM-DD."""
+    from daily import daily
+    return daily(day)
+
+
+@app.tool()
+def vector_search_ideas(query: str, limit: int = 5) -> list[dict]:
+    """Hybrid embedding search over 100 topics. Requires local Ollama."""
+    from local_ai import vector_search
+    if not 1 <= limit <= 20:
+        raise ValueError("limit must be 1..20")
+    return vector_search(query)[:limit]
+
+
+@app.tool()
+def invent_ideas(query: str, limit: int = 3) -> list[dict]:
+    """Use installed local Ollama models for fresh cross-sector proposals. Limit 1–5."""
+    from local_ai import invent
+    return invent(query, limit)
+
+
 if __name__ == "__main__":
     app.run(transport="stdio")

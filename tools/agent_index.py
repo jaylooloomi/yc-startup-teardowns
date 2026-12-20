@@ -27,13 +27,13 @@ def outputs():
         "teardowns": ["data/index.json", len(read(DATA / "index.json")), None, "authored analyses"],
     }
     commands = {}
-    for name in ("find_source", "research", "opportunities", "yc", "benchmark"):
+    for name in ("find_source", "research", "opportunities", "yc", "benchmark", "daily"):
         path = f"tools/{name}.py"
         if (ROOT / path).exists():
             help_text = subprocess.check_output([sys.executable, path, "--help"], cwd=ROOT,
                                                 encoding="utf8")
             commands[path] = dict(commands=COMMANDS if name == "yc" else (
-                "query report dashboard sample blind compare".split() if name == "research" else []), input="CLI arguments", output="JSON by default" if name != "research"
+                "query report dashboard sample blind compare".split() if name == "research" else []), input="CLI arguments", output="Markdown" if name == "daily" else "JSON by default" if name != "research"
                                   else "query JSON, report Markdown, dashboard HTML, review CSV",
                                   arguments=sorted(set(re.findall(r"--[a-z][a-z-]*", help_text))))
     for name, obj in (("agent-index", index), ("capabilities", commands)):

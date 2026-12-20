@@ -12,8 +12,9 @@ class Server(unittest.IsolatedAsyncioTestCase):
         import os
         script = Path(__file__).resolve().parents[1] / "tools/yc_mcp.py"
         params = StdioServerParameters(command=sys.executable, args=[str(script)],
-                                       env={"PYTHONPATH": os.getenv("PYTHONPATH", "")})
-        cases = dict(challenge_idea=dict(query="客服工單分流"),
+                                       env={k: os.environ[k] for k in ("PYTHONPATH", "YC_CHAT_MODEL", "YC_EMBED_MODEL",
+                                           "YC_VECTOR_CACHE", "YC_OLLAMA_PORT", "YC_GPU_LAYERS") if k in os.environ})
+        cases = dict(daily_inspiration={}, challenge_idea=dict(query="客服工單分流"),
                      check_duplicates=dict(query="客訴"),
                      market_signals=dict(query="客服工單分流"),
                      transfer_pattern=dict(source="房務交班清單", target="診所"),
@@ -26,8 +27,17 @@ class Server(unittest.IsolatedAsyncioTestCase):
                      generate_mvp_plan=dict(title="房務交班清單"), get_evidence=dict(slug="atlia"))
         async with stdio_client(params) as streams, ClientSession(*streams) as client:
             await client.initialize()
-            self.assertEqual(set(cases), {t.name for t in (await client.list_tools()).tools})
+            optional = dict(invent_ideas=dict(query="小旅館房務交接", limit=1), vector_search_ideas=dict(query="飯店交班", limit=1))
+            self.assertEqual(set(cases) | set(optional), {t.name for t in (await client.list_tools()).tools})
+            if os.getenv("YC_TEST_LOCAL_AI") == "1":
+                cases.update(optional)
             for name, args in cases.items():
                 result = await client.call_tool(name, args)
                 self.assertFalse(result.isError, result.content)
                 self.assertTrue(result.content, name)
+                if name == "invent_ideas":
+                    import json
+                    idea = json.loads(result.content[0].text)
+                    self.assertEqual(idea["status"], "proposed")
+                    self.assertEqual(len(idea["references"]), 2)
+                    self.assertEqual(idea["stop_source"], "editorial")

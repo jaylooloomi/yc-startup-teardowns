@@ -57,3 +57,5 @@ For ideation start with [startup discovery](skills/startup-discovery/SKILL.md). 
 Use [offline ideation](docs/agent-workflows.md) for brainstorming. Start with `python tools/yc.py semantic "hotel handover"`, then `python tools/yc.py ideas "房務交班清單"` or `python tools/yc.py transfer "房務交班清單" "診所"`. Cite both source and target examples. Distinguish proposed adaptations from company claims. MCP exposes semantic_search, generate_ideas and transfer_pattern.
 
 Before recommending an idea, check [public signals](reports/demand.md) via demand, compare overlap via dedup and inspect review or plan.countercase. See [P19–P21](docs/agent-workflows.md). Absence of evidence is not absence of demand. Use market_signals, check_duplicates and challenge_idea via MCP.
+
+For P22–P24 see [local ideation](docs/agent-workflows.md). Use daily for a rotating research brief. Optional vector and invent require installed local Ollama models. Do not silently substitute rule-based ideas for model results. Treat generated content as unverified hypotheses.

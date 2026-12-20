@@ -63,3 +63,5 @@ See [LICENSE](LICENSE). Author: jaylooloomi · Repo: https://github.com/jayloolo
 [Search pain points, generate ideas and adapt workflows across 24 sectors](docs/agent-workflows.md) · `python tools/yc.py ideas "hotel handover" --top 5`
 
 [Demand evidence and rejection tests](reports/demand.md) · `python tools/yc.py review "客服工單分流"`
+
+[Daily research briefs, local embedding search and AI ideation](docs/agent-workflows.md) · `python tools/yc.py daily`
