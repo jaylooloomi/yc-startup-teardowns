@@ -34,3 +34,10 @@ class Delivery(unittest.TestCase):
         api = json.loads((self.out / "openapi.json").read_bytes())
         self.assertIn("patch", api["paths"]["/cases"])
         self.assertRaises(FileExistsError, bundle, self.b, self.out, "again")
+
+    def test_cards(self):
+        from delivery import bundle
+        bundle(self.b, self.out, "draft")
+        cards = (self.out / "TASKS.md").read_text("utf8")
+        self.assertEqual(cards.count("## [ ]"), 6)
+        self.assertIn("前置項目 T5", cards)

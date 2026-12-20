@@ -146,3 +146,7 @@ python tools/brief.py "住客特殊需求・新人演練" --output build/idea.md
 ## P29 產生技術規格
 
 `python tools/brief.py "房務交班清單" --spec build/spec` 在新目錄建立 PRD、架構、SQLite DDL 和 OpenAPI 3.1。可換成 P28 任一來源。
+
+## P30 Codex 任務
+
+P29 同時輸出 TASKS.md。可指示 Codex「讀取架構、API 和 TASKS.md，按順序完成 T1 到 T6，每項回報驗收結果」。
