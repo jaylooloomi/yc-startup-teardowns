@@ -122,5 +122,14 @@ def market_signals(query: str, limit: int = 5) -> list[dict]:
     return demand(query)[:limit]
 
 
+@app.tool()
+def check_duplicates(query: str, limit: int = 5) -> list[dict]:
+    """Check idea titles separated by | or list overlapping catalog proposals with *."""
+    from discovery import dedup
+    if not 1 <= limit <= 20:
+        raise ValueError("limit must be 1..20")
+    return dedup(query)[:limit]
+
+
 if __name__ == "__main__":
     app.run(transport="stdio")

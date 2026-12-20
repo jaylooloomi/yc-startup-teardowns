@@ -173,3 +173,95 @@ def demand(query):
         return sorted([demand_for(r["title"]) for r, *_ in catalog()[0]],
                       key=lambda r: (-r["direct_threads"], -r["total_threads"], r["topic"]))
     return [demand_for(r["title"]) for r in retrieve(query)]
+
+
+# Same buyer workflow warrants review even if different words describe its steps.
+FAMILIES = [
+    ("診所預約改期分流", "診所行政來訊排程"),
+    ("對帳異常清單", "應付帳款重複檢查", "財務月結清單"),
+    ("客服工單分流", "電話留言歸檔", "客服聊天機器人回放"),
+    ("招募面試排程整理", "招募履歷欄位核對"),
+    ("銷售名單去重", "商機階段整理", "業務會後追蹤草稿"),
+    ("工廠訂單差異檢查", "採購詢價比對"),
+    ("語音逐字稿校訂", "影音文字校對"),
+    ("法遵證據清冊", "資安問卷佐證整理", "稽核抽樣工作底稿"),
+]
+
+
+def canonical(text):
+    return re.sub(r"[^a-z0-9一-鿿]+", "", normalize(text))
+
+
+@lru_cache(maxsize=1)
+def inventory():
+    return [(row, angle[0], row["subject"]+"・"+angle[0])
+            for row, *_ in catalog()[0] for angle in ANGLES]
+
+
+def similarity(a, b):
+    if a["title"] == b["title"]:
+        return 1, ["相同主題"]
+    reasons = []
+    score = 0
+    if any(a["title"] in group and b["title"] in group for group in FAMILIES):
+        reasons.append("同一作業流程")
+        score += 0.45
+    for field, weight, label in (("sector", .2, "同領域"), ("pattern", .2, "同處理方式"),
+                                 ("user", .15, "同角色")):
+        if a[field] == b[field]:
+            score += weight
+            reasons.append(label)
+    left, right = (tokens(x["subject"] + " " + x["pain"]) for x in (a, b))
+    score += .3 * len(left & right) / max(1, len(left | right))
+    return min(.99, round(score, 3)), reasons
+
+
+@lru_cache(maxsize=1)
+def collisions():
+    from itertools import combinations
+    pairs = []
+    for (a, *_), (b, *_) in combinations(catalog()[0], 2):
+        score, reasons = similarity(a, b)
+        if score < .45:
+            continue
+        for name, *_ in ANGLES:
+            pairs.append(dict(left=a["subject"]+"・"+name, right=b["subject"]+"・"+name,
+                              topics=[a["title"], b["title"]], status="review", similarity=score,
+                              reasons=reasons + ["同切入方式"]))
+    return sorted(pairs, key=lambda p: -p["similarity"])
+
+
+def dedup(query):
+    if query == "*":
+        return collisions()
+    exact = {canonical(title): (r, angle, title) for r, angle, title in inventory()}
+    output = []
+    seen = {}
+    topic_inputs = {}
+    for value in query.split("|"):
+        raw = value.strip()
+        key = canonical(raw)
+        if not key:
+            raise ValueError("請提供題目或提案，以 | 分隔")
+        if key in seen:
+            output.append(dict(input=raw, status="duplicate", keep=seen[key]))
+            continue
+        seen[key] = exact[key][2] if key in exact else raw
+        if key in exact:
+            row, _, title = exact[key]
+            matches = [p for p in collisions() if title in (p["left"], p["right"])]
+            topic_inputs.setdefault(row["title"], []).append(raw)
+            output.append(dict(input=raw, status="existing", keep=title, similar=matches))
+            continue
+        hits = retrieve(raw)
+        if not hits:
+            output.append(dict(input=raw, status="unmatched"))
+            continue
+        topic = hits[0]["title"]
+        related = [p for p in collisions() if topic in p["topics"]]
+        overlaps = list(topic_inputs.get(topic, []))
+        topic_inputs.setdefault(topic, []).append(raw)
+        output.append(dict(input=raw, status="review", topic=topic, related_inputs=overlaps,
+                           candidates=[title for r, _, title in inventory() if r["title"] == topic],
+                           similar=related))
+    return output

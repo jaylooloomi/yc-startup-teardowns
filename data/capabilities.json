@@ -65,6 +65,7 @@
       "ideas",
       "transfer",
       "demand",
+      "dedup",
       "evidence"
     ],
     "input": "CLI arguments",
