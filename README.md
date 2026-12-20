@@ -15,8 +15,6 @@
 
 <p align="center"><img src="docs/images/yc-teardowns-hero.png" alt="Illustration on a dark navy background: a stack of startup evidence cards on the left with rocket, growth-chart and cloud icons and a blueprint; a small friendly robot with a magnifying glass in the middle; a stack of colored layers (gear, link, check) in the center; and on the right a glowing lightbulb above two monitors and a lab bench with flasks and a chart. Arrows show the flow from evidence to analysis to a test idea." width="900"></p>
 
-[English](README.md) · [繁體中文](README.zh-TW.md)
-
 ## Use cases
 
 | Situation | What to do | Why it fits |
