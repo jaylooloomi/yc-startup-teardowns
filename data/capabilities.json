@@ -57,7 +57,8 @@
       "opportunities",
       "graph",
       "plan",
-      "coverage"
+      "coverage",
+      "taiwan"
     ],
     "input": "CLI arguments",
     "output": "JSON by default",

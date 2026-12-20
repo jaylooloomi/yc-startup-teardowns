@@ -38,6 +38,7 @@ class Entry(unittest.TestCase):
         plans = self.query("plan", str(example))["items"]
         self.assertEqual(len(plans), 10)
         for row in plans:
+            self.assertTrue(row["local_competition"]["candidates"])
             self.assertLessEqual(row["assumed_cash_twd"], 50000)
             self.assertLessEqual(row["estimated_person_days"], 20)
             self.assertEqual(row["scenario"]["accounts"], 51)

@@ -4,7 +4,7 @@ import math
 from graph import NEEDS
 from research import ROOT, read
 from coverage_yc import expanded as records
-from yc import topics
+from yc import competitors, topics
 
 BUYERS = {"B2B": "business", "B2C": "consumer", "B2G": "government", "mixed": "mixed"}
 
@@ -38,10 +38,12 @@ def plans(profile):
         references = [dict(slug=r["slug"], yc=r["source_url"], as_of=r["as_of"],
                            inferred_buyer=r["customer"], inferred_model=r["revenue_model"],
                            commercial_pages=evidence.get(r["slug"], [])) for r in peers]
+        local = competitors(title)
         result.append(dict(title=title, priority=priority, base_score=t["score"], weights=t["weights"],
                            matched_signals=fit, signals_possible=2 * len(peers), priced=t["priced"],
                            hypothesis=need, user=user, references=references,
-                           local_competition=dict(status="unknown", substitute=t["baseline"],
+                           local_competition=dict(status="candidates" if local else "unknown",
+                                                  candidates=local, substitute=t["baseline"],
                                                   check=f"向{user}查核兩個現用台灣工具的月費、繁中支援及切換成本"),
                            proposed_mvp=t["task"], baseline=t["baseline"],
                            implementation="離線 Python 原型，合成輸入，人工確認後匯出 CSV，不接正式系統",

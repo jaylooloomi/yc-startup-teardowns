@@ -8,7 +8,7 @@ from coverage_yc import expanded
 from opportunities import CONFIG, rank
 from research import DATA, read, records, roster
 
-COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage"]
+COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage", "taiwan"]
 
 
 def directory():
@@ -25,6 +25,12 @@ def company(slug):
     if len(hits) != 1:
         raise ValueError(f"{slug}: {len(hits)} matches, inspect search results")
     return hits[0]
+
+
+def competitors(query=""):
+    archive = read(DATA.parent / "sources/taiwan/2026-12-20.json")
+    return [dict(row, as_of=archive["as_of"]) for row in archive["items"]
+            if any(query.casefold() in v.casefold() for v in [row["name"], *row["topics"]])]
 
 
 def topics(taiwan=False, solo=False):
@@ -55,6 +61,8 @@ def search(query):
 
 def run(a):
     cmd = a.command
+    if cmd == "taiwan":
+        return competitors(a.args[0])
     if cmd == "coverage":
         return read(DATA / "coverage-2022-26.json")
     if cmd == "graph":
@@ -90,7 +98,7 @@ def main():
     p.add_argument("--offset", type=int, default=0)
     p.add_argument("--fields", help="comma-separated keys")
     a = p.parse_args()
-    if len(a.args) != {"plan": 1, "graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
+    if len(a.args) != {"taiwan": 1, "plan": 1, "graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
         p.error("wrong number of arguments")
     if not 1 <= a.limit <= 100 or a.offset < 0:
         p.error("limit must be 1..100 and offset nonnegative")

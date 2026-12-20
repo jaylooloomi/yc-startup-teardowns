@@ -12,6 +12,12 @@
     "2026-12-20",
     "W27 manifest only"
   ],
+  "taiwan": [
+    "sources/taiwan/2026-12-20.json",
+    16,
+    "2026-12-20",
+    "Taiwan offers and substitutes"
+  ],
   "coverage": [
     "data/coverage-2022-26.json",
     3189,
