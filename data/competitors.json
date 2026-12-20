@@ -11,134 +11,305 @@
   {
     "topic": "客服工單分流",
     "unverified_candidates": [
-      "sandra-ai",
-      "typewise",
-      "lapel",
       "akkari",
       "memoir",
-      "userlens"
+      "userlens",
+      "lapel",
+      "sandra-ai",
+      "typewise"
     ]
   },
   {
     "topic": "招募面試排程整理",
     "unverified_candidates": [
-      "sorce",
-      "openroll",
-      "arcimus",
-      "serra",
       "asendia-ai",
-      "spott"
+      "spott",
+      "openroll",
+      "sorce",
+      "arcimus",
+      "serra"
     ]
   },
   {
     "topic": "電商退貨原因歸類",
     "unverified_candidates": [
-      "metreecs",
-      "channel3",
-      "minimal-ai",
+      "lexius",
       "pango",
       "amboras",
-      "rubber-ducky-labs",
-      "lexius"
+      "channel3",
+      "minimal-ai",
+      "metreecs",
+      "rubber-ducky-labs"
     ]
   },
   {
     "topic": "課程錯題整理",
     "unverified_candidates": [
+      "alice-tech",
       "pingo",
       "youlearn",
-      "alice-tech",
       "infinilearn"
     ]
   },
   {
     "topic": "影音文字校對",
     "unverified_candidates": [
-      "diffusion-studio",
-      "absurd",
-      "craze",
-      "cocreate",
-      "youart",
-      "sync-2",
+      "cardboard",
       "wideframe",
-      "cardboard"
+      "youart",
+      "absurd",
+      "cocreate",
+      "sync-2",
+      "diffusion-studio",
+      "craze"
     ]
   },
   {
     "topic": "對帳異常清單",
     "unverified_candidates": [
-      "clerked",
-      "joinmarble",
-      "mogara",
-      "finta",
+      "end-close",
       "fullseam",
       "palus-finance",
-      "end-close",
+      "joinmarble",
+      "clerked",
+      "finta",
+      "mogara",
       "melso"
+    ]
+  },
+  {
+    "topic": "員工到職清單",
+    "unverified_candidates": [
+      "onboard-io"
+    ]
+  },
+  {
+    "topic": "報價提案核對",
+    "unverified_candidates": [
+      "governgpt",
+      "inventive-ai"
+    ]
+  },
+  {
+    "topic": "研究報告摘要",
+    "unverified_candidates": [
+      "auxos",
+      "foresight"
+    ]
+  },
+  {
+    "topic": "開發需求規格整理",
+    "unverified_candidates": [
+      "refresh"
+    ]
+  },
+  {
+    "topic": "音訊剪輯標記",
+    "unverified_candidates": [
+      "panels",
+      "david-ai"
     ]
   },
   {
     "topic": "業務會後追蹤草稿",
     "unverified_candidates": [
+      "caretta",
       "frontrunner",
-      "penguin-ai",
-      "silkchart",
-      "paragon-ai",
-      "twenty",
-      "unhaze",
-      "nomi",
       "gojiberry-ai",
-      "vessel",
-      "floworks",
-      "coldreach",
-      "avoca",
-      "drymerge",
-      "artisan",
+      "archon",
+      "cedar",
+      "cuckoo-labs",
       "fuse-ai",
       "verbiflow",
-      "cedar",
-      "archon",
-      "cuckoo-labs",
-      "caretta",
+      "nomi",
+      "artisan",
+      "drymerge",
+      "avoca",
+      "coldreach",
+      "floworks",
+      "twenty",
+      "unhaze",
+      "vessel",
+      "paragon-ai",
+      "penguin-ai",
+      "silkchart",
       "pancake"
+    ]
+  },
+  {
+    "topic": "產品錯誤回報分群",
+    "unverified_candidates": [
+      "hyperprobe",
+      "superlog",
+      "relvy-ai"
     ]
   },
   {
     "topic": "工廠訂單差異檢查",
     "unverified_candidates": [
-      "tiny",
       "faraday",
       "verno",
-      "rimba",
-      "pairio",
       "arden",
+      "pairio",
+      "rimba",
+      "tiny",
       "plyxl",
       "operon"
     ]
   },
   {
+    "topic": "品牌評論整理",
+    "unverified_candidates": [
+      "inquery-2",
+      "clearly-ai",
+      "terracotta-ai",
+      "blitzllama",
+      "blee",
+      "monterey-ai"
+    ]
+  },
+  {
+    "topic": "簡報數字核對",
+    "unverified_candidates": [
+      "alai",
+      "thorntale",
+      "rollstack-2",
+      "slidely-ai"
+    ]
+  },
+  {
     "topic": "貨運約車衝突檢查",
     "unverified_candidates": [
-      "biggerpicture",
-      "cartage",
       "peer",
-      "hemut",
       "dayjob",
+      "hemut",
       "manifold-freight",
+      "cartage",
+      "biggerpicture",
       "linklane"
     ]
   },
   {
     "topic": "營建圖說版本比對",
     "unverified_candidates": [
-      "helonic",
-      "brickanta",
+      "autositu",
+      "avoice",
+      "sparkles",
       "telamont",
       "alloovium",
       "bild-ai",
-      "avoice",
-      "autositu",
-      "sparkles"
+      "brickanta",
+      "helonic"
+    ]
+  },
+  {
+    "topic": "搜尋排名監測",
+    "unverified_candidates": [
+      "athenahq",
+      "maintouch",
+      "andi"
+    ]
+  },
+  {
+    "topic": "商機階段整理",
+    "unverified_candidates": [
+      "fixture",
+      "item",
+      "caucus",
+      "cohesive",
+      "octolane-ai",
+      "stacksync",
+      "retape",
+      "obento-health",
+      "trellus",
+      "relate"
+    ]
+  },
+  {
+    "topic": "採購詢價比對",
+    "unverified_candidates": [
+      "condor-energy",
+      "usereframe",
+      "spaceflow-technologies-inc",
+      "saudara-ai",
+      "salespatriot",
+      "alara",
+      "hazel-2",
+      "saldor",
+      "cedalio",
+      "lio",
+      "alima"
+    ]
+  },
+  {
+    "topic": "物流配送例外清單",
+    "unverified_candidates": [
+      "burt",
+      "haladir",
+      "scheduling-wizard",
+      "getasap",
+      "chrt",
+      "getcho",
+      "conduit",
+      "vooma",
+      "topship",
+      "shipmates"
+    ]
+  },
+  {
+    "topic": "碳盤查憑證整理",
+    "unverified_candidates": [
+      "offstream",
+      "greentally",
+      "orbio-earth",
+      "carbon-crusher",
+      "phase-biolabs",
+      "pina-earth",
+      "unravel-carbon"
+    ]
+  },
+  {
+    "topic": "資料報表異常標記",
+    "unverified_candidates": [
+      "paloma",
+      "pleom",
+      "percival",
+      "kater-ai",
+      "metofico",
+      "pandasai",
+      "brewit",
+      "mercator"
+    ]
+  },
+  {
+    "topic": "車隊保養提醒",
+    "unverified_candidates": [
+      "constellation-space",
+      "robodock",
+      "palisade-2",
+      "rally-3",
+      "fleetline",
+      "flott-hq",
+      "curo",
+      "bluedot"
+    ]
+  },
+  {
+    "topic": "模型評測結果比對",
+    "unverified_candidates": [
+      "anchorhead",
+      "tensortest",
+      "hue",
+      "melty-gg",
+      "litmus-hiring",
+      "tokenless",
+      "kimpton",
+      "confident-ai",
+      "llm-stats",
+      "floatingpoint",
+      "coval",
+      "magicflow",
+      "airtrain-ai"
     ]
   },
   {
@@ -147,51 +318,508 @@
       "routant",
       "versine",
       "codag",
-      "sherpa",
       "allowance",
+      "sherpa",
       "agentweb"
+    ]
+  },
+  {
+    "topic": "PDF 表格轉錄",
+    "unverified_candidates": [
+      "fileforge",
+      "glimmer",
+      "numind"
+    ]
+  },
+  {
+    "topic": "內容行銷選題",
+    "unverified_candidates": [
+      "uberduck",
+      "unlayer"
+    ]
+  },
+  {
+    "topic": "圖片素材重複檢查",
+    "unverified_candidates": [
+      "wuri",
+      "digitalcarbon",
+      "vimmerse"
+    ]
+  },
+  {
+    "topic": "客服聊天機器人回放",
+    "unverified_candidates": [
+      "darsel"
+    ]
+  },
+  {
+    "topic": "專案延誤預警",
+    "unverified_candidates": [
+      "clad",
+      "vobi",
+      "sytex"
+    ]
+  },
+  {
+    "topic": "投資研究來源核對",
+    "unverified_candidates": [
+      "soria"
+    ]
+  },
+  {
+    "topic": "權限複核清單",
+    "unverified_candidates": [
+      "alter",
+      "tesseral",
+      "notebook-labs"
+    ]
+  },
+  {
+    "topic": "網紅合作名單",
+    "unverified_candidates": [
+      "reacher",
+      "1stcollab",
+      "wantd"
+    ]
+  },
+  {
+    "topic": "表單缺漏檢查",
+    "unverified_candidates": [
+      "rowflow",
+      "dialect-2"
+    ]
+  },
+  {
+    "topic": "語言口說練習",
+    "unverified_candidates": [
+      "parrot"
+    ]
+  },
+  {
+    "topic": "資安問卷佐證整理",
+    "unverified_candidates": [
+      "sensordev"
+    ]
+  },
+  {
+    "topic": "資料管線排程監測",
+    "unverified_candidates": [
+      "elevate-2",
+      "peerdb"
+    ]
+  },
+  {
+    "topic": "農場作業日誌",
+    "unverified_candidates": [
+      "nitroduck",
+      "feanix-biotechnologies",
+      "rimward"
+    ]
+  },
+  {
+    "topic": "銷售名單去重",
+    "unverified_candidates": [
+      "terrakotta",
+      "flyflow"
+    ]
+  },
+  {
+    "topic": "銷售演練回饋",
+    "unverified_candidates": [
+      "hindsight"
+    ]
+  },
+  {
+    "topic": "服務異常事件摘要",
+    "unverified_candidates": [
+      "brownie",
+      "synara",
+      "sazabi",
+      "deeptrace",
+      "struct-ai",
+      "invaria",
+      "helicone",
+      "lynx",
+      "middleware",
+      "baserun",
+      "botcity",
+      "elementary",
+      "hyperdx"
+    ]
+  },
+  {
+    "topic": "軟體測試案例整理",
+    "unverified_candidates": [
+      "parameter",
+      "veria-labs",
+      "lark",
+      "docket",
+      "qualgent",
+      "codeant-ai",
+      "cekura-ai",
+      "intryc",
+      "midship",
+      "narrative",
+      "chatter",
+      "growthbook",
+      "instalab",
+      "mosaicvoice",
+      "scout-2"
+    ]
+  },
+  {
+    "topic": "電話留言歸檔",
+    "unverified_candidates": [
+      "samora-ai",
+      "talking-computers",
+      "rezora-io",
+      "flowtel",
+      "roark",
+      "acrely",
+      "effigov",
+      "lemonslice",
+      "marr-labs",
+      "retell-ai",
+      "fixa",
+      "hamming-ai",
+      "hey-revia",
+      "struct",
+      "bland-ai",
+      "contour",
+      "prosper",
+      "aviaryai"
     ]
   },
   {
     "topic": "合約條款差異摘要",
     "unverified_candidates": [
-      "beglaubigtde",
-      "mayflower",
+      "moritz",
       "erinys",
       "osmaura",
       "regbase",
-      "kyber",
-      "legora",
       "openintake",
-      "moritz"
+      "mayflower",
+      "legora",
+      "beglaubigtde",
+      "kyber"
+    ]
+  },
+  {
+    "topic": "招募履歷欄位核對",
+    "unverified_candidates": [
+      "perfectly",
+      "vela",
+      "standout",
+      "tryprism",
+      "contrario",
+      "ovlo",
+      "alex-com",
+      "moonshine",
+      "bolto",
+      "cercli",
+      "fiber-ai",
+      "talentropy-ai",
+      "juicebox",
+      "kombo"
+    ]
+  },
+  {
+    "topic": "電商商品描述校對",
+    "unverified_candidates": [
+      "bezel",
+      "closera",
+      "omnidock",
+      "booth-ai",
+      "ruby-card",
+      "sanvivo",
+      "yuma-ai",
+      "foundation-2",
+      "movley",
+      "revamp",
+      "dukesell",
+      "remedial-health",
+      "suggestr",
+      "take-app",
+      "ekho",
+      "materee",
+      "pulppo"
+    ]
+  },
+  {
+    "topic": "薪資異動核對",
+    "unverified_candidates": [
+      "spine",
+      "shor",
+      "malibou",
+      "central",
+      "every",
+      "eazipay-inc"
     ]
   },
   {
     "topic": "診所預約改期分流",
     "unverified_candidates": [
-      "durate",
-      "careforce",
       "altair-health",
+      "evergrove",
+      "careforce",
+      "durate",
       "dodo",
       "mdhub",
-      "evergrove",
       "care-gp"
+    ]
+  },
+  {
+    "topic": "內部知識問答引用",
+    "unverified_candidates": [
+      "ariglad",
+      "sage-ai",
+      "axis",
+      "heptabase"
+    ]
+  },
+  {
+    "topic": "提示詞版本紀錄",
+    "unverified_candidates": [
+      "composal",
+      "peppr-ai",
+      "plexe",
+      "synth-3",
+      "openpipe",
+      "makeasite"
+    ]
+  },
+  {
+    "topic": "旅遊行程衝突檢查",
+    "unverified_candidates": [
+      "jinko",
+      "moreta",
+      "shuttle-central",
+      "skylink"
+    ]
+  },
+  {
+    "topic": "流程步驟盤點",
+    "unverified_candidates": [
+      "sona8",
+      "onegrep",
+      "fuse-2",
+      "inbuild",
+      "loopfour",
+      "morf-health"
+    ]
+  },
+  {
+    "topic": "社群貼文排程",
+    "unverified_candidates": [
+      "remix-3",
+      "markaz-technologies",
+      "status",
+      "capsule"
+    ]
+  },
+  {
+    "topic": "租賃到期追蹤",
+    "unverified_candidates": [
+      "tire-swing",
+      "spotlight-realty",
+      "prohostai",
+      "haven-2",
+      "glow-energy",
+      "flatx"
+    ]
+  },
+  {
+    "topic": "語音逐字稿校訂",
+    "unverified_candidates": [
+      "the-agentic-data-co",
+      "kalpa-labs",
+      "verse-therapy",
+      "ezdubs",
+      "speechly"
+    ]
+  },
+  {
+    "topic": "醫療請款退件整理",
+    "unverified_candidates": [
+      "overdrive-health",
+      "taiga",
+      "egress-health",
+      "substrate",
+      "combinehealth",
+      "quill-bills"
+    ]
+  },
+  {
+    "topic": "雲端費用歸戶",
+    "unverified_candidates": [
+      "manufact",
+      "dashdive",
+      "skyhook",
+      "brainboard",
+      "netmaker"
+    ]
+  },
+  {
+    "topic": "零售庫存預警",
+    "unverified_candidates": [
+      "waybill",
+      "craftos",
+      "attain",
+      "autone"
+    ]
+  },
+  {
+    "topic": "API 文件範例核對",
+    "unverified_candidates": [
+      "didit",
+      "zerosettle",
+      "pomerado",
+      "click",
+      "contextdev",
+      "duet-machines",
+      "humwork",
+      "klarify",
+      "rejot",
+      "dome",
+      "parse-bot",
+      "s2-dev",
+      "the-hog",
+      "unsiloed-ai",
+      "casco",
+      "integuru",
+      "trieve",
+      "crustdata",
+      "healthspark",
+      "pinnacle",
+      "videogen",
+      "cakework",
+      "fern",
+      "litellm",
+      "nango",
+      "openmeter",
+      "scanbase",
+      "superapi",
+      "trigo",
+      "opentools",
+      "skyvern",
+      "decent",
+      "fogbender",
+      "hyperbeam",
+      "karate-labs",
+      "prembly",
+      "sendo",
+      "serif-health",
+      "theneo",
+      "wingback",
+      "integration-labs",
+      "medplum",
+      "superpowered-ai"
+    ]
+  },
+  {
+    "topic": "房仲物件摘要",
+    "unverified_candidates": [
+      "travo",
+      "obia",
+      "realpact",
+      "goldbridge",
+      "ironledger-ai",
+      "pares-ai",
+      "valuemate",
+      "averyiq",
+      "ryse",
+      "henry-2",
+      "flexdesk",
+      "homeflow",
+      "overflux",
+      "palomma",
+      "propexo",
+      "cash-flow-portal",
+      "glep",
+      "gojom",
+      "nophin",
+      "trusty",
+      "vecindario",
+      "cambio-2"
+    ]
+  },
+  {
+    "topic": "員工訓練進度",
+    "unverified_candidates": [
+      "symphony",
+      "goodcourse"
+    ]
+  },
+  {
+    "topic": "應付帳款重複檢查",
+    "unverified_candidates": [
+      "mercoa",
+      "tranch"
+    ]
+  },
+  {
+    "topic": "現金流情境比較",
+    "unverified_candidates": [
+      "arpari",
+      "levers"
+    ]
+  },
+  {
+    "topic": "融資資料室索引",
+    "unverified_candidates": [
+      "metal-2"
+    ]
+  },
+  {
+    "topic": "費用報銷分類",
+    "unverified_candidates": [
+      "boya",
+      "cardda",
+      "fuell"
+    ]
+  },
+  {
+    "topic": "翻譯術語一致性",
+    "unverified_candidates": [
+      "awen",
+      "pinch",
+      "vocality-health",
+      "sim",
+      "preloop",
+      "lingodotdev",
+      "quetzal",
+      "magnaplay"
+    ]
+  },
+  {
+    "topic": "能源帳單趨勢",
+    "unverified_candidates": [
+      "ryhla",
+      "edviro",
+      "spark",
+      "forerunner",
+      "autarc",
+      "coperniq",
+      "leafpress",
+      "line-build",
+      "nectar",
+      "axross-pte-ltd"
     ]
   },
   {
     "topic": "保險文件缺件預檢",
     "unverified_candidates": [
+      "inventoryquant",
+      "panta",
+      "valgo",
+      "florin",
+      "hedge",
+      "harper",
       "amera",
       "casey",
       "avelian-health",
-      "florin",
       "acolite",
-      "hedge",
       "basepilot",
-      "harper",
-      "valgo",
-      "inventoryquant",
-      "panta",
       "rote",
       "risklytics"
     ]
@@ -199,33 +827,573 @@
   {
     "topic": "程式碼審查摘要",
     "unverified_candidates": [
-      "capy",
-      "freebuff",
-      "alex",
-      "compyle",
-      "sourcebot",
-      "opencrawl",
-      "nodus-compute",
+      "carrot-labs",
+      "devfast",
       "agent-relay",
       "graphide",
-      "codestory",
-      "sweep",
+      "nodus-compute",
+      "opencrawl",
       "mentlio",
       "prized",
-      "cubic",
       "armature",
-      "relace",
-      "sensorsurf",
-      "double-coding-copilot",
-      "centauri-ai",
-      "blacksmith",
-      "nuanced",
       "weave-3",
       "woz",
-      "devfast",
-      "carrot-labs",
+      "compyle",
+      "sourcebot",
+      "cubic",
+      "blacksmith",
+      "centauri-ai",
+      "nuanced",
+      "alex",
+      "capy",
+      "freebuff",
+      "double-coding-copilot",
+      "relace",
+      "sensorsurf",
+      "codestory",
+      "sweep",
       "tesser",
       "lucebox"
+    ]
+  },
+  {
+    "topic": "企業搜尋結果去重",
+    "unverified_candidates": [
+      "aemon",
+      "mireye",
+      "lumona",
+      "vera-health",
+      "epsilon",
+      "versive",
+      "medisearch",
+      "roame",
+      "phind"
+    ]
+  },
+  {
+    "topic": "供應鏈交期追蹤",
+    "unverified_candidates": [
+      "shielded",
+      "burnt",
+      "lumari",
+      "retailready",
+      "spherecast",
+      "sirdab",
+      "trackstar",
+      "unstatiq",
+      "mandel-ai",
+      "aklimate",
+      "sekilo"
+    ]
+  },
+  {
+    "topic": "應收逾期提醒",
+    "unverified_candidates": [
+      "callbook-ai",
+      "tago-health",
+      "the-new-money-company",
+      "domu-technology-inc",
+      "fazeshift",
+      "ledgerup",
+      "agentcollect",
+      "argovox"
+    ]
+  },
+  {
+    "topic": "會議議程彙整",
+    "unverified_candidates": [
+      "circleback",
+      "aisdr",
+      "nowadays",
+      "onward",
+      "sidenote",
+      "ciro",
+      "sonnet"
+    ]
+  },
+  {
+    "topic": "業務外聯草稿",
+    "unverified_candidates": [
+      "atlog",
+      "throxy",
+      "meticulate",
+      "topo",
+      "dench-com",
+      "bluebirds",
+      "coffeeai",
+      "avina"
+    ]
+  },
+  {
+    "topic": "維修工單排程",
+    "unverified_candidates": [
+      "rebolt",
+      "wayline",
+      "decipher-ai",
+      "serve-ai",
+      "second",
+      "elyos-ai",
+      "fieldproxy"
+    ]
+  },
+  {
+    "topic": "行銷廣告素材檢查",
+    "unverified_candidates": [
+      "adsideai",
+      "eightsend",
+      "bluma",
+      "knowlify",
+      "beluga",
+      "vector",
+      "sprites",
+      "ad-army"
+    ]
+  },
+  {
+    "topic": "試算表欄位標準化",
+    "unverified_candidates": [
+      "mesh-2",
+      "crunched",
+      "orange-slice",
+      "sieveai",
+      "carousel-technologies",
+      "melder",
+      "dimely",
+      "formula-insight",
+      "neptyne",
+      "rima-ai",
+      "sanifu"
+    ]
+  },
+  {
+    "topic": "員工福利問答",
+    "unverified_candidates": [
+      "janeen",
+      "ignition-benefits",
+      "castia",
+      "happl",
+      "unsaddl",
+      "pasito"
+    ]
+  },
+  {
+    "topic": "電子郵件回覆待辦",
+    "unverified_candidates": [
+      "inkbox",
+      "pumpgtm",
+      "vespin",
+      "agentmail",
+      "slashy",
+      "breez-labs",
+      "apten",
+      "odo",
+      "panora",
+      "proxis",
+      "scape",
+      "resend",
+      "upstream",
+      "flike",
+      "groundmail",
+      "lightmeter",
+      "loops"
+    ]
+  },
+  {
+    "topic": "稅務附件歸檔",
+    "unverified_candidates": [
+      "claimkit",
+      "sintropix",
+      "luca-iq",
+      "gravy",
+      "cranston-ai",
+      "magnetic",
+      "xpay",
+      "taxgpt",
+      "chart",
+      "invopop",
+      "numeral",
+      "onshore",
+      "rally-tax",
+      "fortuna-health"
+    ]
+  },
+  {
+    "topic": "保險理賠案件追蹤",
+    "unverified_candidates": [
+      "hesper-ai",
+      "adaptional",
+      "aegis",
+      "avallon-ai",
+      "brighterway",
+      "claimsorted",
+      "clearest-health",
+      "eden-care",
+      "cozmo-ai",
+      "stream"
+    ]
+  },
+  {
+    "topic": "學習教材出題",
+    "unverified_candidates": [
+      "excellence-learning",
+      "miyagi-labs",
+      "tegore",
+      "units",
+      "fluently",
+      "general-learning",
+      "issen",
+      "pair-ai",
+      "univerbal",
+      "ora-ai",
+      "studdy",
+      "marathon-education",
+      "national-finance-olympiad",
+      "stock-unlock",
+      "toko"
+    ]
+  },
+  {
+    "topic": "製造品檢紀錄",
+    "unverified_candidates": [
+      "sponge",
+      "applied-kinetics",
+      "polemos-industries",
+      "sinter-systems",
+      "control-seat",
+      "dawn-industries",
+      "guild",
+      "textsidekick",
+      "abinitio-bio",
+      "prototypingio",
+      "walter",
+      "allus-ai",
+      "groundcontrol",
+      "mesmer",
+      "yoneda-labs",
+      "loombotic",
+      "serial",
+      "cognitio-labs",
+      "cutr",
+      "raven",
+      "sculpt"
+    ]
+  },
+  {
+    "topic": "訂閱帳單用量核對",
+    "unverified_candidates": [
+      "praxis",
+      "lunabill",
+      "autumn",
+      "alguna",
+      "slicker",
+      "subsets",
+      "azuki",
+      "circular",
+      "kable",
+      "subscriptionflow",
+      "the-ankler",
+      "lotus"
+    ]
+  },
+  {
+    "topic": "財務月結清單",
+    "unverified_candidates": [
+      "getbalance",
+      "bear-inc",
+      "billow-ai-labs",
+      "rational",
+      "bluebook",
+      "cifrato",
+      "alder",
+      "finto-de",
+      "tabula",
+      "truewind",
+      "aldro",
+      "boton",
+      "delegasi"
+    ]
+  },
+  {
+    "topic": "資料庫欄位字典",
+    "unverified_candidates": [
+      "ardent",
+      "helixdb",
+      "paraquery",
+      "pgdog",
+      "lantern-2",
+      "outerbase",
+      "sherloq",
+      "artie",
+      "bracket",
+      "jumpwire",
+      "midplane",
+      "newscatcher"
+    ]
+  },
+  {
+    "topic": "餐飲訂單彙總",
+    "unverified_candidates": [
+      "shire-intelligence",
+      "elyra",
+      "certus-ai",
+      "forge-rewards",
+      "ofone",
+      "polotab",
+      "bobidi",
+      "haddock",
+      "kaso",
+      "pantore-pay",
+      "boostly",
+      "foodcourt"
+    ]
+  },
+  {
+    "topic": "稽核抽樣工作底稿",
+    "unverified_candidates": [
+      "oxus",
+      "tergle",
+      "denki",
+      "multifactor",
+      "moby-analytics",
+      "guide-labs",
+      "lighthouz-ai",
+      "energent-ai",
+      "punchcard"
+    ]
+  },
+  {
+    "topic": "醫療紀錄缺欄檢查",
+    "unverified_candidates": [
+      "sutrix",
+      "hubble-ai",
+      "careswift",
+      "edgetrace",
+      "codes-health",
+      "vetrec",
+      "slingshot"
+    ]
+  },
+  {
+    "topic": "保單續期提醒",
+    "unverified_candidates": [
+      "verdex",
+      "covera",
+      "redoubt-insurance",
+      "denta",
+      "insurf",
+      "prescience-inc",
+      "princeps",
+      "qlo",
+      "huscarl",
+      "kinro",
+      "klaimee",
+      "copycat-ai",
+      "vantel",
+      "fernstone",
+      "solva",
+      "blume-benefits",
+      "furtherai",
+      "healia",
+      "lucite",
+      "riskcube",
+      "loula",
+      "mantys",
+      "mulligan",
+      "pledge-health",
+      "velos",
+      "sohar-health",
+      "strada",
+      "armilla-ai",
+      "clupp",
+      "curacel",
+      "imt-care",
+      "policyfly",
+      "albiware-inc",
+      "axle",
+      "coverage-cat",
+      "layerup"
+    ]
+  },
+  {
+    "topic": "工地進度日報",
+    "unverified_candidates": [
+      "gru-space",
+      "constor",
+      "gradon",
+      "flowmanual",
+      "plan0-ai",
+      "procindex",
+      "carma",
+      "cocrafter",
+      "inspectmind-ai",
+      "fresco",
+      "karmen",
+      "permitportal",
+      "merlin-ai",
+      "dill",
+      "hammr",
+      "dili",
+      "trayd",
+      "agave",
+      "hippobuild",
+      "permitflow",
+      "rdash",
+      "provision",
+      "tigereye"
+    ]
+  },
+  {
+    "topic": "文件索引補標",
+    "unverified_candidates": [
+      "eigenpal",
+      "ontora",
+      "quantstruct",
+      "golpo",
+      "parsewise",
+      "abel",
+      "andy-ai",
+      "artos",
+      "powder",
+      "reducto",
+      "starjar",
+      "vespper",
+      "pulse-3",
+      "extend",
+      "hippo-scribe",
+      "lightski",
+      "pigeon",
+      "tiptap",
+      "mintlify",
+      "powerdocs",
+      "refinetrain-ai",
+      "invofox",
+      "pluralith",
+      "uplink"
+    ]
+  },
+  {
+    "topic": "支付失敗彙整",
+    "unverified_candidates": [
+      "maven",
+      "fire-wallet",
+      "hevn-inc",
+      "blindpay",
+      "notte",
+      "withcharm",
+      "syntra",
+      "milio",
+      "onetext",
+      "waza",
+      "flex",
+      "apollo-3",
+      "partna",
+      "poko",
+      "top-road",
+      "erad",
+      "flycode",
+      "sunlight"
+    ]
+  },
+  {
+    "topic": "診所行政來訊排程",
+    "unverified_candidates": [
+      "opalite-health",
+      "patientdeskai",
+      "10x-dental",
+      "toothy-ai",
+      "locata",
+      "dime-2",
+      "avora",
+      "entropy",
+      "health-harbor",
+      "remy",
+      "ankr-health",
+      "pyrls",
+      "samos-insurance"
+    ]
+  },
+  {
+    "topic": "貸款文件進度追蹤",
+    "unverified_candidates": [
+      "copperlane",
+      "proximitty",
+      "zolvo",
+      "karoo",
+      "veritus",
+      "chestnut",
+      "ralo",
+      "yenmo",
+      "pathpilot",
+      "fintelite",
+      "lenk",
+      "pigeon-2",
+      "sei-ai",
+      "flair-labs"
+    ]
+  },
+  {
+    "topic": "法遵證據清冊",
+    "unverified_candidates": [
+      "hickory-and-company",
+      "tovenai",
+      "cardamon",
+      "infinite",
+      "permitify",
+      "trava",
+      "complydo",
+      "markit",
+      "socratix-ai",
+      "adentris",
+      "promptarmor",
+      "roe",
+      "shiboleth",
+      "afternoon-co",
+      "galini",
+      "luthor",
+      "sphinx",
+      "saturn",
+      "hadrius",
+      "pier",
+      "affinity",
+      "diligent",
+      "kobalt-labs",
+      "readily",
+      "safetykit",
+      "agency",
+      "complif",
+      "flagright",
+      "salt",
+      "sphere",
+      "aiprise",
+      "oneleet",
+      "plutto"
+    ]
+  },
+  {
+    "topic": "法律案件時程",
+    "unverified_candidates": [
+      "docura-health",
+      "vector-legal",
+      "wayco",
+      "neomatter",
+      "perceptron-ml",
+      "fluxcap",
+      "caseflood-ai",
+      "lexi",
+      "relaw",
+      "kalinda",
+      "mimos",
+      "crimson",
+      "pointone",
+      "parley",
+      "rescript",
+      "hona",
+      "docsum",
+      "inlet-2",
+      "solve-intelligence",
+      "statular",
+      "lexter-ai",
+      "wolfia"
     ]
   }
 ]

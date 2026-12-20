@@ -2,7 +2,8 @@
 import math
 
 from graph import NEEDS
-from research import ROOT, read, records
+from research import ROOT, read
+from coverage_yc import expanded as records
 from yc import topics
 
 BUYERS = {"B2B": "business", "B2C": "consumer", "B2G": "government", "mixed": "mixed"}
@@ -17,7 +18,7 @@ def plans(profile):
         raise ValueError("expected Taiwan and B2B/B2C/B2G/mixed")
     buyer = BUYERS[profile["preferred_customer"]]
     model = profile.get("preferred_model")
-    if model not in {r["revenue_model"] for r in rows.values()} - {"unknown"}:
+    if model not in {r["revenue_model"] for r in rows.values()} - {"unknown", None}:
         raise ValueError("unknown preferred_model")
     archive = read(ROOT / "sources/commercial/2026-12-20.json")
     evidence = {r["slug"]: r["pages"] for r in archive["items"]}
@@ -26,7 +27,7 @@ def plans(profile):
     result = []
     for t in topics(True, profile["team_size"] == 1):
         title = t["title"]
-        user, need = NEEDS.get(title, ("unknown", "unknown"))
+        user, need = NEEDS.get(title, (t.get("user"), t.get("problem")))
         days = 5 + 3 * (5 - t["ease"]) + 2 * (5 - t["solo"])
         cash = 3000 + days * 1000
         if days > 5 * profile["development_weeks"] * profile["team_size"] or cash > profile["budget_twd"]:

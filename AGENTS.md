@@ -43,3 +43,5 @@ Use `python tools/yc.py graph atlia` or a topic title to join [hypotheses](data/
 Install in a virtual environment with `python -m pip install -r requirements-mcp.txt`. Configure a stdio client with the absolute virtual environment Python executable as command and the absolute path to `tools/yc_mcp.py` as its only argument. No network listener or API keys. Discover tools via tools/list. Run `python -m unittest discover -s tests -p test_mcp.py` for a real stdio handshake.
 
 [Founder scenarios and CLI examples](docs/agent-workflows.md) — `python tools/yc.py plan docs/founder-example.json --top 10`
+
+Use `python tools/yc.py coverage --fields slug,industry,customer,layer` for [expanded coverage](reports/coverage.md). Only trends and research.py retain the historical sample denominator. Ranking and graph use the expanded pool plus W27.

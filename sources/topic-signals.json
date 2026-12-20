@@ -1,0 +1,2994 @@
+{
+  "aemon": [
+    "企業搜尋結果去重",
+    "search engine"
+  ],
+  "anchorhead": [
+    "模型評測結果比對",
+    "evals"
+  ],
+  "brownie": [
+    "服務異常事件摘要",
+    "incident"
+  ],
+  "burt": [
+    "物流配送例外清單",
+    "logistics"
+  ],
+  "condor-energy": [
+    "採購詢價比對",
+    "procurement"
+  ],
+  "constellation-space": [
+    "車隊保養提醒",
+    "fleet"
+  ],
+  "copperlane": [
+    "貸款文件進度追蹤",
+    "mortgage"
+  ],
+  "didit": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "docura-health": [
+    "法律案件時程",
+    "legal"
+  ],
+  "eigenpal": [
+    "文件索引補標",
+    "document"
+  ],
+  "fixture": [
+    "商機階段整理",
+    " crm"
+  ],
+  "getbalance": [
+    "財務月結清單",
+    "accounting"
+  ],
+  "gru-space": [
+    "工地進度日報",
+    "construction"
+  ],
+  "haladir": [
+    "物流配送例外清單",
+    "logistics"
+  ],
+  "janeen": [
+    "員工福利問答",
+    "benefits"
+  ],
+  "maven": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "opalite-health": [
+    "診所行政來訊排程",
+    "healthcare providers"
+  ],
+  "overdrive-health": [
+    "醫療請款退件整理",
+    "medical billing"
+  ],
+  "oxus": [
+    "稽核抽樣工作底稿",
+    "audit"
+  ],
+  "parameter": [
+    "軟體測試案例整理",
+    "testing"
+  ],
+  "patientdeskai": [
+    "診所行政來訊排程",
+    "dental"
+  ],
+  "perfectly": [
+    "招募履歷欄位核對",
+    "recruiting"
+  ],
+  "proximitty": [
+    "貸款文件進度追蹤",
+    "loans"
+  ],
+  "remix-3": [
+    "社群貼文排程",
+    "social media"
+  ],
+  "robodock": [
+    "車隊保養提醒",
+    "fleet"
+  ],
+  "samora-ai": [
+    "電話留言歸檔",
+    "voice agent"
+  ],
+  "scheduling-wizard": [
+    "物流配送例外清單",
+    "logistics"
+  ],
+  "sponge": [
+    "製造品檢紀錄",
+    "factories"
+  ],
+  "talking-computers": [
+    "電話留言歸檔",
+    "voice agent"
+  ],
+  "tensortest": [
+    "模型評測結果比對",
+    "evals"
+  ],
+  "travo": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "usereframe": [
+    "採購詢價比對",
+    "procurement"
+  ],
+  "vector-legal": [
+    "法律案件時程",
+    "legal"
+  ],
+  "vela": [
+    "招募履歷欄位核對",
+    "recruiting"
+  ],
+  "verdex": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "wayco": [
+    "法律案件時程",
+    "legal"
+  ],
+  "zerosettle": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "adsideai": [
+    "行銷廣告素材檢查",
+    " ads "
+  ],
+  "applied-kinetics": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "claimkit": [
+    "稅務附件歸檔",
+    "tax "
+  ],
+  "composal": [
+    "提示詞版本紀錄",
+    "prompt"
+  ],
+  "constor": [
+    "工地進度日報",
+    "construction"
+  ],
+  "covera": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "fire-wallet": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "gradon": [
+    "工地進度日報",
+    "construction"
+  ],
+  "hesper-ai": [
+    "保險理賠案件追蹤",
+    "claims"
+  ],
+  "hickory-and-company": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "hue": [
+    "模型評測結果比對",
+    "evaluation"
+  ],
+  "ignition-benefits": [
+    "員工福利問答",
+    "benefits"
+  ],
+  "jinko": [
+    "旅遊行程衝突檢查",
+    "travel"
+  ],
+  "melty-gg": [
+    "模型評測結果比對",
+    "evals"
+  ],
+  "neomatter": [
+    "法律案件時程",
+    "legal"
+  ],
+  "nitroduck": [
+    "農場作業日誌",
+    "crop"
+  ],
+  "obia": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "polemos-industries": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "pomerado": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "praxis": [
+    "訂閱帳單用量核對",
+    "billing"
+  ],
+  "redoubt-insurance": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "rezora-io": [
+    "電話留言歸檔",
+    "voice agent"
+  ],
+  "ryhla": [
+    "能源帳單趨勢",
+    "energy"
+  ],
+  "shire-intelligence": [
+    "餐飲訂單彙總",
+    "restaurant"
+  ],
+  "sinter-systems": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "sintropix": [
+    "稅務附件歸檔",
+    "taxes"
+  ],
+  "sona8": [
+    "流程步驟盤點",
+    "automate workflows"
+  ],
+  "spine": [
+    "薪資異動核對",
+    "payroll"
+  ],
+  "sutrix": [
+    "醫療紀錄缺欄檢查",
+    "clinical data"
+  ],
+  "synara": [
+    "服務異常事件摘要",
+    "incident"
+  ],
+  "the-agentic-data-co": [
+    "語音逐字稿校訂",
+    "speech"
+  ],
+  "tire-swing": [
+    "租賃到期追蹤",
+    "property management"
+  ],
+  "bear-inc": [
+    "財務月結清單",
+    "accounting"
+  ],
+  "billow-ai-labs": [
+    "財務月結清單",
+    "accounting"
+  ],
+  "callbook-ai": [
+    "應收逾期提醒",
+    "collections"
+  ],
+  "click": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "contextdev": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "control-seat": [
+    "製造品檢紀錄",
+    "factories"
+  ],
+  "dawn-industries": [
+    "製造品檢紀錄",
+    "factories"
+  ],
+  "denta": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "duet-machines": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "edviro": [
+    "能源帳單趨勢",
+    "energy"
+  ],
+  "flowmanual": [
+    "工地進度日報",
+    "construction"
+  ],
+  "guild": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "hubble-ai": [
+    "醫療紀錄缺欄檢查",
+    "medical record"
+  ],
+  "hyperprobe": [
+    "產品錯誤回報分群",
+    "bugs"
+  ],
+  "inkbox": [
+    "電子郵件回覆待辦",
+    "email"
+  ],
+  "insurf": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "litmus-hiring": [
+    "模型評測結果比對",
+    "evals"
+  ],
+  "luca-iq": [
+    "稅務附件歸檔",
+    "tax "
+  ],
+  "mireye": [
+    "企業搜尋結果去重",
+    "search engine"
+  ],
+  "palisade-2": [
+    "車隊保養提醒",
+    "fleet"
+  ],
+  "perceptron-ml": [
+    "法律案件時程",
+    "law firms"
+  ],
+  "prescience-inc": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "princeps": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "qlo": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "rational": [
+    "財務月結清單",
+    "accounting"
+  ],
+  "realpact": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "sensordev": [
+    "資安問卷佐證整理",
+    "security review"
+  ],
+  "shielded": [
+    "供應鏈交期追蹤",
+    "supply chain"
+  ],
+  "spaceflow-technologies-inc": [
+    "採購詢價比對",
+    "procurement"
+  ],
+  "textsidekick": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "tokenless": [
+    "模型評測結果比對",
+    "evals"
+  ],
+  "tovenai": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "waybill": [
+    "零售庫存預警",
+    "inventory"
+  ],
+  "abinitio-bio": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "ardent": [
+    "資料庫欄位字典",
+    "database"
+  ],
+  "auxos": [
+    "研究報告摘要",
+    "market research"
+  ],
+  "eightsend": [
+    "行銷廣告素材檢查",
+    " ads "
+  ],
+  "elyra": [
+    "餐飲訂單彙總",
+    "restaurant"
+  ],
+  "fluxcap": [
+    "法律案件時程",
+    "legal"
+  ],
+  "foresight": [
+    "研究報告摘要",
+    "market research"
+  ],
+  "gravy": [
+    "稅務附件歸檔",
+    "taxes"
+  ],
+  "hevn-inc": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "humwork": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "huscarl": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "kimpton": [
+    "模型評測結果比對",
+    "evaluation"
+  ],
+  "kinro": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "klaimee": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "klarify": [
+    "API 文件範例核對",
+    "apis"
+  ],
+  "ontora": [
+    "文件索引補標",
+    "document"
+  ],
+  "plan0-ai": [
+    "工地進度日報",
+    "construction"
+  ],
+  "prototypingio": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "pumpgtm": [
+    "電子郵件回覆待辦",
+    "email"
+  ],
+  "saudara-ai": [
+    "採購詢價比對",
+    "sourcing"
+  ],
+  "sazabi": [
+    "服務異常事件摘要",
+    "observability"
+  ],
+  "soria": [
+    "投資研究來源核對",
+    "financial research"
+  ],
+  "standout": [
+    "招募履歷欄位核對",
+    "hiring"
+  ],
+  "superlog": [
+    "產品錯誤回報分群",
+    "bugs"
+  ],
+  "tago-health": [
+    "應收逾期提醒",
+    "accounts receivable"
+  ],
+  "taiga": [
+    "醫療請款退件整理",
+    "medical billing"
+  ],
+  "tryprism": [
+    "招募履歷欄位核對",
+    "recruiting"
+  ],
+  "vespin": [
+    "電子郵件回覆待辦",
+    "inbox"
+  ],
+  "walter": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "zolvo": [
+    "貸款文件進度追蹤",
+    "lending"
+  ],
+  "10x-dental": [
+    "診所行政來訊排程",
+    "dental"
+  ],
+  "athenahq": [
+    "搜尋排名監測",
+    "seo "
+  ],
+  "awen": [
+    "翻譯術語一致性",
+    "translate"
+  ],
+  "bezel": [
+    "電商商品描述校對",
+    "e-commerce"
+  ],
+  "blindpay": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "bluebook": [
+    "財務月結清單",
+    "accounting"
+  ],
+  "cardamon": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "caseflood-ai": [
+    "法律案件時程",
+    "law firms"
+  ],
+  "cifrato": [
+    "財務月結清單",
+    "accounting"
+  ],
+  "confident-ai": [
+    "模型評測結果比對",
+    "evals"
+  ],
+  "contrario": [
+    "招募履歷欄位核對",
+    "hiring"
+  ],
+  "copycat-ai": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "egress-health": [
+    "醫療請款退件整理",
+    "revenue cycle"
+  ],
+  "excellence-learning": [
+    "學習教材出題",
+    "tutor"
+  ],
+  "flowtel": [
+    "電話留言歸檔",
+    "voice agent"
+  ],
+  "infinite": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "karoo": [
+    "貸款文件進度追蹤",
+    "lending"
+  ],
+  "mesh-2": [
+    "試算表欄位標準化",
+    "spreadsheet"
+  ],
+  "miyagi-labs": [
+    "學習教材出題",
+    "tutor"
+  ],
+  "ovlo": [
+    "招募履歷欄位核對",
+    "hiring"
+  ],
+  "peppr-ai": [
+    "提示詞版本紀錄",
+    "prompt"
+  ],
+  "permitify": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "pinch": [
+    "翻譯術語一致性",
+    "translation"
+  ],
+  "quantstruct": [
+    "文件索引補標",
+    "document"
+  ],
+  "rally-3": [
+    "車隊保養提醒",
+    "fleet"
+  ],
+  "rebolt": [
+    "維修工單排程",
+    "maintenance"
+  ],
+  "rejot": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "roark": [
+    "電話留言歸檔",
+    "voice agent"
+  ],
+  "salespatriot": [
+    "採購詢價比對",
+    "procurement"
+  ],
+  "tergle": [
+    "稽核抽樣工作底稿",
+    "audit"
+  ],
+  "toothy-ai": [
+    "診所行政來訊排程",
+    "clinics"
+  ],
+  "trava": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "vantel": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "vocality-health": [
+    "翻譯術語一致性",
+    "translation"
+  ],
+  "alder": [
+    "財務月結清單",
+    "accounting"
+  ],
+  "allus-ai": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "bluma": [
+    "行銷廣告素材檢查",
+    " ads "
+  ],
+  "complydo": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "cranston-ai": [
+    "稅務附件歸檔",
+    "tax "
+  ],
+  "crunched": [
+    "試算表欄位標準化",
+    "excel"
+  ],
+  "deeptrace": [
+    "服務異常事件摘要",
+    "on-call"
+  ],
+  "denki": [
+    "稽核抽樣工作底稿",
+    "audit"
+  ],
+  "dome": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "fernstone": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "goldbridge": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "item": [
+    "商機階段整理",
+    " crm"
+  ],
+  "kalpa-labs": [
+    "語音逐字稿校訂",
+    "speech"
+  ],
+  "lexi": [
+    "法律案件時程",
+    "legal"
+  ],
+  "lunabill": [
+    "訂閱帳單用量核對",
+    "billing"
+  ],
+  "markit": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "multifactor": [
+    "稽核抽樣工作底稿",
+    "audit"
+  ],
+  "parrot": [
+    "語言口說練習",
+    "language learning"
+  ],
+  "parse-bot": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "relaw": [
+    "法律案件時程",
+    "legal"
+  ],
+  "s2-dev": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "the-hog": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "unsiloed-ai": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "veria-labs": [
+    "軟體測試案例整理",
+    "testing"
+  ],
+  "acrely": [
+    "電話留言歸檔",
+    "voice agent"
+  ],
+  "adaptional": [
+    "保險理賠案件追蹤",
+    "claims"
+  ],
+  "agentmail": [
+    "電子郵件回覆待辦",
+    "email"
+  ],
+  "alara": [
+    "採購詢價比對",
+    "procurement"
+  ],
+  "alter": [
+    "權限複核清單",
+    "access management"
+  ],
+  "autumn": [
+    "訂閱帳單用量核對",
+    "billing"
+  ],
+  "burnt": [
+    "供應鏈交期追蹤",
+    "supply chain"
+  ],
+  "careswift": [
+    "醫療紀錄缺欄檢查",
+    "scribe"
+  ],
+  "certus-ai": [
+    "餐飲訂單彙總",
+    "restaurant"
+  ],
+  "closera": [
+    "電商商品描述校對",
+    "ecommerce"
+  ],
+  "effigov": [
+    "電話留言歸檔",
+    "phone agent"
+  ],
+  "finto-de": [
+    "財務月結清單",
+    "accounting"
+  ],
+  "fleetline": [
+    "車隊保養提醒",
+    "fleet"
+  ],
+  "getasap": [
+    "物流配送例外清單",
+    "logistics"
+  ],
+  "golpo": [
+    "文件索引補標",
+    "document"
+  ],
+  "ironledger-ai": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "kalinda": [
+    "法律案件時程",
+    "law firms"
+  ],
+  "knowlify": [
+    "行銷廣告素材檢查",
+    " ads "
+  ],
+  "lark": [
+    "軟體測試案例整理",
+    "testing"
+  ],
+  "llm-stats": [
+    "模型評測結果比對",
+    "evaluation"
+  ],
+  "locata": [
+    "診所行政來訊排程",
+    "clinics"
+  ],
+  "magnetic": [
+    "稅務附件歸檔",
+    "tax "
+  ],
+  "manufact": [
+    "雲端費用歸戶",
+    "cloud infrastructure"
+  ],
+  "mimos": [
+    "法律案件時程",
+    "law firms"
+  ],
+  "notte": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "orange-slice": [
+    "試算表欄位標準化",
+    "spreadsheet"
+  ],
+  "paloma": [
+    "資料報表異常標記",
+    "data analytics"
+  ],
+  "panels": [
+    "音訊剪輯標記",
+    "audio"
+  ],
+  "pares-ai": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "pleom": [
+    "資料報表異常標記",
+    "business intelligence"
+  ],
+  "procindex": [
+    "工地進度日報",
+    "construction"
+  ],
+  "reacher": [
+    "網紅合作名單",
+    "creator marketing"
+  ],
+  "rowflow": [
+    "表單缺漏檢查",
+    " forms"
+  ],
+  "shor": [
+    "薪資異動核對",
+    "payroll"
+  ],
+  "slashy": [
+    "電子郵件回覆待辦",
+    "email"
+  ],
+  "socratix-ai": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "solva": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "spotlight-realty": [
+    "租賃到期追蹤",
+    "rental"
+  ],
+  "veritus": [
+    "貸款文件進度追蹤",
+    "lending"
+  ],
+  "wayline": [
+    "維修工單排程",
+    "maintenance"
+  ],
+  "adentris": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "aegis": [
+    "保險理賠案件追蹤",
+    "claims"
+  ],
+  "atlog": [
+    "業務外聯草稿",
+    "outbound"
+  ],
+  "avallon-ai": [
+    "保險理賠案件追蹤",
+    "claims"
+  ],
+  "beluga": [
+    "行銷廣告素材檢查",
+    " ads "
+  ],
+  "casco": [
+    "API 文件範例核對",
+    "apis"
+  ],
+  "caucus": [
+    "商機階段整理",
+    " crm"
+  ],
+  "chestnut": [
+    "貸款文件進度追蹤",
+    "mortgage"
+  ],
+  "chrt": [
+    "物流配送例外清單",
+    "logistics"
+  ],
+  "cohesive": [
+    "商機階段整理",
+    " crm"
+  ],
+  "crimson": [
+    "法律案件時程",
+    "lawyers"
+  ],
+  "docket": [
+    "軟體測試案例整理",
+    "testing"
+  ],
+  "flott-hq": [
+    "車隊保養提醒",
+    "fleet"
+  ],
+  "groundcontrol": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "helixdb": [
+    "資料庫欄位字典",
+    "database"
+  ],
+  "lumari": [
+    "供應鏈交期追蹤",
+    "supply chain"
+  ],
+  "mesmer": [
+    "製造品檢紀錄",
+    "factories"
+  ],
+  "moby-analytics": [
+    "稽核抽樣工作底稿",
+    "audit"
+  ],
+  "paraquery": [
+    "資料庫欄位字典",
+    "sql"
+  ],
+  "parsewise": [
+    "文件索引補標",
+    "document"
+  ],
+  "percival": [
+    "資料報表異常標記",
+    "data analysis"
+  ],
+  "pgdog": [
+    "資料庫欄位字典",
+    "sql"
+  ],
+  "plexe": [
+    "提示詞版本紀錄",
+    "prompt"
+  ],
+  "qualgent": [
+    "軟體測試案例整理",
+    "quality assurance"
+  ],
+  "ralo": [
+    "貸款文件進度追蹤",
+    "mortgage"
+  ],
+  "refresh": [
+    "開發需求規格整理",
+    "software engineering"
+  ],
+  "sieveai": [
+    "試算表欄位標準化",
+    "excel"
+  ],
+  "sim": [
+    "翻譯術語一致性",
+    "translate"
+  ],
+  "tegore": [
+    "學習教材出題",
+    "tutor"
+  ],
+  "throxy": [
+    "業務外聯草稿",
+    "outbound"
+  ],
+  "units": [
+    "學習教材出題",
+    "education"
+  ],
+  "valuemate": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "abel": [
+    "文件索引補標",
+    "document"
+  ],
+  "alai": [
+    "簡報數字核對",
+    "presentation"
+  ],
+  "alex-com": [
+    "招募履歷欄位核對",
+    "hiring"
+  ],
+  "andy-ai": [
+    "文件索引補標",
+    "document"
+  ],
+  "artos": [
+    "文件索引補標",
+    "document"
+  ],
+  "averyiq": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "blume-benefits": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "breez-labs": [
+    "電子郵件回覆待辦",
+    "email"
+  ],
+  "carma": [
+    "工地進度日報",
+    "construction"
+  ],
+  "carousel-technologies": [
+    "試算表欄位標準化",
+    "excel"
+  ],
+  "circleback": [
+    "會議議程彙整",
+    "meeting"
+  ],
+  "cocrafter": [
+    "工地進度日報",
+    "construction"
+  ],
+  "codeant-ai": [
+    "軟體測試案例整理",
+    "testing"
+  ],
+  "decipher-ai": [
+    "維修工單排程",
+    "maintenance"
+  ],
+  "dime-2": [
+    "診所行政來訊排程",
+    "clinics"
+  ],
+  "edgetrace": [
+    "醫療紀錄缺欄檢查",
+    "scribe"
+  ],
+  "fileforge": [
+    "PDF 表格轉錄",
+    "pdf"
+  ],
+  "floatingpoint": [
+    "模型評測結果比對",
+    "evals"
+  ],
+  "fluently": [
+    "學習教材出題",
+    "tutor"
+  ],
+  "forge-rewards": [
+    "餐飲訂單彙總",
+    "restaurant"
+  ],
+  "furtherai": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "glimmer": [
+    "PDF 表格轉錄",
+    "pdf"
+  ],
+  "governgpt": [
+    "報價提案核對",
+    "rfp"
+  ],
+  "guide-labs": [
+    "稽核抽樣工作底稿",
+    "audit"
+  ],
+  "hazel-2": [
+    "採購詢價比對",
+    "procurement"
+  ],
+  "healia": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "inquery-2": [
+    "品牌評論整理",
+    "reviews"
+  ],
+  "inspectmind-ai": [
+    "工地進度日報",
+    "construction"
+  ],
+  "integuru": [
+    "API 文件範例核對",
+    "apis"
+  ],
+  "kater-ai": [
+    "資料報表異常標記",
+    "data analysis"
+  ],
+  "lantern-2": [
+    "資料庫欄位字典",
+    "database"
+  ],
+  "lemonslice": [
+    "電話留言歸檔",
+    "voice agent"
+  ],
+  "lucite": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "lumona": [
+    "企業搜尋結果去重",
+    "search engine"
+  ],
+  "malibou": [
+    "薪資異動核對",
+    "payroll"
+  ],
+  "marr-labs": [
+    "電話留言歸檔",
+    "voice agent"
+  ],
+  "meticulate": [
+    "業務外聯草稿",
+    "outbound"
+  ],
+  "metofico": [
+    "資料報表異常標記",
+    "data analysis"
+  ],
+  "octolane-ai": [
+    "商機階段整理",
+    " crm"
+  ],
+  "onegrep": [
+    "流程步驟盤點",
+    "workflow automation"
+  ],
+  "pandasai": [
+    "資料報表異常標記",
+    "data analysis"
+  ],
+  "pointone": [
+    "法律案件時程",
+    "law firms"
+  ],
+  "powder": [
+    "文件索引補標",
+    "document"
+  ],
+  "preloop": [
+    "翻譯術語一致性",
+    "translate"
+  ],
+  "promptarmor": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "reducto": [
+    "文件索引補標",
+    "document"
+  ],
+  "retailready": [
+    "供應鏈交期追蹤",
+    "supply chain"
+  ],
+  "retell-ai": [
+    "電話留言歸檔",
+    "phone agent"
+  ],
+  "roe": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "ryse": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "shiboleth": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "spark": [
+    "能源帳單趨勢",
+    "energy"
+  ],
+  "stacksync": [
+    "商機階段整理",
+    " crm"
+  ],
+  "starjar": [
+    "文件索引補標",
+    "document"
+  ],
+  "terrakotta": [
+    "銷售名單去重",
+    "prospecting"
+  ],
+  "tesseral": [
+    "權限複核清單",
+    "identity"
+  ],
+  "the-new-money-company": [
+    "應收逾期提醒",
+    "invoicing"
+  ],
+  "thorntale": [
+    "簡報數字核對",
+    "presentation"
+  ],
+  "topo": [
+    "業務外聯草稿",
+    "outbound"
+  ],
+  "trieve": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "verse-therapy": [
+    "語音逐字稿校訂",
+    "speech"
+  ],
+  "wuri": [
+    "圖片素材重複檢查",
+    "images"
+  ],
+  "xpay": [
+    "稅務附件歸檔",
+    "tax "
+  ],
+  "yenmo": [
+    "貸款文件進度追蹤",
+    "loans"
+  ],
+  "yoneda-labs": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "afternoon-co": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "avora": [
+    "診所行政來訊排程",
+    "dental"
+  ],
+  "cekura-ai": [
+    "軟體測試案例整理",
+    "testing"
+  ],
+  "crustdata": [
+    "API 文件範例核對",
+    "apis"
+  ],
+  "curo": [
+    "車隊保養提醒",
+    "fleet"
+  ],
+  "fixa": [
+    "電話留言歸檔",
+    "voice agent"
+  ],
+  "forerunner": [
+    "能源帳單趨勢",
+    "energy"
+  ],
+  "fresco": [
+    "工地進度日報",
+    "construction"
+  ],
+  "galini": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "general-learning": [
+    "學習教材出題",
+    "tutor"
+  ],
+  "getcho": [
+    "物流配送例外清單",
+    "shipping"
+  ],
+  "healthspark": [
+    "API 文件範例核對",
+    "apis"
+  ],
+  "issen": [
+    "學習教材出題",
+    "tutor"
+  ],
+  "karmen": [
+    "工地進度日報",
+    "construction"
+  ],
+  "lingodotdev": [
+    "翻譯術語一致性",
+    "localization"
+  ],
+  "loombotic": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "luthor": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "melder": [
+    "試算表欄位標準化",
+    "excel"
+  ],
+  "moonshine": [
+    "招募履歷欄位核對",
+    "hiring"
+  ],
+  "permitportal": [
+    "工地進度日報",
+    "construction"
+  ],
+  "relvy-ai": [
+    "產品錯誤回報分群",
+    "debugging"
+  ],
+  "riskcube": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "sphinx": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "struct-ai": [
+    "服務異常事件摘要",
+    "observability"
+  ],
+  "symphony": [
+    "員工訓練進度",
+    "employee training"
+  ],
+  "synth-3": [
+    "提示詞版本紀錄",
+    "prompt"
+  ],
+  "vespper": [
+    "文件索引補標",
+    "document"
+  ],
+  "withcharm": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "apten": [
+    "電子郵件回覆待辦",
+    "email"
+  ],
+  "autarc": [
+    "能源帳單趨勢",
+    "energy"
+  ],
+  "brighterway": [
+    "保險理賠案件追蹤",
+    "claims"
+  ],
+  "central": [
+    "薪資異動核對",
+    "payroll"
+  ],
+  "claimsorted": [
+    "保險理賠案件追蹤",
+    "claims"
+  ],
+  "clearly-ai": [
+    "品牌評論整理",
+    "reviews"
+  ],
+  "codes-health": [
+    "醫療紀錄缺欄檢查",
+    "medical record"
+  ],
+  "coval": [
+    "模型評測結果比對",
+    "evaluation"
+  ],
+  "david-ai": [
+    "音訊剪輯標記",
+    "audio"
+  ],
+  "dench-com": [
+    "業務外聯草稿",
+    "outreach"
+  ],
+  "digitalcarbon": [
+    "圖片素材重複檢查",
+    "images"
+  ],
+  "dimely": [
+    "試算表欄位標準化",
+    "spreadsheet"
+  ],
+  "domu-technology-inc": [
+    "應收逾期提醒",
+    "collections"
+  ],
+  "elevate-2": [
+    "資料管線排程監測",
+    "data integration"
+  ],
+  "entropy": [
+    "診所行政來訊排程",
+    "clinics"
+  ],
+  "fazeshift": [
+    "應收逾期提醒",
+    "accounts receivable"
+  ],
+  "flyflow": [
+    "銷售名單去重",
+    "sales leads"
+  ],
+  "formula-insight": [
+    "試算表欄位標準化",
+    "excel"
+  ],
+  "fuse-2": [
+    "流程步驟盤點",
+    "workflow automation"
+  ],
+  "hamming-ai": [
+    "電話留言歸檔",
+    "voice agent"
+  ],
+  "henry-2": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "hey-revia": [
+    "電話留言歸檔",
+    "phone call"
+  ],
+  "intryc": [
+    "軟體測試案例整理",
+    "quality assurance"
+  ],
+  "invaria": [
+    "服務異常事件摘要",
+    "observability"
+  ],
+  "ledgerup": [
+    "應收逾期提醒",
+    "accounts receivable"
+  ],
+  "lighthouz-ai": [
+    "稽核抽樣工作底稿",
+    "audit"
+  ],
+  "merlin-ai": [
+    "工地進度日報",
+    "construction"
+  ],
+  "midship": [
+    "軟體測試案例整理",
+    "testing"
+  ],
+  "moreta": [
+    "旅遊行程衝突檢查",
+    "travel"
+  ],
+  "odo": [
+    "電子郵件回覆待辦",
+    "email"
+  ],
+  "offstream": [
+    "碳盤查憑證整理",
+    "carbon"
+  ],
+  "omnidock": [
+    "電商商品描述校對",
+    "e-commerce"
+  ],
+  "panora": [
+    "電子郵件回覆待辦",
+    "inbox"
+  ],
+  "parley": [
+    "法律案件時程",
+    "legal"
+  ],
+  "pathpilot": [
+    "貸款文件進度追蹤",
+    "lending"
+  ],
+  "pinnacle": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "prohostai": [
+    "租賃到期追蹤",
+    "rental"
+  ],
+  "proxis": [
+    "電子郵件回覆待辦",
+    "email"
+  ],
+  "pulse-3": [
+    "文件索引補標",
+    "document"
+  ],
+  "quetzal": [
+    "翻譯術語一致性",
+    "translation"
+  ],
+  "rescript": [
+    "法律案件時程",
+    "legal"
+  ],
+  "saldor": [
+    "採購詢價比對",
+    "procurement"
+  ],
+  "saturn": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "scape": [
+    "電子郵件回覆待辦",
+    "inbox"
+  ],
+  "serve-ai": [
+    "維修工單排程",
+    "field service"
+  ],
+  "spherecast": [
+    "供應鏈交期追蹤",
+    "supply chain"
+  ],
+  "substrate": [
+    "醫療請款退件整理",
+    "medical billing"
+  ],
+  "syntra": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "tabula": [
+    "財務月結清單",
+    "accounting"
+  ],
+  "taxgpt": [
+    "稅務附件歸檔",
+    "tax "
+  ],
+  "vera-health": [
+    "企業搜尋結果去重",
+    "search engine"
+  ],
+  "videogen": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "1stcollab": [
+    "網紅合作名單",
+    "influencer"
+  ],
+  "ariglad": [
+    "內部知識問答引用",
+    "knowledge base"
+  ],
+  "bluebirds": [
+    "業務外聯草稿",
+    "outbound"
+  ],
+  "bluedot": [
+    "車隊保養提醒",
+    "fleet"
+  ],
+  "booth-ai": [
+    "電商商品描述校對",
+    "e-commerce"
+  ],
+  "brewit": [
+    "資料報表異常標記",
+    "data analytics"
+  ],
+  "cakework": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "chart": [
+    "稅務附件歸檔",
+    "tax "
+  ],
+  "clad": [
+    "專案延誤預警",
+    "project management"
+  ],
+  "combinehealth": [
+    "醫療請款退件整理",
+    "revenue cycle"
+  ],
+  "conduit": [
+    "物流配送例外清單",
+    "shipping"
+  ],
+  "coperniq": [
+    "能源帳單趨勢",
+    "energy"
+  ],
+  "dashdive": [
+    "雲端費用歸戶",
+    "cloud cost"
+  ],
+  "dill": [
+    "工地進度日報",
+    "construction"
+  ],
+  "epsilon": [
+    "企業搜尋結果去重",
+    "search engine"
+  ],
+  "extend": [
+    "文件索引補標",
+    "document"
+  ],
+  "ezdubs": [
+    "語音逐字稿校訂",
+    "speech"
+  ],
+  "fern": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "flexdesk": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "goodcourse": [
+    "員工訓練進度",
+    "corporate training"
+  ],
+  "hadrius": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "hammr": [
+    "工地進度日報",
+    "construction"
+  ],
+  "haven-2": [
+    "租賃到期追蹤",
+    "property management"
+  ],
+  "helicone": [
+    "服務異常事件摘要",
+    "observability"
+  ],
+  "hindsight": [
+    "銷售演練回饋",
+    "sales coaching"
+  ],
+  "hippo-scribe": [
+    "文件索引補標",
+    "document"
+  ],
+  "homeflow": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "hona": [
+    "法律案件時程",
+    "legal"
+  ],
+  "inbuild": [
+    "流程步驟盤點",
+    "workflow automation"
+  ],
+  "invopop": [
+    "稅務附件歸檔",
+    "tax "
+  ],
+  "lightski": [
+    "文件索引補標",
+    "document"
+  ],
+  "litellm": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "loopfour": [
+    "流程步驟盤點",
+    "workflow automation"
+  ],
+  "loula": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "lynx": [
+    "服務異常事件摘要",
+    "incident"
+  ],
+  "magicflow": [
+    "模型評測結果比對",
+    "evaluation"
+  ],
+  "magnaplay": [
+    "翻譯術語一致性",
+    "translation"
+  ],
+  "mantys": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "mercoa": [
+    "應付帳款重複檢查",
+    "invoice"
+  ],
+  "metal-2": [
+    "融資資料室索引",
+    "fundraising"
+  ],
+  "middleware": [
+    "服務異常事件摘要",
+    "observability"
+  ],
+  "milio": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "mulligan": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "nango": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "narrative": [
+    "軟體測試案例整理",
+    "testing"
+  ],
+  "neptyne": [
+    "試算表欄位標準化",
+    "spreadsheet"
+  ],
+  "numeral": [
+    "稅務附件歸檔",
+    "tax "
+  ],
+  "ofone": [
+    "餐飲訂單彙總",
+    "restaurant"
+  ],
+  "onetext": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "onshore": [
+    "稅務附件歸檔",
+    "tax "
+  ],
+  "openmeter": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "outerbase": [
+    "資料庫欄位字典",
+    "database"
+  ],
+  "overflux": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "pair-ai": [
+    "學習教材出題",
+    "education"
+  ],
+  "palomma": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "pier": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "pigeon": [
+    "文件索引補標",
+    "document"
+  ],
+  "pledge-health": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "polotab": [
+    "餐飲訂單彙總",
+    "restaurant"
+  ],
+  "propexo": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "rally-tax": [
+    "稅務附件歸檔",
+    "tax "
+  ],
+  "resend": [
+    "電子郵件回覆待辦",
+    "email"
+  ],
+  "retape": [
+    "商機階段整理",
+    " crm"
+  ],
+  "rollstack-2": [
+    "簡報數字核對",
+    "presentation"
+  ],
+  "ruby-card": [
+    "電商商品描述校對",
+    "e-commerce"
+  ],
+  "sage-ai": [
+    "內部知識問答引用",
+    "knowledge base"
+  ],
+  "sanvivo": [
+    "電商商品描述校對",
+    "shopify"
+  ],
+  "scanbase": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "second": [
+    "維修工單排程",
+    "maintenance"
+  ],
+  "serial": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "sherloq": [
+    "資料庫欄位字典",
+    "sql"
+  ],
+  "sirdab": [
+    "供應鏈交期追蹤",
+    "supply chain"
+  ],
+  "skyhook": [
+    "雲端費用歸戶",
+    "kubernetes"
+  ],
+  "struct": [
+    "電話留言歸檔",
+    "voice agent"
+  ],
+  "superapi": [
+    "API 文件範例核對",
+    "apis"
+  ],
+  "trackstar": [
+    "供應鏈交期追蹤",
+    "supply chain"
+  ],
+  "trigo": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "truewind": [
+    "財務月結清單",
+    "accounting"
+  ],
+  "univerbal": [
+    "學習教材出題",
+    "tutor"
+  ],
+  "unstatiq": [
+    "供應鏈交期追蹤",
+    "supply chain"
+  ],
+  "vector": [
+    "行銷廣告素材檢查",
+    "advertising"
+  ],
+  "velos": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "versive": [
+    "企業搜尋結果去重",
+    "search platform"
+  ],
+  "vooma": [
+    "物流配送例外清單",
+    "logistics"
+  ],
+  "waza": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "yuma-ai": [
+    "電商商品描述校對",
+    "ecommerce"
+  ],
+  "affinity": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "agentcollect": [
+    "應收逾期提醒",
+    "accounts receivable"
+  ],
+  "aisdr": [
+    "會議議程彙整",
+    "meeting"
+  ],
+  "alguna": [
+    "訂閱帳單用量核對",
+    "billing"
+  ],
+  "artie": [
+    "資料庫欄位字典",
+    "database"
+  ],
+  "baserun": [
+    "服務異常事件摘要",
+    "observability"
+  ],
+  "bland-ai": [
+    "電話留言歸檔",
+    "phone call"
+  ],
+  "bolto": [
+    "招募履歷欄位核對",
+    "recruiting"
+  ],
+  "cedalio": [
+    "採購詢價比對",
+    "procurement"
+  ],
+  "cercli": [
+    "招募履歷欄位核對",
+    "recruitment"
+  ],
+  "chatter": [
+    "軟體測試案例整理",
+    "testing"
+  ],
+  "clearest-health": [
+    "保險理賠案件追蹤",
+    "claims"
+  ],
+  "cognitio-labs": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "contour": [
+    "電話留言歸檔",
+    "voice agent"
+  ],
+  "craftos": [
+    "零售庫存預警",
+    "inventory"
+  ],
+  "dili": [
+    "工地進度日報",
+    "construction"
+  ],
+  "diligent": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "docsum": [
+    "法律案件時程",
+    "legal"
+  ],
+  "eden-care": [
+    "保險理賠案件追蹤",
+    "claims"
+  ],
+  "elyos-ai": [
+    "維修工單排程",
+    "field service"
+  ],
+  "energent-ai": [
+    "稽核抽樣工作底稿",
+    "audit"
+  ],
+  "every": [
+    "薪資異動核對",
+    "payroll"
+  ],
+  "feanix-biotechnologies": [
+    "農場作業日誌",
+    "farm "
+  ],
+  "fiber-ai": [
+    "招募履歷欄位核對",
+    "recruiting"
+  ],
+  "flex": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "fortuna-health": [
+    "稅務附件歸檔",
+    "tax "
+  ],
+  "foundation-2": [
+    "電商商品描述校對",
+    "shopify"
+  ],
+  "greentally": [
+    "碳盤查憑證整理",
+    "carbon"
+  ],
+  "health-harbor": [
+    "診所行政來訊排程",
+    "clinics"
+  ],
+  "inlet-2": [
+    "法律案件時程",
+    "legal"
+  ],
+  "inventive-ai": [
+    "報價提案核對",
+    "rfp"
+  ],
+  "kobalt-labs": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "leafpress": [
+    "能源帳單趨勢",
+    "energy"
+  ],
+  "line-build": [
+    "能源帳單趨勢",
+    "energy"
+  ],
+  "lio": [
+    "採購詢價比對",
+    "procurement"
+  ],
+  "maintouch": [
+    "搜尋排名監測",
+    "seo "
+  ],
+  "mandel-ai": [
+    "供應鏈交期追蹤",
+    "supply chain"
+  ],
+  "medisearch": [
+    "企業搜尋結果去重",
+    "search engine"
+  ],
+  "movley": [
+    "電商商品描述校對",
+    "e-commerce"
+  ],
+  "nectar": [
+    "能源帳單趨勢",
+    "energy"
+  ],
+  "nowadays": [
+    "會議議程彙整",
+    "meeting"
+  ],
+  "obento-health": [
+    "商機階段整理",
+    " crm"
+  ],
+  "onward": [
+    "會議議程彙整",
+    "meeting"
+  ],
+  "openpipe": [
+    "提示詞版本紀錄",
+    "prompt"
+  ],
+  "opentools": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "ora-ai": [
+    "學習教材出題",
+    "education"
+  ],
+  "orbio-earth": [
+    "碳盤查憑證整理",
+    "emissions"
+  ],
+  "peerdb": [
+    "資料管線排程監測",
+    "etl "
+  ],
+  "prosper": [
+    "電話留言歸檔",
+    "phone agent"
+  ],
+  "punchcard": [
+    "稽核抽樣工作底稿",
+    "audit"
+  ],
+  "quill-bills": [
+    "醫療請款退件整理",
+    "medical billing"
+  ],
+  "readily": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "remy": [
+    "診所行政來訊排程",
+    "clinics"
+  ],
+  "revamp": [
+    "電商商品描述校對",
+    "ecommerce"
+  ],
+  "rimward": [
+    "農場作業日誌",
+    "farm "
+  ],
+  "roame": [
+    "企業搜尋結果去重",
+    "search engine"
+  ],
+  "safetykit": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "sidenote": [
+    "會議議程彙整",
+    "meeting"
+  ],
+  "skyvern": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "slicker": [
+    "訂閱帳單用量核對",
+    "subscription"
+  ],
+  "sohar-health": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "solve-intelligence": [
+    "法律案件時程",
+    "legal"
+  ],
+  "statular": [
+    "法律案件時程",
+    "legal"
+  ],
+  "strada": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "studdy": [
+    "學習教材出題",
+    "tutor"
+  ],
+  "subsets": [
+    "訂閱帳單用量核對",
+    "subscription"
+  ],
+  "terracotta-ai": [
+    "品牌評論整理",
+    "reviews"
+  ],
+  "tiptap": [
+    "文件索引補標",
+    "document"
+  ],
+  "trayd": [
+    "工地進度日報",
+    "construction"
+  ],
+  "upstream": [
+    "電子郵件回覆待辦",
+    "inbox"
+  ],
+  "vetrec": [
+    "醫療紀錄缺欄檢查",
+    "scribe"
+  ],
+  "agave": [
+    "工地進度日報",
+    "construction"
+  ],
+  "agency": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "aklimate": [
+    "供應鏈交期追蹤",
+    "supply chain"
+  ],
+  "aldro": [
+    "財務月結清單",
+    "accounting"
+  ],
+  "alima": [
+    "採購詢價比對",
+    "procurement"
+  ],
+  "andi": [
+    "搜尋排名監測",
+    "ai search"
+  ],
+  "ankr-health": [
+    "診所行政來訊排程",
+    "clinics"
+  ],
+  "apollo-3": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "armilla-ai": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "arpari": [
+    "現金流情境比較",
+    "treasury"
+  ],
+  "attain": [
+    "零售庫存預警",
+    "inventory"
+  ],
+  "axis": [
+    "內部知識問答引用",
+    "knowledge base"
+  ],
+  "axross-pte-ltd": [
+    "能源帳單趨勢",
+    "energy"
+  ],
+  "azuki": [
+    "訂閱帳單用量核對",
+    "subscription"
+  ],
+  "blitzllama": [
+    "品牌評論整理",
+    "user feedback"
+  ],
+  "bobidi": [
+    "餐飲訂單彙總",
+    "restaurant"
+  ],
+  "botcity": [
+    "服務異常事件摘要",
+    "observability"
+  ],
+  "boya": [
+    "費用報銷分類",
+    "expense"
+  ],
+  "bracket": [
+    "資料庫欄位字典",
+    "database"
+  ],
+  "brainboard": [
+    "雲端費用歸戶",
+    "cloud infrastructure"
+  ],
+  "carbon-crusher": [
+    "碳盤查憑證整理",
+    "carbon"
+  ],
+  "cardda": [
+    "費用報銷分類",
+    "spend management"
+  ],
+  "cash-flow-portal": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "castia": [
+    "員工福利問答",
+    "benefits"
+  ],
+  "circular": [
+    "訂閱帳單用量核對",
+    "subscription"
+  ],
+  "clupp": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "coffeeai": [
+    "業務外聯草稿",
+    "outreach"
+  ],
+  "complif": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "cozmo-ai": [
+    "保險理賠案件追蹤",
+    "claims"
+  ],
+  "curacel": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "cutr": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "darsel": [
+    "客服聊天機器人回放",
+    "chatbot"
+  ],
+  "decent": [
+    "API 文件範例核對",
+    "apis"
+  ],
+  "dukesell": [
+    "電商商品描述校對",
+    "ecommerce"
+  ],
+  "eazipay-inc": [
+    "薪資異動核對",
+    "payroll"
+  ],
+  "elementary": [
+    "服務異常事件摘要",
+    "observability"
+  ],
+  "fieldproxy": [
+    "維修工單排程",
+    "field service"
+  ],
+  "fintelite": [
+    "貸款文件進度追蹤",
+    "lending"
+  ],
+  "flagright": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "flike": [
+    "電子郵件回覆待辦",
+    "email"
+  ],
+  "fogbender": [
+    "API 文件範例核對",
+    "apis"
+  ],
+  "fuell": [
+    "費用報銷分類",
+    "expense"
+  ],
+  "glep": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "glow-energy": [
+    "租賃到期追蹤",
+    "rental"
+  ],
+  "gojom": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "groundmail": [
+    "電子郵件回覆待辦",
+    "email"
+  ],
+  "growthbook": [
+    "軟體測試案例整理",
+    "testing"
+  ],
+  "haddock": [
+    "餐飲訂單彙總",
+    "restaurant"
+  ],
+  "happl": [
+    "員工福利問答",
+    "benefits"
+  ],
+  "heptabase": [
+    "內部知識問答引用",
+    "knowledge base"
+  ],
+  "hippobuild": [
+    "工地進度日報",
+    "construction"
+  ],
+  "hyperbeam": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "imt-care": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "instalab": [
+    "軟體測試案例整理",
+    "testing"
+  ],
+  "jumpwire": [
+    "資料庫欄位字典",
+    "database"
+  ],
+  "kable": [
+    "訂閱帳單用量核對",
+    "billing"
+  ],
+  "karate-labs": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "kaso": [
+    "餐飲訂單彙總",
+    "restaurant"
+  ],
+  "lenk": [
+    "貸款文件進度追蹤",
+    "lending"
+  ],
+  "lexter-ai": [
+    "法律案件時程",
+    "legal"
+  ],
+  "lightmeter": [
+    "電子郵件回覆待辦",
+    "email"
+  ],
+  "loops": [
+    "電子郵件回覆待辦",
+    "email"
+  ],
+  "marathon-education": [
+    "學習教材出題",
+    "tutor"
+  ],
+  "markaz-technologies": [
+    "社群貼文排程",
+    "social media"
+  ],
+  "mintlify": [
+    "文件索引補標",
+    "document"
+  ],
+  "mosaicvoice": [
+    "軟體測試案例整理",
+    "quality assurance"
+  ],
+  "national-finance-olympiad": [
+    "學習教材出題",
+    "education"
+  ],
+  "netmaker": [
+    "雲端費用歸戶",
+    "kubernetes"
+  ],
+  "nophin": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "onboard-io": [
+    "員工到職清單",
+    "onboarding"
+  ],
+  "pantore-pay": [
+    "餐飲訂單彙總",
+    "restaurant"
+  ],
+  "partna": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "permitflow": [
+    "工地進度日報",
+    "construction"
+  ],
+  "phase-biolabs": [
+    "碳盤查憑證整理",
+    "carbon"
+  ],
+  "pigeon-2": [
+    "貸款文件進度追蹤",
+    "loans"
+  ],
+  "pina-earth": [
+    "碳盤查憑證整理",
+    "carbon"
+  ],
+  "poko": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "policyfly": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "powerdocs": [
+    "文件索引補標",
+    "document"
+  ],
+  "prembly": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "pyrls": [
+    "診所行政來訊排程",
+    "healthcare providers"
+  ],
+  "rdash": [
+    "工地進度日報",
+    "construction"
+  ],
+  "refinetrain-ai": [
+    "文件索引補標",
+    "document"
+  ],
+  "remedial-health": [
+    "電商商品描述校對",
+    "e-commerce"
+  ],
+  "salt": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "samos-insurance": [
+    "診所行政來訊排程",
+    "dental"
+  ],
+  "scout-2": [
+    "軟體測試案例整理",
+    "testing"
+  ],
+  "sei-ai": [
+    "貸款文件進度追蹤",
+    "mortgage"
+  ],
+  "sekilo": [
+    "供應鏈交期追蹤",
+    "supply chain"
+  ],
+  "sendo": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "serif-health": [
+    "API 文件範例核對",
+    "apis"
+  ],
+  "shuttle-central": [
+    "旅遊行程衝突檢查",
+    "travel"
+  ],
+  "skylink": [
+    "旅遊行程衝突檢查",
+    "travel"
+  ],
+  "speechly": [
+    "語音逐字稿校訂",
+    "speech"
+  ],
+  "sphere": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "sprites": [
+    "行銷廣告素材檢查",
+    " ads "
+  ],
+  "status": [
+    "社群貼文排程",
+    "social media"
+  ],
+  "stock-unlock": [
+    "學習教材出題",
+    "education"
+  ],
+  "subscriptionflow": [
+    "訂閱帳單用量核對",
+    "subscription"
+  ],
+  "suggestr": [
+    "電商商品描述校對",
+    "shopify"
+  ],
+  "take-app": [
+    "電商商品描述校對",
+    "shopify"
+  ],
+  "talentropy-ai": [
+    "招募履歷欄位核對",
+    "recruitment"
+  ],
+  "the-ankler": [
+    "訂閱帳單用量核對",
+    "subscription"
+  ],
+  "theneo": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "toko": [
+    "學習教材出題",
+    "tutor"
+  ],
+  "top-road": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "topship": [
+    "物流配送例外清單",
+    "logistics"
+  ],
+  "trellus": [
+    "商機階段整理",
+    " crm"
+  ],
+  "trusty": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "uberduck": [
+    "內容行銷選題",
+    "content creation"
+  ],
+  "unlayer": [
+    "內容行銷選題",
+    "content creation"
+  ],
+  "unravel-carbon": [
+    "碳盤查憑證整理",
+    "carbon"
+  ],
+  "unsaddl": [
+    "員工福利問答",
+    "benefits"
+  ],
+  "vecindario": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "vimmerse": [
+    "圖片素材重複檢查",
+    "photos"
+  ],
+  "vobi": [
+    "專案延誤預警",
+    "project management"
+  ],
+  "wantd": [
+    "網紅合作名單",
+    "influencer"
+  ],
+  "wingback": [
+    "API 文件範例核對",
+    "apis"
+  ],
+  "ad-army": [
+    "行銷廣告素材檢查",
+    "ad creative"
+  ],
+  "aiprise": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "airtrain-ai": [
+    "模型評測結果比對",
+    "evaluation"
+  ],
+  "albiware-inc": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "argovox": [
+    "應收逾期提醒",
+    "collections"
+  ],
+  "autone": [
+    "零售庫存預警",
+    "inventory"
+  ],
+  "aviaryai": [
+    "電話留言歸檔",
+    "voice agent"
+  ],
+  "avina": [
+    "業務外聯草稿",
+    "outbound"
+  ],
+  "axle": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "blee": [
+    "品牌評論整理",
+    "reviews"
+  ],
+  "boostly": [
+    "餐飲訂單彙總",
+    "restaurant"
+  ],
+  "boton": [
+    "財務月結清單",
+    "accounting"
+  ],
+  "cambio-2": [
+    "房仲物件摘要",
+    "real estate"
+  ],
+  "capsule": [
+    "社群貼文排程",
+    "social media"
+  ],
+  "ciro": [
+    "會議議程彙整",
+    "meeting"
+  ],
+  "coverage-cat": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "delegasi": [
+    "財務月結清單",
+    "accounting"
+  ],
+  "dialect-2": [
+    "表單缺漏檢查",
+    " forms"
+  ],
+  "ekho": [
+    "電商商品描述校對",
+    "shopify"
+  ],
+  "erad": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "flair-labs": [
+    "貸款文件進度追蹤",
+    "mortgage"
+  ],
+  "flatx": [
+    "租賃到期追蹤",
+    "rental"
+  ],
+  "flycode": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "foodcourt": [
+    "餐飲訂單彙總",
+    "restaurant"
+  ],
+  "hyperdx": [
+    "服務異常事件摘要",
+    "observability"
+  ],
+  "integration-labs": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "invofox": [
+    "文件索引補標",
+    "document"
+  ],
+  "juicebox": [
+    "招募履歷欄位核對",
+    "recruiting"
+  ],
+  "kombo": [
+    "招募履歷欄位核對",
+    "recruiting"
+  ],
+  "layerup": [
+    "保單續期提醒",
+    "insurance"
+  ],
+  "levers": [
+    "現金流情境比較",
+    "cashflow"
+  ],
+  "lotus": [
+    "訂閱帳單用量核對",
+    "billing"
+  ],
+  "makeasite": [
+    "提示詞版本紀錄",
+    "prompt"
+  ],
+  "materee": [
+    "電商商品描述校對",
+    "e-commerce"
+  ],
+  "medplum": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "mercator": [
+    "資料報表異常標記",
+    "data analytics"
+  ],
+  "midplane": [
+    "資料庫欄位字典",
+    "database"
+  ],
+  "monterey-ai": [
+    "品牌評論整理",
+    "user feedback"
+  ],
+  "morf-health": [
+    "流程步驟盤點",
+    "workflow automation"
+  ],
+  "newscatcher": [
+    "資料庫欄位字典",
+    "database"
+  ],
+  "notebook-labs": [
+    "權限複核清單",
+    "identity"
+  ],
+  "numind": [
+    "PDF 表格轉錄",
+    "document extraction"
+  ],
+  "oneleet": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "pasito": [
+    "員工福利問答",
+    "benefits"
+  ],
+  "phind": [
+    "企業搜尋結果去重",
+    "search engine"
+  ],
+  "pluralith": [
+    "文件索引補標",
+    "document"
+  ],
+  "plutto": [
+    "法遵證據清冊",
+    "compliance"
+  ],
+  "provision": [
+    "工地進度日報",
+    "construction"
+  ],
+  "pulppo": [
+    "電商商品描述校對",
+    "shopify"
+  ],
+  "raven": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "relate": [
+    "商機階段整理",
+    " crm"
+  ],
+  "rima-ai": [
+    "試算表欄位標準化",
+    "spreadsheet"
+  ],
+  "sanifu": [
+    "試算表欄位標準化",
+    "spreadsheet"
+  ],
+  "sculpt": [
+    "製造品檢紀錄",
+    "manufacturing"
+  ],
+  "shipmates": [
+    "物流配送例外清單",
+    "shipping"
+  ],
+  "slidely-ai": [
+    "簡報數字核對",
+    "presentation"
+  ],
+  "slingshot": [
+    "醫療紀錄缺欄檢查",
+    "medical record"
+  ],
+  "sonnet": [
+    "會議議程彙整",
+    "meeting"
+  ],
+  "stream": [
+    "保險理賠案件追蹤",
+    "claims"
+  ],
+  "sunlight": [
+    "支付失敗彙整",
+    "payments"
+  ],
+  "superpowered-ai": [
+    "API 文件範例核對",
+    " api "
+  ],
+  "sytex": [
+    "專案延誤預警",
+    "project management"
+  ],
+  "tigereye": [
+    "工地進度日報",
+    "construction"
+  ],
+  "tranch": [
+    "應付帳款重複檢查",
+    "invoice"
+  ],
+  "uplink": [
+    "文件索引補標",
+    "document"
+  ],
+  "wolfia": [
+    "法律案件時程",
+    "legal"
+  ]
+}

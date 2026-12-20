@@ -33,7 +33,7 @@ def topics(taiwan=False, solo=False):
         config["weights"]["taiwan"] *= 2
     if solo:
         config["weights"]["solo"] *= 2
-    return [dict(t, weights=config["weights"]) for t in rank(records(), config)["topics"]]
+    return [dict(t, weights=config["weights"]) for t in rank(expanded(), config)["topics"]]
 
 
 def trends(year):

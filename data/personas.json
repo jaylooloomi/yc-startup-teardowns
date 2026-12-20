@@ -28,12 +28,44 @@
     "proposed_user": "會計助理"
   },
   {
+    "topic": "員工到職清單",
+    "proposed_user": "人資助理"
+  },
+  {
+    "topic": "報價提案核對",
+    "proposed_user": "售前顧問"
+  },
+  {
+    "topic": "研究報告摘要",
+    "proposed_user": "分析師"
+  },
+  {
+    "topic": "開發需求規格整理",
+    "proposed_user": "產品經理"
+  },
+  {
+    "topic": "音訊剪輯標記",
+    "proposed_user": "音訊編輯"
+  },
+  {
     "topic": "業務會後追蹤草稿",
     "proposed_user": "業務"
   },
   {
+    "topic": "產品錯誤回報分群",
+    "proposed_user": "工程主管"
+  },
+  {
     "topic": "工廠訂單差異檢查",
     "proposed_user": "業助"
+  },
+  {
+    "topic": "品牌評論整理",
+    "proposed_user": "品牌經理"
+  },
+  {
+    "topic": "簡報數字核對",
+    "proposed_user": "企劃"
   },
   {
     "topic": "貨運約車衝突檢查",
@@ -44,16 +76,208 @@
     "proposed_user": "估價員"
   },
   {
+    "topic": "搜尋排名監測",
+    "proposed_user": "網站編輯"
+  },
+  {
+    "topic": "商機階段整理",
+    "proposed_user": "業務主管"
+  },
+  {
+    "topic": "採購詢價比對",
+    "proposed_user": "採購員"
+  },
+  {
+    "topic": "物流配送例外清單",
+    "proposed_user": "物流主管"
+  },
+  {
+    "topic": "碳盤查憑證整理",
+    "proposed_user": "永續專員"
+  },
+  {
+    "topic": "資料報表異常標記",
+    "proposed_user": "營運分析師"
+  },
+  {
+    "topic": "車隊保養提醒",
+    "proposed_user": "車管員"
+  },
+  {
+    "topic": "模型評測結果比對",
+    "proposed_user": "模型工程師"
+  },
+  {
     "topic": "代理操作前核准與收據",
     "proposed_user": "開發者"
+  },
+  {
+    "topic": "PDF 表格轉錄",
+    "proposed_user": "行政助理"
+  },
+  {
+    "topic": "內容行銷選題",
+    "proposed_user": "內容企劃"
+  },
+  {
+    "topic": "圖片素材重複檢查",
+    "proposed_user": "美術編輯"
+  },
+  {
+    "topic": "客服聊天機器人回放",
+    "proposed_user": "客服訓練員"
+  },
+  {
+    "topic": "專案延誤預警",
+    "proposed_user": "專案經理"
+  },
+  {
+    "topic": "投資研究來源核對",
+    "proposed_user": "投研助理"
+  },
+  {
+    "topic": "權限複核清單",
+    "proposed_user": "資訊主管"
+  },
+  {
+    "topic": "網紅合作名單",
+    "proposed_user": "品牌企劃"
+  },
+  {
+    "topic": "表單缺漏檢查",
+    "proposed_user": "行政助理"
+  },
+  {
+    "topic": "語言口說練習",
+    "proposed_user": "語言教師"
+  },
+  {
+    "topic": "資安問卷佐證整理",
+    "proposed_user": "資安專員"
+  },
+  {
+    "topic": "資料管線排程監測",
+    "proposed_user": "資料維運"
+  },
+  {
+    "topic": "農場作業日誌",
+    "proposed_user": "農場管理員"
+  },
+  {
+    "topic": "銷售名單去重",
+    "proposed_user": "業務開發"
+  },
+  {
+    "topic": "銷售演練回饋",
+    "proposed_user": "銷售教練"
+  },
+  {
+    "topic": "服務異常事件摘要",
+    "proposed_user": "值班工程師"
+  },
+  {
+    "topic": "軟體測試案例整理",
+    "proposed_user": "測試員"
+  },
+  {
+    "topic": "電話留言歸檔",
+    "proposed_user": "總機"
   },
   {
     "topic": "合約條款差異摘要",
     "proposed_user": "法務助理"
   },
   {
+    "topic": "招募履歷欄位核對",
+    "proposed_user": "招募專員"
+  },
+  {
+    "topic": "電商商品描述校對",
+    "proposed_user": "電商編輯"
+  },
+  {
+    "topic": "薪資異動核對",
+    "proposed_user": "薪酬專員"
+  },
+  {
     "topic": "診所預約改期分流",
     "proposed_user": "櫃台"
+  },
+  {
+    "topic": "內部知識問答引用",
+    "proposed_user": "新人教練"
+  },
+  {
+    "topic": "提示詞版本紀錄",
+    "proposed_user": "應用工程師"
+  },
+  {
+    "topic": "旅遊行程衝突檢查",
+    "proposed_user": "旅行社業務"
+  },
+  {
+    "topic": "流程步驟盤點",
+    "proposed_user": "流程顧問"
+  },
+  {
+    "topic": "社群貼文排程",
+    "proposed_user": "社群編輯"
+  },
+  {
+    "topic": "租賃到期追蹤",
+    "proposed_user": "物業管理員"
+  },
+  {
+    "topic": "語音逐字稿校訂",
+    "proposed_user": "記錄員"
+  },
+  {
+    "topic": "醫療請款退件整理",
+    "proposed_user": "醫務行政"
+  },
+  {
+    "topic": "雲端費用歸戶",
+    "proposed_user": "雲端管理員"
+  },
+  {
+    "topic": "零售庫存預警",
+    "proposed_user": "店長"
+  },
+  {
+    "topic": "API 文件範例核對",
+    "proposed_user": "開發者"
+  },
+  {
+    "topic": "房仲物件摘要",
+    "proposed_user": "房仲"
+  },
+  {
+    "topic": "員工訓練進度",
+    "proposed_user": "訓練專員"
+  },
+  {
+    "topic": "應付帳款重複檢查",
+    "proposed_user": "會計"
+  },
+  {
+    "topic": "現金流情境比較",
+    "proposed_user": "財務長"
+  },
+  {
+    "topic": "融資資料室索引",
+    "proposed_user": "創辦人"
+  },
+  {
+    "topic": "費用報銷分類",
+    "proposed_user": "財務助理"
+  },
+  {
+    "topic": "翻譯術語一致性",
+    "proposed_user": "譯者"
+  },
+  {
+    "topic": "能源帳單趨勢",
+    "proposed_user": "廠務人員"
   },
   {
     "topic": "保險文件缺件預檢",
@@ -62,5 +286,117 @@
   {
     "topic": "程式碼審查摘要",
     "proposed_user": "工程師"
+  },
+  {
+    "topic": "企業搜尋結果去重",
+    "proposed_user": "研究員"
+  },
+  {
+    "topic": "供應鏈交期追蹤",
+    "proposed_user": "物管員"
+  },
+  {
+    "topic": "應收逾期提醒",
+    "proposed_user": "出納"
+  },
+  {
+    "topic": "會議議程彙整",
+    "proposed_user": "專案經理"
+  },
+  {
+    "topic": "業務外聯草稿",
+    "proposed_user": "業務代表"
+  },
+  {
+    "topic": "維修工單排程",
+    "proposed_user": "維修主管"
+  },
+  {
+    "topic": "行銷廣告素材檢查",
+    "proposed_user": "廣告投手"
+  },
+  {
+    "topic": "試算表欄位標準化",
+    "proposed_user": "資料管理員"
+  },
+  {
+    "topic": "員工福利問答",
+    "proposed_user": "人資專員"
+  },
+  {
+    "topic": "電子郵件回覆待辦",
+    "proposed_user": "業務助理"
+  },
+  {
+    "topic": "稅務附件歸檔",
+    "proposed_user": "記帳員"
+  },
+  {
+    "topic": "保險理賠案件追蹤",
+    "proposed_user": "理賠助理"
+  },
+  {
+    "topic": "學習教材出題",
+    "proposed_user": "教師"
+  },
+  {
+    "topic": "製造品檢紀錄",
+    "proposed_user": "品管員"
+  },
+  {
+    "topic": "訂閱帳單用量核對",
+    "proposed_user": "營運會計"
+  },
+  {
+    "topic": "財務月結清單",
+    "proposed_user": "財務主管"
+  },
+  {
+    "topic": "資料庫欄位字典",
+    "proposed_user": "資料工程師"
+  },
+  {
+    "topic": "餐飲訂單彙總",
+    "proposed_user": "餐廳主管"
+  },
+  {
+    "topic": "稽核抽樣工作底稿",
+    "proposed_user": "稽核員"
+  },
+  {
+    "topic": "醫療紀錄缺欄檢查",
+    "proposed_user": "病歷管理員"
+  },
+  {
+    "topic": "保單續期提醒",
+    "proposed_user": "保險業務"
+  },
+  {
+    "topic": "工地進度日報",
+    "proposed_user": "工地主任"
+  },
+  {
+    "topic": "文件索引補標",
+    "proposed_user": "檔案管理員"
+  },
+  {
+    "topic": "支付失敗彙整",
+    "proposed_user": "金流營運"
+  },
+  {
+    "topic": "診所行政來訊排程",
+    "proposed_user": "診所助理"
+  },
+  {
+    "topic": "貸款文件進度追蹤",
+    "proposed_user": "授信助理"
+  },
+  {
+    "topic": "法遵證據清冊",
+    "proposed_user": "法遵專員"
+  },
+  {
+    "topic": "法律案件時程",
+    "proposed_user": "法務秘書"
   }
 ]
