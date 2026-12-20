@@ -98,7 +98,7 @@ def from_idea(row):
     b, other = [brief(r["topic"]) for r in refs]
     for k in ("examples", "alternatives", "discussions"):
         b[k].extend(r for r in other[k] if r not in b[k])
-    b.update(seed=b["seed"] + "、" + other["seed"], title=row["title"], buyer=row["buyer"],
+    b.update(seeds=[b["seed"], other["seed"]], seed=b["seed"] + "、" + other["seed"], title=row["title"], buyer=row["buyer"],
              user="待訪談確認，可能與採購人不同", hypothesis=row["problem"],
              baseline="待訪談記錄現行流程與耗時", mvp=row["mechanism"] + "。差異假設為" + row["difference"],
              input="匿名案例編號與內容", output="人工核准的結果", constraint="只用合成資料演示",

@@ -81,3 +81,35 @@ class Delivery(unittest.TestCase):
         self.assertRaises(ValueError, history, r, self.out)
         result = adjust(dict(ranking=[dict(title="x", score=50)]), trials)
         self.assertEqual(result["ranking"][0]["score"], 55)
+
+    def test_competition(self):
+        from venture import competition
+        result = competition(self.b)
+        self.assertEqual(result["direct_match"], "unknown")
+        self.assertIn("TRAIWAN", [x["name"] for x in result["candidates"]])
+        self.assertEqual(competition(dict(self.b, seed="missing"))["candidates"], [])
+        self.assertTrue(competition(dict(self.b, seeds=["missing", self.b["seed"]]))["candidates"])
+
+    def test_business(self):
+        from venture import business, read, ROOT
+        p = read(ROOT / "docs/founder-example.json")
+        rows = business(self.b, p)["scenarios"]
+        self.assertEqual([r["price_twd"] for r in rows], [1592, 1990, 2388])
+        self.assertEqual(rows[1]["steady_break_even_accounts"], 17)
+        p["finance"]["new_accounts"] = 0
+        self.assertIsNone(business(self.b, p)["scenarios"][0]["steady_break_even_accounts"])
+        p["finance"]["variable_per_account_twd"] = 5000
+        p["finance"]["new_accounts"] = 5
+        self.assertTrue(business(self.b, p)["scenarios"][0]["break_even_note"])
+        self.assertRaises(ValueError, business, self.b, dict(p, preferred_model="sales"))
+
+    def test_plan(self):
+        from venture import ROOT, competition, business, plan, read
+        profile = read(ROOT / "docs/founder-example.json")
+        result = dict(competition=competition(self.b), business=business(self.b, profile))
+        self.assertIn("市場母數未知", plan(self.b, result, profile, None))
+        doc = plan(self.b, result, profile, read(ROOT / "sources/market/tw-hotels.json"))
+        self.assertIn("尚缺 2 戶", doc)
+        self.assertIn("單戶貢獻非正", doc)
+        self.assertIn("T6", doc)
+        self.assertEqual(doc, (ROOT / "reports/venture-example.md").read_text("utf8"))
