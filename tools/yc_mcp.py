@@ -86,5 +86,14 @@ def get_evidence(slug: str) -> dict:
     return dict(profile=company(slug), archive_date=review and review["as_of"], review=review)
 
 
+@app.tool()
+def semantic_search(query: str, limit: int = 5) -> list[dict]:
+    """Search workflow concepts, pain points and linked YC examples in Chinese or English."""
+    from discovery import retrieve
+    if not 1 <= limit <= 20:
+        raise ValueError("limit must be 1..20")
+    return retrieve(query)[:limit]
+
+
 if __name__ == "__main__":
     app.run(transport="stdio")
