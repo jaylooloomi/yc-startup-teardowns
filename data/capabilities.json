@@ -139,6 +139,7 @@
     "arguments": [
       "--custom",
       "--help",
+      "--market",
       "--weights"
     ]
   }

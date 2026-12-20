@@ -30,14 +30,42 @@ def matrix(titles, weights, custom):
                 ranking=sorted(rows, key=lambda r: (-r["score"], r["title"])))
 
 
+def market(data):
+    if not isinstance(data, dict) or not all(isinstance(data.get(k), str) and data[k].strip()
+                                            for k in ("scope", "source")) or not data["source"].startswith("https://"):
+        raise ValueError("Expected market scope and HTTPS source")
+    if any(type(data.get(k)) is not int or data[k] <= 0 for k in ("period", "units")):
+        raise ValueError("Invalid year or establishment count")
+    scenarios = data.get("assumptions")
+    if not isinstance(scenarios, list) or not scenarios:
+        raise ValueError("Provide scenarios")
+    results = []
+    for row in scenarios:
+        keys = ("monthly_twd", "eligible_pct", "capture_pct", "capacity")
+        if not isinstance(row, dict) or any(type(row.get(k)) is not int or row[k] < 0 for k in keys):
+            raise ValueError("Expected nonnegative integer assumptions")
+        price, eligible, capture, capacity = (row[k] for k in keys)
+        if not price or max(eligible, capture) > 100:
+            raise ValueError("Invalid price or percentage")
+        tam = data["units"]
+        sam = tam * eligible // 100
+        som = min(capacity, sam * capture // 100)
+        counts = dict(TAM=tam, SAM=sam, SOM=som)
+        results.append(dict(accounts=counts, annual_twd={k: n*price*12 for k, n in counts.items()}))
+    return dict(status="scenario_only", inputs=data, scenarios=results)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("titles", nargs="*")
     parser.add_argument("--weights", type=int, nargs=5, default=[1]*5, metavar=KEYS)
     parser.add_argument("--custom", type=Path)
+    parser.add_argument("--market", type=Path)
     args = parser.parse_args()
     try:
-        result = matrix(args.titles, args.weights, read(args.custom) if args.custom else {})
+        if args.market and (args.titles or args.custom):
+            parser.error("Use --market separately")
+        result = market(read(args.market)) if args.market else matrix(args.titles, args.weights, read(args.custom) if args.custom else {})
         print(json.dumps(result, ensure_ascii=False, indent=2))
     except (ValueError, OSError) as exc:
         parser.error(str(exc))

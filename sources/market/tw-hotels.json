@@ -1,0 +1,26 @@
+{
+  "scope": "台灣旅館業（觀光旅館及旅館，不含民宿）",
+  "period": 2025,
+  "units": 3397,
+  "source": "https://cpc.ey.gov.tw/File/C0B79F0A91F4A05C?A=C#page=1",
+  "assumptions": [
+    {
+      "monthly_twd": 500,
+      "eligible_pct": 20,
+      "capture_pct": 2,
+      "capacity": 20
+    },
+    {
+      "monthly_twd": 1000,
+      "eligible_pct": 40,
+      "capture_pct": 5,
+      "capacity": 50
+    },
+    {
+      "monthly_twd": 1500,
+      "eligible_pct": 60,
+      "capture_pct": 8,
+      "capacity": 100
+    }
+  ]
+}

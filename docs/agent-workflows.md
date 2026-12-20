@@ -154,3 +154,7 @@ P29 同時輸出 TASKS.md。可指示 Codex「讀取架構、API 和 TASKS.md，
 ## P31 決策矩陣
 
 `python tools/decision.py "房務交班清單" "新點子" --custom scores.json --weights 3 2 1 2 1`。scores.json 範例為 `{"新點子":{"ease":3,"payment":2,"space":4,"taiwan":5,"solo":3}}`。依序表示容易開發、付費訊號、競爭空間、台灣適用、個人可做，各 1–5 分，越高越有利。預設等權，以各分數除以 5 再加權換算百分制。分數相同依名稱排序。
+
+## P32 台灣旅館市場試算
+
+`python tools/decision.py --market sources/market/tw-hotels.json`。以房務交班清單為例，[行政院統計表](https://cpc.ey.gov.tw/File/C0B79F0A91F4A05C?A=C#page=1) 114 年旅館業 3,397 家，假定每家一帳戶，排除民宿。連鎖集中採購可能高估帳戶數。中間情境每月 NT$1,000，假設 40% 適用，能取得其中 5%，團隊最多服務 50 家。逐步向下取整，TAM、SAM、SOM 年化分別為 4,076.4 萬、1,629.6 萬、60 萬元。只有家數來自統計，價格與比例須訪談驗證。其他產業請複製 JSON 更換母數、年度、來源與假設。

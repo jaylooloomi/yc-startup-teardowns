@@ -49,3 +49,12 @@ class Delivery(unittest.TestCase):
         r = matrix(titles, [1, 0, 0, 0, 0], custom)["ranking"]
         self.assertEqual([100, 20], [x["score"] for x in r])
         self.assertRaises(ValueError, matrix, titles, [0]*5, custom)
+
+    def test_market(self):
+        from decision import market, ROOT, read
+        data = read(ROOT / "sources/market/tw-hotels.json")
+        mid = market(data)["scenarios"][1]
+        self.assertEqual(mid["accounts"], dict(TAM=3397, SAM=1358, SOM=50))
+        self.assertEqual(mid["annual_twd"]["SOM"], 600000)
+        data["assumptions"][0]["capture_pct"] = 101
+        self.assertRaises(ValueError, market, data)
