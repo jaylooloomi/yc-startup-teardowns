@@ -8,26 +8,52 @@ from research import ROOT, read
 KEYS = ("ease", "payment", "space", "taiwan", "solo")
 
 
-def matrix(titles, weights, custom):
-    if len(titles) < 2 or len(set(titles)) != len(titles):
-        raise ValueError("Choose at least two distinct titles")
+def matrix(titles, weights, custom, items=()):
+    from idea_exchange import identity, normalize, titles as known
     if len(weights) != len(KEYS) or min(weights) < 0 or not sum(weights):
         raise ValueError("Expected five nonnegative weights with positive sum")
     catalog = {r["title"]: r for r in read(ROOT / "reports/opportunity-ranking.json")["topics"]}
     if not isinstance(custom, dict) or catalog.keys() & custom.keys():
-        raise ValueError("Use distinct custom titles")
-    rows = []
+        raise ValueError("Use distinct custom titles or override by idea_id")
+    candidates = [normalize(r) for r in items]
     for title in titles:
-        ref = catalog.get(title, {})
-        values = ref.get("values", custom.get(title))
-        if not title.strip() or not isinstance(values, dict) or set(values) != set(KEYS) or any(
-                type(v) is not int or not 1 <= v <= 5 for v in values.values()):
-            raise ValueError(f"Unknown title or invalid 1–5 scores: {title}")
-        parts = {k: values[k] * 20 * w / sum(weights) for k, w in zip(KEYS, weights)}
-        rows.append(dict(title=title, values=values, contributions=parts, score=round(sum(parts.values()), 2),
-                         origin="catalog" if ref else "manual", stop=ref.get("stop"), peers=ref.get("members")))
+        if title in custom and title not in known() and title.strip():
+            candidates.append(dict(title=title, idea_id=identity("manual", [title]),
+                                   idea_kind="manual", source_topics=[]))
+        else:
+            candidates.append(normalize(title))
+    if len(candidates) < 2 or len({r["idea_id"] for r in candidates}) != len(candidates):
+        raise ValueError("Choose at least two distinct ideas")
+    rows = []
+    for item in candidates:
+        title, uid, kind = (item[k] for k in ("title", "idea_id", "idea_kind"))
+        sources = [catalog[t] for t in item["source_topics"]]
+        override = uid if uid in custom else title if title in custom and kind != "ai" else None
+        if override:
+            values = custom[override]
+            if not isinstance(values, dict) or set(values) != set(KEYS) or any(
+                    type(v) not in (int, float) or not 1 <= v <= 5 for v in values.values()):
+                raise ValueError(f"Expected five 1–5 scores for {title}")
+            origin = "manual"
+        else:
+            origin = dict(topic="catalog", proposal="inherited", ai="source_mean")[kind]
+            values = {}
+            for k in KEYS:
+                samples = [s["values"][k] for s in sources]
+                values[k] = None if None in samples else sum(samples) / len(samples)
+        used = sum(w for k, w in zip(KEYS, weights) if values[k] is not None)
+        parts = {k: values[k] * 20 * w / used if used and values[k] is not None else None
+                 for k, w in zip(KEYS, weights)}
+        ref = sources[0] if len(sources) == 1 else {}
+        rows.append(dict(title=title, idea_id=uid, idea_kind=kind, source_topics=item["source_topics"],
+                         values=values, contributions=parts, origin=origin,
+                         coverage_pct=round(100 * used / sum(weights), 2),
+                         missing=[k for k in KEYS if values[k] is None],
+                         score=round(sum(v for v in parts.values() if v is not None), 2) if used else None,
+                         stop=item.get("stop", ref.get("stop")), peers=sorted({p for s in sources for p in s["members"]})))
     return dict(status="inferred", weights=dict(zip(KEYS, weights)),
-                ranking=sorted(rows, key=lambda r: (-r["score"], r["title"])))
+                warning="Inherited and source_mean scores are proxies. Missing metrics are excluded and weights rescaled.",
+                ranking=sorted(rows, key=lambda r: (r["score"] is None, -(r["score"] or 0), r["title"], r["idea_id"])))
 
 
 def market(data):
@@ -60,6 +86,7 @@ def main():
     parser.add_argument("titles", nargs="*")
     parser.add_argument("--weights", type=int, nargs=5, default=[1]*5, metavar=KEYS)
     parser.add_argument("--custom", type=Path)
+    parser.add_argument("--ideas", type=Path, action="append", default=[])
     parser.add_argument("--market", type=Path)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--record", type=Path)
@@ -69,13 +96,16 @@ def main():
     try:
         from trials import adjust, history
         if args.record or args.history:
-            if args.market or args.titles or args.custom:
+            if args.market or args.titles or args.ideas or args.custom:
                 parser.error("Record or inspect trials separately")
             print(json.dumps(history(read(args.record)) if args.record else history(), ensure_ascii=False, indent=2))
             return
-        if args.market and (args.titles or args.custom or args.feedback):
+        if args.market and (args.titles or args.ideas or args.custom or args.feedback):
             parser.error("Use --market separately")
-        result = market(read(args.market)) if args.market else matrix(args.titles, args.weights, read(args.custom) if args.custom else {})
+        from idea_exchange import load_items
+        items = [r for path in args.ideas for r in load_items(path)]
+        result = market(read(args.market)) if args.market else matrix(
+            args.titles, args.weights, read(args.custom) if args.custom else {}, items)
         if args.feedback:
             adjust(result, history())
         print(json.dumps(result, ensure_ascii=False, indent=2))

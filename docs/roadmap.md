@@ -63,3 +63,7 @@
 ## P28–P37
 
 [操作指南](agent-workflows.md) 涵蓋本機 AI 轉 PRD、規格與任務、決策矩陣、市場試算、原型及驗證回饋。P35–P37 新增競品分析、訂閱定價和[整合企劃書](../reports/venture-example.md)。
+
+## P38–P40
+
+[Agent 入口與工具索引](../AGENTS.md)、[點子交換格式](../data/idea.schema.json) 與[混合評分流程](agent-workflows.md) 已整合。

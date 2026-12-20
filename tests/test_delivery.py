@@ -113,3 +113,56 @@ class Delivery(unittest.TestCase):
         self.assertIn("單戶貢獻非正", doc)
         self.assertIn("T6", doc)
         self.assertEqual(doc, (ROOT / "reports/venture-example.md").read_text("utf8"))
+
+    def test_all_ideas(self):
+        from idea_exchange import titles, normalize
+        from decision import matrix
+        all_titles = list(titles())
+        rows = matrix(all_titles, [1]*5, {})["ranking"]
+        self.assertEqual(len({r["idea_id"] for r in rows}), 600)
+        self.assertEqual(sum(r["origin"] == "inherited" for r in rows), 500)
+        self.assertTrue(all(r["score"] is not None for r in rows))
+        unknown = next(r for r in rows if "payment" in r["missing"])
+        self.assertEqual(unknown["coverage_pct"], 80)
+        pair = matrix([unknown["title"], self.b["title"]], [0, 1, 0, 0, 0], {})["ranking"]
+        self.assertIsNone(pair[-1]["score"])
+        self.assertRaises(ValueError, normalize, dict(normalize(all_titles[0]), idea_id="forged"))
+
+    def test_mixed_exchange(self):
+        from argparse import Namespace
+        from decision import KEYS, matrix
+        from idea_exchange import normalize, load_items
+        from local_ai import FIELDS
+        from trials import adjust
+        topic = self.b["title"]
+        proposal = "住客特殊需求・收件預檢"
+        seeds = [topic, next(t for t in brief.workflows() if t != topic)]
+        ai = dict.fromkeys(FIELDS, "跨業提案")
+        ai["references"] = [dict(topic=t) for t in seeds]
+        self.out.write_text(json.dumps(dict(items=[normalize(topic), normalize(proposal), ai])), "utf8")
+        original = brief.markdown(self.b)
+        items = load_items(self.out)
+        self.assertEqual(brief.markdown(brief.brief(topic)), original)
+        for index, item in enumerate(items, 1):
+            args = Namespace(idea=self.out, prompt=None, index=index)
+            self.assertEqual(brief.resolve(args)["title"], item["title"])
+        uid = items[-1]["idea_id"]
+        self.assertEqual(normalize(items[-1])["idea_id"], uid)
+        self.assertNotEqual(normalize(dict(ai, buyer="另一位"))["idea_id"], uid)
+        result = matrix([], [1]*5, {}, items)
+        scores = {r["origin"]: r["score"] for r in result["ranking"]}
+        self.assertEqual(scores["catalog"], scores["inherited"])
+        self.assertIn("source_mean", scores)
+        custom = {uid: dict.fromkeys(KEYS, 2)}
+        result = matrix([], [1]*5, custom, items)
+        adjust(result, [dict(plan=dict(id="x", title=ai["title"], idea_id=uid), status="passed")])
+        self.assertEqual(next(r["score"] for r in result["ranking"] if r["idea_id"] == uid), 45)
+        self.assertRaises(ValueError, matrix, [topic], [1]*5, {}, items)
+
+    def test_routes(self):
+        from research import ROOT, read
+        routes = read(ROOT / "data/capabilities.json")
+        for name, entry in routes.items():
+            self.assertIn(name, entry["example"])
+            self.assertTrue(set(entry["next_tools"]) <= routes.keys())
+            self.assertTrue(entry["purpose"] and entry["result"])

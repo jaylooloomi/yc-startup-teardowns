@@ -1,5 +1,29 @@
 {
+  "tools/idea_exchange.py": {
+    "purpose": "Normalize titles and saved ideas",
+    "example": "python tools/idea_exchange.py \"房務交班清單\"",
+    "result": "items[] per data/idea.schema.json",
+    "next_tools": [
+      "tools/decision.py",
+      "tools/brief.py",
+      "tools/venture.py"
+    ],
+    "commands": [],
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--help",
+      "--input",
+      "--output"
+    ]
+  },
   "tools/find_source.py": {
+    "purpose": "Locate dated YC records",
+    "example": "python tools/find_source.py --batch W27 --catalog",
+    "result": "JSON",
+    "next_tools": [
+      "tools/yc.py"
+    ],
     "commands": [],
     "input": "CLI arguments",
     "output": "JSON by default",
@@ -13,6 +37,10 @@
     ]
   },
   "tools/research.py": {
+    "purpose": "Audit cohort evidence",
+    "example": "python tools/research.py --help",
+    "result": "Depends on subcommand",
+    "next_tools": [],
     "commands": [
       "query",
       "report",
@@ -37,6 +65,12 @@
     ]
   },
   "tools/opportunities.py": {
+    "purpose": "Inspect scoring rules",
+    "example": "python tools/opportunities.py --help",
+    "result": "See CLI help",
+    "next_tools": [
+      "tools/yc.py"
+    ],
     "commands": [],
     "input": "CLI arguments",
     "output": "JSON by default",
@@ -48,6 +82,13 @@
     ]
   },
   "tools/yc.py": {
+    "purpose": "Search and brainstorm",
+    "example": "python tools/yc.py ideas \"房務交班清單\"",
+    "result": "items[] with total and offset",
+    "next_tools": [
+      "tools/brief.py",
+      "tools/venture.py"
+    ],
     "commands": [
       "status",
       "search",
@@ -86,7 +127,27 @@
       "--year"
     ]
   },
+  "tools/daily.py": {
+    "purpose": "Daily inspiration",
+    "example": "python tools/daily.py --help",
+    "result": "Markdown",
+    "next_tools": [
+      "tools/yc.py"
+    ],
+    "commands": [],
+    "input": "CLI arguments",
+    "output": "Markdown",
+    "arguments": [
+      "--date",
+      "--help",
+      "--output"
+    ]
+  },
   "tools/benchmark.py": {
+    "purpose": "Check retrieval accuracy",
+    "example": "python tools/benchmark.py --help",
+    "result": "JSON",
+    "next_tools": [],
     "commands": [],
     "input": "CLI arguments",
     "output": "JSON by default",
@@ -97,17 +158,11 @@
       "--tasks"
     ]
   },
-  "tools/daily.py": {
-    "commands": [],
-    "input": "CLI arguments",
-    "output": "Markdown",
-    "arguments": [
-      "--date",
-      "--help",
-      "--output"
-    ]
-  },
   "tools/board.py": {
+    "purpose": "Private shortlist",
+    "example": "python tools/board.py --help",
+    "result": "Local board",
+    "next_tools": [],
     "commands": [],
     "input": "CLI arguments",
     "output": "JSON by default",
@@ -120,6 +175,12 @@
     ]
   },
   "tools/brief.py": {
+    "purpose": "PRD, specs, Codex tasks or MVP",
+    "example": "python tools/brief.py \"房務交班清單\"",
+    "result": "Markdown or new directory",
+    "next_tools": [
+      "tools/venture.py"
+    ],
     "commands": [],
     "input": "CLI arguments",
     "output": "Markdown",
@@ -134,6 +195,12 @@
     ]
   },
   "tools/decision.py": {
+    "purpose": "Compare, size markets or track trials",
+    "example": "python tools/decision.py --market sources/market/tw-hotels.json",
+    "result": "JSON",
+    "next_tools": [
+      "tools/venture.py"
+    ],
     "commands": [],
     "input": "CLI arguments",
     "output": "JSON by default",
@@ -142,12 +209,17 @@
       "--feedback",
       "--help",
       "--history",
+      "--ideas",
       "--market",
       "--record",
       "--weights"
     ]
   },
   "tools/venture.py": {
+    "purpose": "Competition, pricing and plan",
+    "example": "python tools/venture.py \"房務交班清單\" --profile docs/founder-example.json",
+    "result": "JSON or new Markdown file with --plan",
+    "next_tools": [],
     "commands": [],
     "input": "CLI arguments",
     "output": "JSON by default",

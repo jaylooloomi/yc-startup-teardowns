@@ -66,9 +66,14 @@ def history(event=None, path=DB):
 
 def adjust(result, trials):
     for row in result["ranking"]:
-        outcomes = {t["plan"]["id"]: t["status"] for t in trials if t["plan"]["title"] == row["title"]}
+        if row["score"] is None:
+            row.update(base_score=None, trials={})
+            continue
+        outcomes = {t["plan"]["id"]: t["status"] for t in trials
+                    if (t["plan"]["idea_id"] == row.get("idea_id") if "idea_id" in t["plan"]
+                        else row.get("idea_kind") != "ai" and t["plan"]["title"] == row["title"])}
         delta = sum({"passed": 5, "failed": -5}.get(v, 0) for v in outcomes.values())
         score = min(100, max(0, row["score"] + min(10, max(-10, delta))))
         row.update(base_score=row["score"], trials=outcomes, score=round(score, 2))
-    result["ranking"].sort(key=lambda r: (-r["score"], r["title"]))
+    result["ranking"].sort(key=lambda r: (r["score"] is None, -(r["score"] or 0), r["title"]))
     return result
