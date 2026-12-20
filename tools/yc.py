@@ -8,7 +8,7 @@ from coverage_yc import expanded
 from opportunities import CONFIG, rank
 from research import DATA, read, records, roster
 
-COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage", "taiwan", "finance", "track", "semantic", "ideas", "transfer", "demand", "dedup", "review", "daily", "vector", "evidence"]
+COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage", "taiwan", "finance", "track", "semantic", "ideas", "transfer", "demand", "dedup", "review", "daily", "vector", "invent", "evidence"]
 
 
 def directory():
@@ -96,6 +96,9 @@ def run(a):
     if cmd == "vector":
         from local_ai import vector_search
         return vector_search(*a.args)
+    if cmd == "invent":
+        from local_ai import invent
+        return invent(a.args[0], a.limit)
     if cmd == "evidence":
         from coverage_yc import commercial
         return [r for r in commercial() if r["slug"] == a.args[0]]
@@ -126,17 +129,21 @@ def run(a):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("command", choices=COMMANDS)
-    p.add_argument("args", nargs="*", help="query, company slug(s), profile path or source topic and target sector")
+    p.add_argument("args", nargs="*", help="query, company slug(s), profile path, daily date or source topic and target sector")
     p.add_argument("--market", choices=["taiwan"], help="double Taiwan weight")
     p.add_argument("--solo", action="store_true", help="double solo weight")
     p.add_argument("--year", type=int)
-    p.add_argument("--limit", "--top", type=int, default=10)
+    p.add_argument("--limit", "--top", type=int)
     p.add_argument("--offset", type=int, default=0)
     p.add_argument("--fields", help="comma-separated keys")
     a = p.parse_args()
+    if a.limit is None:
+        a.limit = 3 if a.command == "invent" else 10
+    if a.command == "invent" and (a.offset or not 1 <= a.limit <= 5):
+        p.error("invent accepts --top 1..5 without --offset")
     if a.command == 'daily' and not a.args:
         a.args = ['today']
-    if len(a.args) != {"semantic": 1, "ideas": 1, "transfer": 2, "demand": 1, "dedup": 1, "review": 1, "daily": 1, "vector": 1, "evidence": 1, "finance": 1, "taiwan": 1, "plan": 1, "graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
+    if len(a.args) != {"semantic": 1, "ideas": 1, "transfer": 2, "demand": 1, "dedup": 1, "review": 1, "daily": 1, "vector": 1, "invent": 1, "evidence": 1, "finance": 1, "taiwan": 1, "plan": 1, "graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
         p.error("wrong number of arguments")
     if not 1 <= a.limit <= 100 or a.offset < 0:
         p.error("limit must be 1..100 and offset nonnegative")

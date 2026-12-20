@@ -37,3 +37,17 @@ class Ideation(unittest.TestCase):
             with patch.object(ai, "request", return_value={"models": [{"name":"model:cloud"}]}):
                 with self.assertRaises(ValueError):
                     ai.installed("model:cloud")
+
+    def test_generated_content(self):
+        script = """
+from local_ai import FIELDS, accepted
+used = set()
+item = dict.fromkeys(FIELDS, "顧客")
+item.update(title="交接提醒", mechanism="匯入記錄後列出未完成事項", stop="少於 3 人採用")
+assert accepted(item, used)
+assert not accepted(item, used)
+assert not accepted(dict(item, title="改名"), used)
+assert not accepted(dict(item, title="https://example.com"), set())
+assert not accepted(dict(item, experiment="missing"), set())
+"""
+        subprocess.run([sys.executable, "-c", script], cwd=ROOT / "tools", check=True)

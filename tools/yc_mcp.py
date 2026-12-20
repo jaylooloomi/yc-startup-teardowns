@@ -156,5 +156,12 @@ def vector_search_ideas(query: str, limit: int = 5) -> list[dict]:
     return vector_search(query)[:limit]
 
 
+@app.tool()
+def invent_ideas(query: str, limit: int = 3) -> list[dict]:
+    """Use installed local Ollama models for fresh cross-sector proposals. Limit 1–5."""
+    from local_ai import invent
+    return invent(query, limit)
+
+
 if __name__ == "__main__":
     app.run(transport="stdio")
