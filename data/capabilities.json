@@ -146,5 +146,16 @@
       "--record",
       "--weights"
     ]
+  },
+  "tools/venture.py": {
+    "commands": [],
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--help",
+      "--idea",
+      "--index",
+      "--prompt"
+    ]
   }
 }

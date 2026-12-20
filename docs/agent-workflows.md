@@ -176,3 +176,7 @@ P29 同時輸出 TASKS.md。可指示 Codex「讀取架構、API 和 TASKS.md，
 ```
 
 lte 表示不高於，gte 表示不低於。safe 為人工查核護欄的結果。違反護欄直接失敗，其餘樣本不足維持未定。每次重測使用新 id。以 `python tools/decision.py --history` 查 UTC 登記時間與判定。資料庫位於 Git 忽略的 experiments/local/，不會核實自報證據。P31 加上 `--feedback` 才依完全相同題名調整排序，每次通過加 5，失敗扣 5，累計調整限正負 10，總分限 0–100。這是研究優先度的編輯假設，不改寫公開分數。
+
+## P35 競品與差異化
+
+`python tools/venture.py "房務交班清單"`。也可改用 P28 的 --idea 或 --prompt。按來源主題精確匹配台灣資料庫，區分直接競品、相鄰工具和替代方案。依各筆 check 比較，策略及驗證門檻均屬提案。AI 跨題參考只代表候選範圍。

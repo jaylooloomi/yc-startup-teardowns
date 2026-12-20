@@ -81,3 +81,11 @@ class Delivery(unittest.TestCase):
         self.assertRaises(ValueError, history, r, self.out)
         result = adjust(dict(ranking=[dict(title="x", score=50)]), trials)
         self.assertEqual(result["ranking"][0]["score"], 55)
+
+    def test_competition(self):
+        from venture import competition
+        result = competition(self.b)
+        self.assertEqual(result["direct_match"], "unknown")
+        self.assertIn("TRAIWAN", [x["name"] for x in result["candidates"]])
+        self.assertEqual(competition(dict(self.b, seed="missing"))["candidates"], [])
+        self.assertTrue(competition(dict(self.b, seeds=["missing", self.b["seed"]]))["candidates"])
