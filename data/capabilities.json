@@ -58,7 +58,8 @@
       "graph",
       "plan",
       "coverage",
-      "taiwan"
+      "taiwan",
+      "finance"
     ],
     "input": "CLI arguments",
     "output": "JSON by default",

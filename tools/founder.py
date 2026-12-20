@@ -1,5 +1,6 @@
 """Offline scenario generation. Assumptions are planning inputs, not forecasts."""
 import math
+from economics import scenario
 
 from graph import NEEDS
 from research import ROOT, read
@@ -10,6 +11,8 @@ BUYERS = {"B2B": "business", "B2C": "consumer", "B2G": "government", "mixed": "m
 
 
 def plans(profile):
+    if 'finance' in profile:
+        scenario(profile)
     rows = {r["slug"]: r for r in records()}
     for key in ("team_size", "development_weeks", "budget_twd", "target_mrr_twd", "price_twd"):
         if type(profile.get(key)) is not int or profile[key] <= 0:
@@ -39,7 +42,7 @@ def plans(profile):
                            inferred_buyer=r["customer"], inferred_model=r["revenue_model"],
                            commercial_pages=evidence.get(r["slug"], [])) for r in peers]
         local = competitors(title)
-        result.append(dict(title=title, priority=priority, base_score=t["score"], weights=t["weights"],
+        result.append(dict(title=title, priority=priority, finance=scenario(profile, cash) if 'finance' in profile else None, base_score=t["score"], weights=t["weights"],
                            matched_signals=fit, signals_possible=2 * len(peers), priced=t["priced"],
                            hypothesis=need, user=user, references=references,
                            local_competition=dict(status="candidates" if local else "unknown",

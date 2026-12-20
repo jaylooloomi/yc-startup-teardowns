@@ -24,3 +24,7 @@ python tools/yc.py plan docs/founder-example.json --top 10
 - 30 天為人工輔助驗證期。references 列 YC 與已收錄的商業來源。台灣競品依已收錄的候選方案列示，未涵蓋的市場標為 unknown。沒有自動聯絡客戶或寫入實驗結果。
 
 執行 `python tools/agent_index.py --check` 檢查索引與關聯資料是否同步。
+
+## P9 每月財務情境
+
+`python tools/yc.py finance docs/founder-example.json`。finance 為示例假設，刪除此區塊仍可 plan。CAC 為同期獲客支出除以新客數，單戶月毛利為月價減變動成本，簡單 CAC 回收月數未計流失。月流失率以基點輸入（400 為 4%），毛利 LTV 假設固定流失率，不折現。穩態每戶貢獻再扣補回流失客戶的預期成本，固定月費除以貢獻向上取整得到損平戶數。回收期假設立即達目標戶數，以初始獲客費加開發現金除以穩態月餘額。單獨 finance 開發費為零，plan 按題目計入。無法估算或無正貢獻時相關指標為 null。未含稅、成長期、資金成本或未列入的工資。

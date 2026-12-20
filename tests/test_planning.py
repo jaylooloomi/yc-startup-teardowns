@@ -1,0 +1,24 @@
+import unittest
+
+from tools.economics import scenario
+
+
+class Planning(unittest.TestCase):
+    def test_economics(self):
+        costs = dict(acquisition_twd=3000, new_accounts=3, monthly_churn_bps=500,
+                     fixed_monthly_twd=1000, variable_per_account_twd=100)
+        p = dict(finance=costs, price_twd=500, target_mrr_twd=2001)
+        r = scenario(p, 1000)
+        self.assertEqual(r["target_accounts"], 5)
+        self.assertEqual(r["gross_ltv_twd"], 8000)
+        self.assertEqual(r["steady_break_even_accounts"], 3)
+        self.assertEqual(r["monthly_surplus_twd"], 750)
+        self.assertEqual(r["setup_plus_acquisition_payback_months"], 8)
+        costs["new_accounts"] = 0
+        self.assertIsNone(scenario(p)["cac_twd"])
+        costs.update(monthly_churn_bps=0, variable_per_account_twd=600)
+        self.assertIsNone(scenario(p)["gross_ltv_twd"])
+        self.assertIsNone(scenario(p)["steady_break_even_accounts"])
+        costs["monthly_churn_bps"] = 10001
+        with self.assertRaises(ValueError):
+            scenario(p)
