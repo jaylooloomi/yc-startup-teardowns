@@ -13,7 +13,7 @@ python tools/opportunities.py --config data/opportunity-rules.json --build repor
 python -m unittest discover -s tests
 ```
 
-權重順序固定為下表順序，每項 0–100 的整數，至少一項大於零。第一行輸出 Markdown。第二行在 build 產生自訂權重的 Markdown、JSON 與離線 HTML。第三行重建已發布的預設排名。GitHub Actions 也會在 research 產物中提供三份輸出。
+權重順序固定為下表順序，每項 0–100 的整數，至少一項大於零。第一行輸出 Markdown。第二行在 build 產生自訂權重的 Markdown、JSON 與離線 HTML。第三行重建已發布的預設排名。
 
 ## 五個維度
 
