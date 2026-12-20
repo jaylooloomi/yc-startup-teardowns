@@ -1,0 +1,27 @@
+import importlib.util
+from pathlib import Path
+import sys
+import unittest
+
+
+@unittest.skipUnless(importlib.util.find_spec("mcp"), "optional MCP SDK")
+class Server(unittest.IsolatedAsyncioTestCase):
+    async def test_stdio(self):
+        from mcp import ClientSession, StdioServerParameters
+        from mcp.client.stdio import stdio_client
+        import os
+        script = Path(__file__).resolve().parents[1] / "tools/yc_mcp.py"
+        params = StdioServerParameters(command=sys.executable, args=[str(script)],
+                                       env={"PYTHONPATH": os.getenv("PYTHONPATH", "")})
+        cases = dict(search_companies=dict(query="plyxl"), get_company=dict(slug="plyxl"),
+                     compare_companies=dict(first="plyxl", second="operon"),
+                     find_similar_companies=dict(slug="atlia"), discover_pain_points={},
+                     get_market_trends=dict(year=2026), rank_opportunities={},
+                     generate_mvp_plan=dict(title="房務交班清單"), get_evidence=dict(slug="atlia"))
+        async with stdio_client(params) as streams, ClientSession(*streams) as client:
+            await client.initialize()
+            self.assertEqual(set(cases), {t.name for t in (await client.list_tools()).tools})
+            for name, args in cases.items():
+                result = await client.call_tool(name, args)
+                self.assertFalse(result.isError, result.content)
+                self.assertTrue(result.content, name)

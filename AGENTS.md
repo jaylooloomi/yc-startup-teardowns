@@ -37,3 +37,7 @@ Use `python tools/yc.py graph atlia` or a topic title to join [hypotheses](data/
 - [mvp-planning](skills/mvp-planning/SKILL.md) — Define an MVP for a selected opportunity.
 
 - [market-validation](skills/market-validation/SKILL.md) — Design a falsifiable customer validation experiment.
+
+## Optional local MCP
+
+Install in a virtual environment with `python -m pip install -r requirements-mcp.txt`. Configure a stdio client with the absolute virtual environment Python executable as command and the absolute path to `tools/yc_mcp.py` as its only argument. No network listener or API keys. Discover tools via tools/list. Run `python -m unittest discover -s tests -p test_mcp.py` for a real stdio handshake.
