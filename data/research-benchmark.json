@@ -1,0 +1,92 @@
+[
+  {
+    "id": "plyxl.industry",
+    "kind": "company",
+    "query": "plyxl",
+    "field": "industry",
+    "value": "manufacturing",
+    "source": "https://www.ycombinator.com/companies/plyxl",
+    "as_of": "2026-12-20"
+  },
+  {
+    "id": "plyxl.revenue_model",
+    "kind": "company",
+    "query": "plyxl",
+    "field": "revenue_model",
+    "value": "unknown",
+    "source": "https://www.ycombinator.com/companies/plyxl",
+    "as_of": "2026-12-20"
+  },
+  {
+    "id": "agentweb.agent_role",
+    "kind": "company",
+    "query": "agentweb",
+    "field": "agent_role",
+    "value": "infrastructure",
+    "source": "https://www.ycombinator.com/companies/agentweb",
+    "as_of": "2026-12-20"
+  },
+  {
+    "id": "atlia.revenue_model",
+    "kind": "company",
+    "query": "atlia",
+    "field": "revenue_model",
+    "value": "transaction",
+    "source": "https://www.ycombinator.com/companies/atlia",
+    "as_of": "2026-12-20"
+  },
+  {
+    "id": "whip.directory_slug",
+    "kind": "company",
+    "query": "whip",
+    "field": "directory_slug",
+    "value": "tensorfuse",
+    "source": "https://www.ycombinator.com/companies/whip",
+    "as_of": "2026-12-20"
+  },
+  {
+    "id": "whip.revenue_model",
+    "kind": "company",
+    "query": "whip",
+    "field": "revenue_model",
+    "value": null,
+    "source": "https://www.ycombinator.com/companies/whip",
+    "as_of": "2026-12-20"
+  },
+  {
+    "id": "滿房寶.price_twd",
+    "kind": "taiwan",
+    "query": "滿房寶",
+    "field": "price_twd",
+    "value": 9900,
+    "source": "https://room.fullinn.tw/pms/",
+    "as_of": "2026-12-20"
+  },
+  {
+    "id": "Jobdone.price_twd",
+    "kind": "taiwan",
+    "query": "Jobdone",
+    "field": "price_twd",
+    "value": null,
+    "source": "https://home.jobdone.cc/features/drawing-management.html",
+    "as_of": "2026-12-20"
+  },
+  {
+    "id": "TRAIWAN.terms",
+    "kind": "taiwan",
+    "query": "TRAIWAN",
+    "field": "terms",
+    "value": "通路整合 1–4 房／年",
+    "source": "https://pms.traiwan.com/price.php",
+    "as_of": "2026-12-20"
+  },
+  {
+    "id": "戰國策.relation",
+    "kind": "taiwan",
+    "query": "戰國策",
+    "field": "relation",
+    "value": "direct",
+    "source": "https://livechat.com.tw/pricing/",
+    "as_of": "2026-12-20"
+  }
+]

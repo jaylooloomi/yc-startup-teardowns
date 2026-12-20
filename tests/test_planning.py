@@ -43,3 +43,26 @@ class Planning(unittest.TestCase):
         self.assertEqual(change["rank_gain"], 0)
         changed, = compare(old, state("A", 20, 2))
         self.assertNotIn("rank_gain", changed)
+
+    def test_missing_and_incorrect_references(self):
+        from tools.benchmark import CASES, grade
+        answers = {r["id"]: {k: r[k] for k in ("value", "source", "as_of")} for r in CASES}
+        self.assertEqual(grade(answers)["success_pct"], 100)
+        missing = next(c["id"] for c in CASES if c["value"] is None)
+        del answers[missing]["value"]
+        answers[CASES[0]["id"]]["source"] = "unrelated"
+        self.assertEqual(grade(answers)["passed"], len(CASES)-2)
+
+    def test_profile_and_finance_commands(self):
+        import subprocess
+        import json
+        import sys
+        from tools.research import ROOT
+        def run(cmd, profile):
+            return json.loads(subprocess.check_output([sys.executable, "tools/yc.py", cmd,
+                              "docs/founder-" + profile + ".json", "--top", "1"], cwd=ROOT))["items"][0]
+        baseline = run("finance", "example")
+        personal = run("plan", "personalized")
+        self.assertEqual(personal["finance"]["cac_twd"], baseline["cac_twd"])
+        self.assertGreater(personal["founder_fit"]["delta"], 0)
+        self.assertEqual(personal["finance"]["target_accounts"], personal["scenario"]["accounts"])

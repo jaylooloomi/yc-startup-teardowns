@@ -74,5 +74,16 @@
       "--top",
       "--year"
     ]
+  },
+  "tools/benchmark.py": {
+    "commands": [],
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--answers",
+      "--help",
+      "--mcp",
+      "--tasks"
+    ]
   }
 }

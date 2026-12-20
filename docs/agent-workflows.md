@@ -36,3 +36,15 @@ python tools/yc.py plan docs/founder-example.json --top 10
 ## P11 版本追蹤
 
 `python tools/yc.py track --fields title,status,baseline,rank_gain` 查看最近一次不同快照。完整歷史由 Git 留存，日、週、月工作與推送自動產生 opportunity-changes.json。比較現有排名與第一父系中最近的不同版本，包含新增與移除、分數、公司名單、計價證據筆數及台灣方案價格條件。排名增益為舊名次減新名次。權重或版本不同時不計差值。baseline_local 為 false 表示舊版沒有本地資料。沒有可比歷史時 baseline 為 null。只追蹤專案已更新的公開資料，沒有自動抓取市場報價。
+
+## P12 研究任務評測
+
+`python tools/benchmark.py --mcp` 以相同十題各自呼叫 CLI 與 MCP，核對 6 項公司資料及 4 項台灣方案資料，包含 unknown 與 null。省略 --mcp 只跑 CLI。輸出每個欄位正確題數、三欄全對的通過率、未通過題號和原因。日常 CI 會將結果存入 research-quality.json。這是固定快照的檢索正確性，無法代表所有研究的正確率。
+
+跨 Agent 比較請分別在隔離環境提供 `python tools/benchmark.py --tasks` 的題目及查詢工具，不提供答案檔。要求按 kind 及 query 找到記錄，回答 field 的值、原始來源與 as_of。每個 Agent 交回一份 UTF-8 JSON，以下為單題格式。
+
+```json
+{"example.field":{"value":null,"source":"https://example.org/","as_of":"2026-12-20"}}
+```
+
+`python tools/benchmark.py --answers a.json b.json` 分別評分，未作答、證據不符或日期錯誤都算失敗，退出碼 1。保留原始回覆、模型版本和設定於私人目錄。更新參考快照時人工複核 data/research-benchmark.json，避免用待測輸出覆寫答案。

@@ -57,3 +57,5 @@ MIT — free to use, modify, and use commercially; just keep the author credit a
 See [LICENSE](LICENSE). Author: jaylooloomi · Repo: https://github.com/jaylooloomi/yc-startup-teardowns
 
 [Founder scenarios and CLI examples](docs/agent-workflows.md) — `python tools/yc.py plan docs/founder-example.json --top 10`
+
+[P9–P12 · Finance, founder fit, change tracking and evaluation](docs/agent-workflows.md) · [Example profile](docs/founder-personalized.json)
