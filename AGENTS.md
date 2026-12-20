@@ -47,3 +47,5 @@ Install in a virtual environment with `python -m pip install -r requirements-mcp
 Use `python tools/yc.py coverage --fields slug,industry,customer,layer` for [expanded coverage](reports/coverage.md). Only trends and research.py retain the historical sample denominator. Ranking and graph use the expanded pool plus W27.
 
 Use `python tools/yc.py taiwan 房務` or MCP taiwan_competitors for [Taiwan alternatives](reports/taiwan.md). Preserve price terms, relationship and source URL.
+
+See [P9–P12](docs/agent-workflows.md) for finance, personal ranking, tracking and research evaluation. Keep private profiles and model outputs outside the repository. Use `python tools/benchmark.py --mcp` for interface checks.

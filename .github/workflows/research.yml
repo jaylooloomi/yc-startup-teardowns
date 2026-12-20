@@ -31,6 +31,9 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
         run: |
           mkdir build
+          python tools/tracker.py > build/opportunity-changes.json
+          python tools/benchmark.py --mcp > build/research-quality.json
+          python tools/yc.py plan docs/founder-personalized.json > build/example-plan.json
           python tools/research.py report > build/cohorts.md
           python tools/commercial_report.py > build/commercial.md
           python tools/opportunities.py --build build

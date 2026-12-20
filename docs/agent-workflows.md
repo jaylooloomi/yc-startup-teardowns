@@ -24,3 +24,27 @@ python tools/yc.py plan docs/founder-example.json --top 10
 - 30 天為人工輔助驗證期。references 列 YC 與已收錄的商業來源。台灣競品依已收錄的候選方案列示，未涵蓋的市場標為 unknown。沒有自動聯絡客戶或寫入實驗結果。
 
 執行 `python tools/agent_index.py --check` 檢查索引與關聯資料是否同步。
+
+## P9 每月財務情境
+
+`python tools/yc.py finance docs/founder-example.json`。finance 為示例假設，刪除此區塊仍可 plan。CAC 為同期獲客支出除以新客數，單戶月毛利為月價減變動成本，簡單 CAC 回收月數未計流失。月流失率以基點輸入（400 為 4%），毛利 LTV 假設固定流失率，不折現。穩態每戶貢獻再扣補回流失客戶的預期成本，固定月費除以貢獻向上取整得到損平戶數。回收期假設立即達目標戶數，以初始獲客費加開發現金除以穩態月餘額。單獨 finance 開發費為零，plan 按題目計入。無法估算或無正貢獻時相關指標為 null。未含稅、成長期、資金成本或未列入的工資。
+
+## P10 個人化推薦
+
+`python tools/yc.py plan docs/founder-personalized.json --fields title,priority,founder_fit --top 3`。複製示例到專案外，僅填角色與領域，不放客戶姓名。skills 選 audio、vision、data、automation 或 text，依題目關鍵字估計主要技能。contacts 比對使用者職稱，interests 比對題名，皆為子字串。industries 依分類代碼精確比對候選公司最常見的兩個具體產業。每個已填且能比較的面向占 7.5%，命中為滿分，未命中為零，剩餘沿用原分。founder_fit 提供調整前分數、差值、比對目標及命中詞。未填保留原排名。
+
+## P11 版本追蹤
+
+`python tools/yc.py track --fields title,status,baseline,rank_gain` 查看最近一次不同快照。完整歷史由 Git 留存，日、週、月工作與推送自動產生 opportunity-changes.json。比較現有排名與第一父系中最近的不同版本，包含新增與移除、分數、公司名單、計價證據筆數及台灣方案價格條件。排名增益為舊名次減新名次。權重或版本不同時不計差值。baseline_local 為 false 表示舊版沒有本地資料。沒有可比歷史時 baseline 為 null。只追蹤專案已更新的公開資料，沒有自動抓取市場報價。
+
+## P12 研究任務評測
+
+`python tools/benchmark.py --mcp` 以相同十題各自呼叫 CLI 與 MCP，核對 6 項公司資料及 4 項台灣方案資料，包含 unknown 與 null。省略 --mcp 只跑 CLI。輸出每個欄位正確題數、三欄全對的通過率、未通過題號和原因。日常 CI 會將結果存入 research-quality.json。這是固定快照的檢索正確性，無法代表所有研究的正確率。
+
+跨 Agent 比較請分別在隔離環境提供 `python tools/benchmark.py --tasks` 的題目及查詢工具，不提供答案檔。要求按 kind 及 query 找到記錄，回答 field 的值、原始來源與 as_of。每個 Agent 交回一份 UTF-8 JSON，以下為單題格式。
+
+```json
+{"example.field":{"value":null,"source":"https://example.org/","as_of":"2026-12-20"}}
+```
+
+`python tools/benchmark.py --answers a.json b.json` 分別評分，未作答、證據不符或日期錯誤都算失敗，退出碼 1。保留原始回覆、模型版本和設定於私人目錄。更新參考快照時人工複核 data/research-benchmark.json，避免用待測輸出覆寫答案。

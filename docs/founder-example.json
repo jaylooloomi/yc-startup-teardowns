@@ -6,5 +6,12 @@
   "preferred_model": "subscription",
   "preferred_customer": "B2B",
   "target_mrr_twd": 100000,
-  "price_twd": 1990
+  "price_twd": 1990,
+  "finance": {
+    "acquisition_twd": 15000,
+    "new_accounts": 5,
+    "monthly_churn_bps": 400,
+    "fixed_monthly_twd": 25000,
+    "variable_per_account_twd": 390
+  }
 }
