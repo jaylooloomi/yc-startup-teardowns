@@ -8,7 +8,7 @@ from coverage_yc import expanded
 from opportunities import CONFIG, rank
 from research import DATA, read, records, roster
 
-COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage", "taiwan", "finance", "track"]
+COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage", "taiwan", "finance", "track", "evidence"]
 
 
 def directory():
@@ -72,6 +72,9 @@ def run(a):
         return [dict(view=name, **r) for name in ("problems", "personas", "workflows", "solutions",
                 "competitors", "opportunities", "relationships") for r in read(DATA / (name + ".json"))
                 if r.get("slug") == key or r.get("topic") in names or r.get("topic") == key]
+    if cmd == "evidence":
+        from coverage_yc import commercial
+        return [r for r in commercial() if r["slug"] == a.args[0]]
     if cmd == "track":
         from tracker import track
         report = track()
@@ -107,7 +110,7 @@ def main():
     p.add_argument("--offset", type=int, default=0)
     p.add_argument("--fields", help="comma-separated keys")
     a = p.parse_args()
-    if len(a.args) != {"finance": 1, "taiwan": 1, "plan": 1, "graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
+    if len(a.args) != {"evidence": 1, "finance": 1, "taiwan": 1, "plan": 1, "graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
         p.error("wrong number of arguments")
     if not 1 <= a.limit <= 100 or a.offset < 0:
         p.error("limit must be 1..100 and offset nonnegative")

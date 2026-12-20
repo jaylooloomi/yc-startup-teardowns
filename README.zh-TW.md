@@ -2,7 +2,7 @@
 
 <!-- agent-stats --> catalog 6417 · reviewed 9 · taiwan 68 · coverage 3189 · sample 680 · topics 100 · teardowns 17 · W27 union 34
 
-[Agent guide](llms.txt)
+[Agent 指南](llms.txt) · [創業選題室](docs/index.html) — 下載單一 HTML 檔後直接用瀏覽器開啟。
 
 **想不到要做什麼？讓 Agent 拆解一家 YC 新創，把值得借的做法變成一個可驗證的新點子。**
 

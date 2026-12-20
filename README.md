@@ -8,7 +8,7 @@
 
 <!-- agent-stats --> catalog 6417 · reviewed 9 · taiwan 68 · coverage 3189 · sample 680 · topics 100 · teardowns 17 · W27 union 34
 
-[Agent guide](llms.txt)
+[Agent guide](llms.txt) · [Idea studio](docs/index.html) — download this single HTML file and open it locally.
 
 ![Startup evidence cards break into product features and become an experiment](docs/images/yc-teardowns-hero.png)
 

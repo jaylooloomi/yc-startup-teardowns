@@ -48,3 +48,11 @@ python tools/yc.py plan docs/founder-example.json --top 10
 ```
 
 `python tools/benchmark.py --answers a.json b.json` 分別評分，未作答、證據不符或日期錯誤都算失敗，退出碼 1。保留原始回覆、模型版本和設定於私人目錄。更新參考快照時人工複核 data/research-benchmark.json，避免用待測輸出覆寫答案。
+
+## P13–P15 創業選題室
+
+下載 [index.html](index.html)，直接以瀏覽器開啟。先選預算、技能與客群，再調整財務假設。預設情境為台灣、單人、B2B、訂閱制。開啟題目可查閱 YC 案例與 [台灣可比較方案](../reports/taiwan.md)。點「複製提問」後，檢查內容再貼到自己的 Agent。頁面不會代為送出，也不需要 API 金鑰。
+
+例如「我會 Python，認識會計師，預算五萬元，四週內可以驗證哪些需求？請先比較三個現有題目，再延伸兩個新假設，列出第一位訪談對象、公開依據與放棄條件。」
+
+用 `python tools/yc.py evidence resend` 或 MCP get_evidence 查核 [計費證據](../reports/coverage.md)。更新後依序執行 `python tools/opportunities.py --build reports`、`python tools/agent_index.py`、`python tools/studio.py`。CI 會檢查網站同步並附上 index.html。

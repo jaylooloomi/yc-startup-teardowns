@@ -32,3 +32,15 @@ class Expansion(unittest.TestCase):
         covered = {t for row in rows for t in row["topics"]}
         self.assertEqual(covered, topics)
         self.assertTrue(all(t["title"] in covered for t in top))
+
+    def test_studio(self):
+        import json
+        import subprocess
+        import sys
+        from tools.research import ROOT
+        doc = (ROOT / "docs/index.html").read_text(encoding="utf8")
+        rows = json.loads(doc.split("const {rows,profile}=")[1].split(";\n")[0])["rows"]
+        self.assertEqual(len(rows), 100)
+        self.assertTrue(all(r["local_competition"]["candidates"] for r in rows))
+        raw = subprocess.check_output([sys.executable, "tools/yc.py", "evidence", "resend"], cwd=ROOT)
+        self.assertIn("https://resend.com/pricing", json.loads(raw)["items"][0]["pages"])
