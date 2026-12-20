@@ -41,3 +41,11 @@ class Delivery(unittest.TestCase):
         cards = (self.out / "TASKS.md").read_text("utf8")
         self.assertEqual(cards.count("## [ ]"), 6)
         self.assertIn("前置項目 T5", cards)
+
+    def test_matrix(self):
+        from decision import matrix, KEYS
+        titles = [self.b["title"], "demo"]
+        custom = {"demo": dict.fromkeys(KEYS, 1)}
+        r = matrix(titles, [1, 0, 0, 0, 0], custom)["ranking"]
+        self.assertEqual([100, 20], [x["score"] for x in r])
+        self.assertRaises(ValueError, matrix, titles, [0]*5, custom)

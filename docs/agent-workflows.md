@@ -150,3 +150,7 @@ python tools/brief.py "住客特殊需求・新人演練" --output build/idea.md
 ## P30 Codex 任務
 
 P29 同時輸出 TASKS.md。可指示 Codex「讀取架構、API 和 TASKS.md，按順序完成 T1 到 T6，每項回報驗收結果」。
+
+## P31 決策矩陣
+
+`python tools/decision.py "房務交班清單" "新點子" --custom scores.json --weights 3 2 1 2 1`。scores.json 範例為 `{"新點子":{"ease":3,"payment":2,"space":4,"taiwan":5,"solo":3}}`。依序表示容易開發、付費訊號、競爭空間、台灣適用、個人可做，各 1–5 分，越高越有利。預設等權，以各分數除以 5 再加權換算百分制。分數相同依名稱排序。
