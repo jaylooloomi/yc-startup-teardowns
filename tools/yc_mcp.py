@@ -173,5 +173,105 @@ def draft_prd(title: str) -> dict:
     return brief(title)
 
 
+@app.tool()
+def exchange_ideas(ideas: list[str | dict]) -> dict:
+    """Normalize catalog titles or saved proposals into Idea v1 items."""
+    from idea_exchange import normalize
+    items = [normalize(r) for r in ideas]
+    if not items or len({r["idea_id"] for r in items}) != len(items):
+        raise ValueError("Provide distinct ideas")
+    return dict(items=items)
+
+
+@app.tool()
+def product_files(idea: str | dict, scaffold: bool = False) -> dict:
+    """Return PRD, SQL, API and Codex tasks as filename-to-text. Optionally include MVP source."""
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from brief import resolve_item, markdown
+    from delivery import bundle, scaffold as build
+    b = resolve_item(idea)
+    with TemporaryDirectory() as folder:
+        path = Path(folder) / "product"
+        (build if scaffold else bundle)(b, path, markdown(b))
+        return {f.name: f.read_text("utf8") for f in sorted(path.iterdir())}
+
+
+@app.tool()
+def evaluate_trials(events: list[dict]) -> dict:
+    """Replay supplied plan/result events in order. No access to the private trial log."""
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from trials import history
+    with TemporaryDirectory() as folder:
+        rows = []
+        for event in events:
+            rows = history(event, Path(folder) / "replay.sqlite")
+        return dict(items=rows, persisted=False)
+
+
+@app.tool()
+def compare_ideas(ideas: list[str | dict], weights: list[int] | None = None,
+                  custom: dict | None = None, events: list[dict] | None = None) -> dict:
+    """Score titles or Idea v1 items. Weights follow ease, payment, space, taiwan, solo."""
+    from decision import matrix
+    from trials import adjust
+    result = matrix([i for i in ideas if isinstance(i, str)], [1]*5 if weights is None else weights,
+                    custom or {}, [i for i in ideas if isinstance(i, dict)])
+    return adjust(result, evaluate_trials(events)["items"]) if events else result
+
+
+@app.tool()
+def size_market(data: dict) -> dict:
+    """Estimate TAM/SAM/SOM from scope, HTTPS source, period, units and pricing assumptions."""
+    from decision import market
+    return market(data)
+
+
+@app.tool()
+def venture_plan(idea: str | dict, profile: dict | None = None, market_data: dict | None = None) -> dict:
+    """Generate competition, pricing and Markdown plan. Omitted profile uses example assumptions."""
+    from brief import resolve_item
+    from venture import competition, business, plan
+    b = resolve_item(idea)
+    inputs = read(ROOT / "docs/founder-example.json") if profile is None else profile
+    result = dict(title=b["title"], competition=competition(b), business=business(b, inputs),
+                  example_profile=profile is None)
+    result["markdown"] = plan(b, result, inputs, market_data)
+    return result
+
+
+@app.tool()
+def research_snapshot(view: str = "status", key: str = "", offset: int = 0, limit: int = 10) -> dict:
+    """Page through status, coverage, track or graph. Graph requires a topic or slug as key."""
+    from argparse import Namespace
+    from yc import run
+    if view not in ("status", "coverage", "track", "graph") or (view == "graph") != bool(key):
+        raise ValueError("Use status, coverage, track or graph with a key only for graph")
+    if offset < 0 or not 1 <= limit <= 100:
+        raise ValueError("Invalid pagination")
+    rows = run(Namespace(command=view, args=[key]))
+    return dict(total=len(rows), offset=offset, items=rows[offset:offset+limit])
+
+
+@app.tool()
+def founder_scenarios(profile: dict, limit: int = 3) -> dict:
+    """Rank feasible founder plans from an inline profile, plus finance when provided."""
+    from founder import plans
+    from economics import scenario
+    if not 1 <= limit <= 100:
+        raise ValueError("Invalid limit")
+    rows = plans(profile)
+    return dict(total=len(rows), items=rows[:limit], finance=scenario(profile) if "finance" in profile else None)
+
+
+@app.tool()
+def startup_research(query: str, limit: int = 5, full: bool = False, weights: list[int] | None = None,
+                     profile: dict | None = None, market_data: dict | None = None) -> dict:
+    """Offline ranked shortlist, demand, overlap and risks. Full adds PRD, finance and Markdown plan."""
+    from startup import startup
+    return startup(query, limit, full, weights, profile, market_data)
+
+
 if __name__ == "__main__":
     app.run(transport="stdio")

@@ -11,6 +11,16 @@ from research import DATA, read, records, roster
 COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage", "taiwan", "finance", "track", "semantic", "ideas", "transfer", "demand", "dedup", "review", "daily", "vector", "invent", "prd", "evidence"]
 
 
+# Only dispatch known scripts beside this file. Preserve their native output and exit codes.
+ROUTES = {
+    "source": "find_source", "research": "research", "ranking": "opportunities",
+    "board": "board", "exchange": "idea_exchange", "brief": "brief",
+    "decision": "decision", "venture": "venture", "benchmark": "benchmark",
+    "daily-report": "daily", "startup": "startup", "brainstorm": "startup",
+}
+COMMANDS.extend(ROUTES)
+
+
 def directory():
     sample = {(r["batch"], r["slug"]): r for r in expanded()}
     for b in read(DATA / "catalog/index.json")["batches"]:
@@ -130,7 +140,12 @@ def run(a):
 
 
 def main():
-    p = argparse.ArgumentParser(description=__doc__)
+    if len(sys.argv) > 1 and sys.argv[1] in ROUTES:
+        import subprocess
+        from pathlib import Path
+        script = Path(__file__).resolve().with_name(ROUTES[sys.argv[1]] + ".py")
+        raise SystemExit(subprocess.call([sys.executable, "-X", "utf8", str(script), *sys.argv[2:]]))
+    p = argparse.ArgumentParser(description=__doc__, epilog="Use yc.py COMMAND --help for delegated tools.")
     p.add_argument("command", choices=COMMANDS)
     p.add_argument("args", nargs="*", help="query, company slug(s), profile path, daily date or source topic and target sector")
     p.add_argument("--market", choices=["taiwan"], help="double Taiwan weight")

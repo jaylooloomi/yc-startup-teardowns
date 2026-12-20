@@ -1,4 +1,30 @@
 {
+  "tools/startup.py": {
+    "purpose": "Research, rank and draft a plan",
+    "example": "python tools/startup.py \"台灣小型旅館\" --full",
+    "result": "JSON or new directory",
+    "next_tools": [
+      "tools/decision.py",
+      "tools/brief.py"
+    ],
+    "commands": [],
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--full",
+      "--help",
+      "--market",
+      "--output",
+      "--profile",
+      "--top",
+      "--weights"
+    ],
+    "entry": "python tools/yc.py startup",
+    "aliases": [
+      "startup",
+      "brainstorm"
+    ]
+  },
   "tools/idea_exchange.py": {
     "purpose": "Normalize titles and saved ideas",
     "example": "python tools/idea_exchange.py \"房務交班清單\"",
@@ -15,7 +41,8 @@
       "--help",
       "--input",
       "--output"
-    ]
+    ],
+    "entry": "python tools/yc.py exchange"
   },
   "tools/find_source.py": {
     "purpose": "Locate dated YC records",
@@ -34,7 +61,8 @@
       "--help",
       "--list-batches",
       "--role"
-    ]
+    ],
+    "entry": "python tools/yc.py source"
   },
   "tools/research.py": {
     "purpose": "Audit cohort evidence",
@@ -62,7 +90,8 @@
       "--revenue-model",
       "--training-supplier",
       "--year"
-    ]
+    ],
+    "entry": "python tools/yc.py research"
   },
   "tools/opportunities.py": {
     "purpose": "Inspect scoring rules",
@@ -79,7 +108,8 @@
       "--config",
       "--help",
       "--weights"
-    ]
+    ],
+    "entry": "python tools/yc.py ranking"
   },
   "tools/yc.py": {
     "purpose": "Search and brainstorm",
@@ -112,7 +142,19 @@
       "vector",
       "invent",
       "prd",
-      "evidence"
+      "evidence",
+      "source",
+      "research",
+      "ranking",
+      "board",
+      "exchange",
+      "brief",
+      "decision",
+      "venture",
+      "benchmark",
+      "daily-report",
+      "startup",
+      "brainstorm"
     ],
     "input": "CLI arguments",
     "output": "JSON by default",
@@ -141,7 +183,8 @@
       "--date",
       "--help",
       "--output"
-    ]
+    ],
+    "entry": "python tools/yc.py daily-report"
   },
   "tools/benchmark.py": {
     "purpose": "Check retrieval accuracy",
@@ -156,7 +199,8 @@
       "--help",
       "--mcp",
       "--tasks"
-    ]
+    ],
+    "entry": "python tools/yc.py benchmark"
   },
   "tools/board.py": {
     "purpose": "Private shortlist",
@@ -172,7 +216,8 @@
       "--note",
       "--rating",
       "--state"
-    ]
+    ],
+    "entry": "python tools/yc.py board"
   },
   "tools/brief.py": {
     "purpose": "PRD, specs, Codex tasks or MVP",
@@ -192,7 +237,8 @@
       "--prompt",
       "--scaffold",
       "--spec"
-    ]
+    ],
+    "entry": "python tools/yc.py brief"
   },
   "tools/decision.py": {
     "purpose": "Compare, size markets or track trials",
@@ -213,7 +259,8 @@
       "--market",
       "--record",
       "--weights"
-    ]
+    ],
+    "entry": "python tools/yc.py decision"
   },
   "tools/venture.py": {
     "purpose": "Competition, pricing and plan",
@@ -231,6 +278,7 @@
       "--plan",
       "--profile",
       "--prompt"
-    ]
+    ],
+    "entry": "python tools/yc.py venture"
   }
 }

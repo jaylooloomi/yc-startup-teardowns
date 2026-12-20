@@ -16,3 +16,5 @@
 - [Example venture plan](reports/venture-example.md) — hypothetical scenarios only. Use local CLI for artifact creation.
 
 - [Idea exchange v1](data/idea.schema.json) — P38–P40. Keep full items including idea_id. Compare via decision.py --ideas FILE. See [agent instructions](AGENTS.md) for generation and handoff.
+
+- [Unified CLI and MCP research](docs/agent-workflows.md) — python tools/yc.py startup QUERY --full or startup_research.

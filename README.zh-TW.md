@@ -1,5 +1,7 @@
 # YC 新創拆解｜給 Agent 用的研究工具
 
+[P41–P43 · CLI / MCP](docs/agent-workflows.md) · `python tools/yc.py startup "台灣小型旅館" --full --top 3`
+
 <!-- agent-stats --> catalog 6417 · reviewed 9 · taiwan 68 · coverage 3189 · sample 680 · demand 101 · topics 100 · teardowns 17 · W27 union 34
 
 [Agent 指南](llms.txt) · [創業選題室](docs/index.html) — 下載單一 HTML 檔後直接用瀏覽器開啟。

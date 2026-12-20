@@ -166,3 +166,36 @@ class Delivery(unittest.TestCase):
             self.assertIn(name, entry["example"])
             self.assertTrue(set(entry["next_tools"]) <= routes.keys())
             self.assertTrue(entry["purpose"] and entry["result"])
+
+    def test_unified_cli(self):
+        import subprocess
+        from research import ROOT
+        from yc import ROUTES
+        cli = [sys.executable, str(ROOT / "tools/yc.py")]
+        for name in ROUTES:
+            subprocess.run(cli + [name, "--help"], check=True, stdout=subprocess.PIPE)
+        subprocess.run(cli + ["exchange", self.b["title"], "住客特殊需求・收件預檢",
+                              "--output", str(self.out)], check=True)
+        result = subprocess.check_output(cli + ["decision", "--ideas", str(self.out)])
+        self.assertEqual(len(json.loads(result)["ranking"]), 2)
+        self.assertNotEqual(subprocess.run(cli + ["decision", "missing"], capture_output=True).returncode, 0)
+
+    def test_startup(self):
+        import subprocess
+        from research import ROOT
+        from startup import startup
+        from idea_exchange import load_items
+        self.assertRaises(ValueError, startup, "   ")
+        self.assertRaises(ValueError, startup, "旅館", 0)
+        cmd = [sys.executable, str(ROOT / "tools/yc.py"), "brainstorm", "台灣小型旅館",
+               "--full", "--top", "2", "--market", str(ROOT / "sources/market/tw-hotels.json"),
+               "--output", str(self.out)]
+        subprocess.run(cmd, capture_output=True, check=True)
+        report = json.loads((self.out / "research.json").read_bytes())
+        items = load_items(self.out / "ideas.json")
+        self.assertEqual(len(items), 2)
+        self.assertEqual(report["tied_for_first"], 5)
+        self.assertEqual(report["selected_id"], items[0]["idea_id"])
+        self.assertIn("demand", report["research"][items[0]["seed"]])
+        self.assertIn("尚缺 2 戶", (self.out / "plan.md").read_text("utf8"))
+        self.assertNotEqual(subprocess.run(cmd, capture_output=True).returncode, 0)
