@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "weights": {
+    "ease": 20,
+    "payment": 25,
+    "space": 15,
+    "taiwan": 20,
+    "solo": 20
+  },
+  "topics": [
+    {
+      "title": "工廠訂單差異檢查",
+      "keywords": "工廠|製造商|工業報告|生產排程|工業公司|工程文件",
+      "industries": [
+        "manufacturing"
+      ],
+      "ease": 4,
+      "taiwan": 5,
+      "solo": 4,
+      "task": "業助匯入報價單和訂單，比對中英料號與交期",
+      "baseline": "人工轉錄",
+      "stop": "任何金額或數量錯誤"
+    },
+    {
+      "title": "代理操作前核准與收據",
+      "keywords": "權限|代理支出|零信任|收付款|閘道|網站操作",
+      "industries": [],
+      "ease": 3,
+      "taiwan": 3,
+      "solo": 4,
+      "task": "開發者在沙盒核對操作權限及繁中核准紀錄",
+      "baseline": "逐行查日誌",
+      "stop": "未授權操作放行"
+    },
+    {
+      "title": "業務會後追蹤草稿",
+      "keywords": "業務|銷售|商機|客戶跟進|外聯|CRM|GTM",
+      "industries": [
+        "horizontal"
+      ],
+      "ease": 5,
+      "taiwan": 3,
+      "solo": 5,
+      "task": "業務從繁中逐字稿抽出承諾與追蹤日期",
+      "baseline": "手寫會議紀錄",
+      "stop": "捏造承諾或自動發送"
+    },
+    {
+      "title": "診所預約改期分流",
+      "keywords": "診所|病患預約|醫師排程|工傷醫療",
+      "industries": [
+        "healthcare"
+      ],
+      "ease": 4,
+      "taiwan": 4,
+      "solo": 3,
+      "task": "櫃台從模擬訊息分出預約、改期與轉人工項目",
+      "baseline": "逐則閱讀",
+      "stop": "自動改約或提供診療建議"
+    },
+    {
+      "title": "營建圖說版本比對",
+      "keywords": "營建|工程圖|建築|工地|工程估價",
+      "industries": [
+        "construction"
+      ],
+      "ease": 3,
+      "taiwan": 5,
+      "solo": 4,
+      "task": "估價員比對兩版繁中規格表和計量單位",
+      "baseline": "手動標註",
+      "stop": "漏掉必改規格"
+    },
+    {
+      "title": "房務交班清單",
+      "keywords": "飯店|房務|短租",
+      "industries": [
+        "hospitality",
+        "real_estate"
+      ],
+      "ease": 5,
+      "taiwan": 4,
+      "solo": 5,
+      "task": "旅宿主管整理中英訂房備註並列出交班事項",
+      "baseline": "人工整理",
+      "stop": "房號配錯"
+    },
+    {
+      "title": "貨運約車衝突檢查",
+      "keywords": "卡車|貨運|貨運媒合|物流|配送",
+      "industries": [
+        "logistics"
+      ],
+      "ease": 4,
+      "taiwan": 4,
+      "solo": 4,
+      "task": "調度員從表格找出重複車次和跨日衝突",
+      "baseline": "目視核對",
+      "stop": "漏報車次衝突"
+    },
+    {
+      "title": "對帳異常清單",
+      "keywords": "對帳|帳務|記帳|會計|應付帳款|發票",
+      "industries": [],
+      "ease": 4,
+      "taiwan": 5,
+      "solo": 4,
+      "task": "會計助理核對台幣發票與付款清單",
+      "baseline": "試算表查找",
+      "stop": "錯配金額或自動入帳"
+    },
+    {
+      "title": "保險文件缺件預檢",
+      "keywords": "保險|理賠|核保",
+      "industries": [
+        "finance"
+      ],
+      "ease": 4,
+      "taiwan": 4,
+      "solo": 3,
+      "task": "行政人員按繁中清單查核合成申請文件",
+      "baseline": "紙本勾選",
+      "stop": "漏件或作出承保判斷"
+    },
+    {
+      "title": "電商退貨原因歸類",
+      "keywords": "退貨|電商|零售|商品搜尋|商品資料",
+      "industries": [
+        "commerce"
+      ],
+      "ease": 5,
+      "taiwan": 4,
+      "solo": 5,
+      "task": "客服整理商品編號與繁中退貨理由",
+      "baseline": "逐筆分類",
+      "stop": "自動退款或改單"
+    },
+    {
+      "title": "客服工單分流",
+      "keywords": "客服|客戶互動|客戶溝通|通話AI",
+      "industries": [],
+      "ease": 5,
+      "taiwan": 4,
+      "solo": 5,
+      "task": "客服主管把繁中工單分派給模擬部門",
+      "baseline": "手動指派",
+      "stop": "漏掉緊急案件"
+    },
+    {
+      "title": "合約條款差異摘要",
+      "keywords": "律所|法律|合約|合規|法規",
+      "industries": [
+        "legal"
+      ],
+      "ease": 4,
+      "taiwan": 4,
+      "solo": 3,
+      "task": "法務助理標示繁中合約兩版的日期與金額差異",
+      "baseline": "人工逐段比對",
+      "stop": "遺漏關鍵變更或提出法律結論"
+    },
+    {
+      "title": "課程錯題整理",
+      "keywords": "考試|學習|課程|家教|數學",
+      "industries": [
+        "education"
+      ],
+      "ease": 5,
+      "taiwan": 4,
+      "solo": 4,
+      "task": "教師依繁中教材整理虛構錯題和章節",
+      "baseline": "人工貼標",
+      "stop": "題目對應錯誤"
+    },
+    {
+      "title": "程式碼審查摘要",
+      "keywords": "編程|程式碼|coding agent|程式審查|CI加速|程式檢查",
+      "industries": [
+        "software"
+      ],
+      "ease": 4,
+      "taiwan": 2,
+      "solo": 4,
+      "task": "工程師整理測試失敗原因與繁中修復清單",
+      "baseline": "查看原始 CI 輸出",
+      "stop": "把失敗判為成功"
+    },
+    {
+      "title": "影音文字校對",
+      "keywords": "影片|剪輯|影音|視頻|字幕",
+      "industries": [
+        "media"
+      ],
+      "ease": 4,
+      "taiwan": 4,
+      "solo": 4,
+      "task": "剪輯師比對繁中字幕和人名詞庫",
+      "baseline": "逐行校讀",
+      "stop": "誤改專有名詞"
+    },
+    {
+      "title": "招募面試排程整理",
+      "keywords": "招募|求職|人資",
+      "industries": [
+        "horizontal"
+      ],
+      "ease": 5,
+      "taiwan": 4,
+      "solo": 5,
+      "task": "招募人員比對繁中回覆與可約時段",
+      "baseline": "手動排程",
+      "stop": "時間衝突或代替人員做錄取決定"
+    }
+  ]
+}

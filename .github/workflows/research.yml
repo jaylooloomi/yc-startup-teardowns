@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m pip install -r requirements-mcp.txt
+      - run: python tools/agent_index.py --check
       - run: python tools/check_consistency.py
       - run: python -m unittest discover -s tests
       - name: Generate offline reports
@@ -31,6 +33,7 @@ jobs:
           mkdir build
           python tools/research.py report > build/cohorts.md
           python tools/commercial_report.py > build/commercial.md
+          python tools/opportunities.py --build build
           python tools/research.py dashboard --file build/dashboard.html
           case "$SCHEDULE" in
             '45 2 * * 1') period=week ;;

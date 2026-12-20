@@ -1,0 +1,66 @@
+[
+  {
+    "topic": "房務交班清單",
+    "proposed_user": "旅宿主管"
+  },
+  {
+    "topic": "客服工單分流",
+    "proposed_user": "客服主管"
+  },
+  {
+    "topic": "招募面試排程整理",
+    "proposed_user": "招募人員"
+  },
+  {
+    "topic": "電商退貨原因歸類",
+    "proposed_user": "客服"
+  },
+  {
+    "topic": "課程錯題整理",
+    "proposed_user": "教師"
+  },
+  {
+    "topic": "影音文字校對",
+    "proposed_user": "剪輯師"
+  },
+  {
+    "topic": "對帳異常清單",
+    "proposed_user": "會計助理"
+  },
+  {
+    "topic": "業務會後追蹤草稿",
+    "proposed_user": "業務"
+  },
+  {
+    "topic": "工廠訂單差異檢查",
+    "proposed_user": "業助"
+  },
+  {
+    "topic": "貨運約車衝突檢查",
+    "proposed_user": "調度員"
+  },
+  {
+    "topic": "營建圖說版本比對",
+    "proposed_user": "估價員"
+  },
+  {
+    "topic": "代理操作前核准與收據",
+    "proposed_user": "開發者"
+  },
+  {
+    "topic": "合約條款差異摘要",
+    "proposed_user": "法務助理"
+  },
+  {
+    "topic": "診所預約改期分流",
+    "proposed_user": "櫃台"
+  },
+  {
+    "topic": "保險文件缺件預檢",
+    "proposed_user": "行政人員"
+  },
+  {
+    "topic": "程式碼審查摘要",
+    "proposed_user": "工程師"
+  }
+]

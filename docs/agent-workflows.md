@@ -1,0 +1,26 @@
+# 從研究資料產生創業驗證計畫
+
+在專案根目錄執行。一般查詢只需要 Python 3.12。MCP 安裝見 [AGENTS.md](../AGENTS.md)。
+
+```sh
+python tools/yc.py status
+python tools/yc.py search "customer support" --fields slug,company --limit 5
+python tools/yc.py company plyxl
+python tools/yc.py compare plyxl operon
+python tools/yc.py trends --year 2026
+python tools/yc.py graph atlia
+python tools/yc.py opportunities --market taiwan --solo
+python tools/yc.py plan docs/founder-example.json --top 10
+```
+
+輸出 total 為篩選後總數，items 預設前十項。--offset 從 0 起算，--limit 上限 100。search 是字串比對，另支援 customer support 對應「客服」。未分類公司只有索引欄位。graph 可傳主題名稱或 slug，依主題查詢可看到候選公司，依 slug 查詢可看到推論客群與計價模式。關聯資料由 tools/agent_index.py 產生，痛點與角色假設維護在 tools/graph.py。
+
+## 修改範例條件
+
+複製 [範例](founder-example.json) 至私人目錄。market 僅支援 Taiwan，preferred_customer 支援 B2B、B2C、B2G 和 mixed。preferred_model 使用樣本已知 revenue_model 值。其餘為正整數。price_twd 是每帳戶每月收入假設，即使比較用量制也以月均計。目標帳戶數為 target_mrr_twd 除以 price_twd 後無條件進位，未扣成本與流失。
+
+- 台灣權重加倍，單人再將 solo 加倍。採用[評分規則](opportunities.md)重算。優先分為重算分數的 80% 加上客群與模式兩項各 10 分乘各自的樣本符合率。未知未加分。參考公司有公開價格不能證明成交。
+- 估計人日為 5 + 3 × (5 − ease) + 2 × (5 − solo)。現金情境為 3,000 加每人日 1,000 台幣，不含創辦人工資。排除超過預算或每人每週 5 工作日的方案。這些是假設，沒有成本實測。零筆表示沒有符合的主題。
+- 30 天為人工輔助驗證期。references 列 YC 與已收錄的商業來源。台灣競品尚未查核，替代方式是研究假設。沒有自動聯絡客戶或寫入實驗結果。
+
+執行 `python tools/agent_index.py --check` 檢查索引與關聯資料是否同步。

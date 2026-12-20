@@ -1,0 +1,11 @@
+# YC Startup Teardowns
+> Local evidence discovery, sampled classifications and proposed experiments.
+- [Instructions](AGENTS.md)
+- [Dataset index](data/agent-index.json) — path, count, latest evidence date or null, scope
+- [CLI](data/capabilities.json)
+- [Classification](docs/company-classification.md)
+- [Ranking assumptions](docs/opportunities.md)
+- [Research](docs/research.md)
+- [Product analysis](skills/product-teardown/SKILL.md)
+
+[Founder scenarios and CLI examples](docs/agent-workflows.md) — `python tools/yc.py plan docs/founder-example.json --top 10`

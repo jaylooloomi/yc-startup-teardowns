@@ -6,9 +6,13 @@
 
 [![Agent Skills](https://img.shields.io/badge/Agent-Skills-5542c6)](skills/product-teardown/SKILL.md) [![JSON catalog](https://img.shields.io/badge/Catalog-JSON-177a5f)](data/catalog/index.json) [![2027 Winter](https://img.shields.io/badge/2027-Winter-e86525)](data/catalog/W27.json) [![2026 cohorts](https://img.shields.io/badge/Cohorts-2026-3b6ac5)](#2026)
 
+<!-- agent-stats --> catalog 6417 · reviewed 9 · sample 680 · topics 16 · teardowns 17 · W27 union 34
+
+[Agent guide](llms.txt)
+
 ![Startup evidence cards break into product features and become an experiment](docs/images/yc-teardowns-hero.png)
 
-[Company classification schema and data](docs/company-classification.md) · [Research tools and dashboard](docs/research.md)
+[Company classification schema and data](docs/company-classification.md) · [Research tools and dashboard](docs/research.md) · [SaaS opportunity scoring](docs/opportunities.md)
 
 ## Start here: agent quickstart
 
@@ -25,7 +29,7 @@ Use the returned official YC links for the original evidence. Separate what the 
 
 ### 2027
 
-[Winter 2027 catalog](data/catalog/W27.json) has 30 companies in the December 14, 2026 snapshot. The [reviewed source manifest](sources/yc/W27/manifest.json) is a separate set of six individually checked companies. Start with [Plyxl](batches/W27/plyxl.md), [Operon](batches/W27/operon.md), or [AgentWeb](batches/W27/agentweb.md).
+[Winter 2027 catalog](data/catalog/W27.json) has 30 companies in the December 14, 2026 snapshot. The [reviewed source manifest](sources/yc/W27/manifest.json) is a separate set of individually checked companies. Start with [Plyxl](batches/W27/plyxl.md), [Operon](batches/W27/operon.md), or [AgentWeb](batches/W27/agentweb.md).
 
 ### 2026
 
@@ -51,3 +55,5 @@ Independent research project, not affiliated with Y Combinator. This repo links 
 MIT — free to use, modify, and use commercially; just keep the author credit and a link to this repo.
 
 See [LICENSE](LICENSE). Author: jaylooloomi · Repo: https://github.com/jaylooloomi/yc-startup-teardowns
+
+[Founder scenarios and CLI examples](docs/agent-workflows.md) — `python tools/yc.py plan docs/founder-example.json --top 10`

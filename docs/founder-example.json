@@ -1,0 +1,10 @@
+{
+  "market": "Taiwan",
+  "team_size": 1,
+  "budget_twd": 50000,
+  "development_weeks": 4,
+  "preferred_model": "subscription",
+  "preferred_customer": "B2B",
+  "target_mrr_twd": 100000,
+  "price_twd": 1990
+}

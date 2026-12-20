@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "catalog": [
+    "data/catalog/index.json",
+    6417,
+    "2026-12-14",
+    "historical listings"
+  ],
+  "reviewed": [
+    "sources/yc/W27/manifest.json",
+    9,
+    "2026-12-20",
+    "W27 manifest only"
+  ],
+  "sample": [
+    "data/classifications",
+    680,
+    "2026-12-20",
+    "inferred company labels"
+  ],
+  "topics": [
+    "reports/opportunity-ranking.json",
+    16,
+    "2026-12-20",
+    "research priorities"
+  ],
+  "teardowns": [
+    "data/index.json",
+    17,
+    null,
+    "authored analyses"
+  ]
+}

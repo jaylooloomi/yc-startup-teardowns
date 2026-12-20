@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>台灣 SaaS 機會評分</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1320px;padding:3vw;background:#f4f3ed;color:#173631;font:15px/1.6 system-ui}
+header,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-top:4px solid;padding:20px 0}h1,h2,p{margin:5px 0}small{color:#516864}
+main{display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:start}aside,article,section{background:white;border:1px solid #dde0d6;border-radius:16px;padding:20px;min-width:0}
+aside{position:sticky;top:12px}label{display:block;margin:16px 0}input,select,button{border:1px solid #ced9d1;border-radius:8px;padding:8px;color:inherit;background:white;font:inherit;max-width:100%}
+button{cursor:pointer}button:hover,button.active{background:#104c46;color:white}
+input[type=range]{width:100%;padding:0;accent-color:#167267}#items{margin-top:14px}
+.card{display:grid;grid-template-columns:40px 1fr 62px;gap:8px;padding:14px 0;border-top:1px solid #e1e6df;align-items:center}
+.bar{background:#eeeae1;height:6px;border-radius:4px;overflow:hidden;margin:7px 0}i{display:block;background:#167267;height:100%}
+strong{font-size:24px;text-align:right}a{color:#17685f}details{grid-column:2/-1}summary{cursor:pointer;color:#496760}details p{padding:4px}
+#notice{color:#934219}#summary{background:#e0eee5;padding:12px;border-radius:10px;margin:12px 0}
+@media(max-width:740px){main{display:block}aside{position:static;margin-bottom:15px}label{margin:7px 0}h1{font-size:25px}.card{grid-template-columns:24px 1fr 52px}strong{font-size:19px}}
+</style>
+<header><div><small>YC 樣本研究　／　台灣小團隊</small><h1>SaaS 驗證優先順序</h1></div><div id="count"></div></header>
+<main><aside><div class="line"><b>相對權重</b><button id="reset">重設</button></div><div id="weights"></div>
+<small>每項 1–5 分，越高越適合先測。缺值以中點 3 估算，全部缺值時不評分。權重自動正規化。</small>
+<p id="notice"></p>
+<hr><small>相似案例只反映樣本密度。定價屬公司公開方案，不能推算台灣付費意願或成功率。原型尚待實測。</small></aside>
+<article><nav><div><button id="topics">驗證題目</button> <button id="companies">公司明細</button></div><input id="search" type="search" placeholder="找題目、公司、批次或產業" aria-label="搜尋"></nav>
+<div id="summary" aria-live="polite"></div>
+<div class="line"><label><input type="checkbox" id="priced"> 只看有收費依據</label><label><input type="checkbox" id="matched"> 只看匹配題目</label></div>
+<div id="items"></div></article></main>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id), names={ease:'開發容易度',payment:'付費訊號',space:'競爭空間',taiwan:'台灣適用性',solo:'單人可行性'};
+const keys=Object.keys(names), companies=new Map(data.companies.map(c=>[c.slug,c]));
+const add=(at,tag,txt='',cls='')=>{const e=document.createElement(tag);e.textContent=txt;e.className=cls;at.append(e);return e};
+let mode='topics';
+for(const k of keys){
+ const lab=add($('weights'),'label'),line=add(lab,'div','','line');
+ add(line,'span',names[k]);add(line,'b').id=k+'value';
+ const input=add(lab,'input');input.type='range';input.id=k;input.max=100;input.value=data.weights[k];input.setAttribute('aria-label',names[k]);
+}
+function source(at,c){
+ const link=add(at,'a',c.title);link.href=c.source;link.target='_blank';link.rel='noopener';
+ add(at,'small',' · '+[c.batch,c.industry,c.customer,c.revenue,c.reason,c.borderline?'邊界':''].filter(Boolean).join(' / '));
+}
+function draw(){
+ const topic=mode==='topics',w=keys.map(k=>Number($(k).value)),sum=w.reduce((a,b)=>a+b,0);
+ keys.forEach((k,i)=>$(k+'value').textContent=w[i]);
+ $('topics').classList.toggle('active',topic);$('companies').classList.toggle('active',!topic);
+ $('matched').disabled=topic;$('items').replaceChildren();
+ $('notice').textContent=sum?'':'請至少保留一項權重。';
+ const q=$('search').value.trim().toLowerCase();
+ const items=data[mode].filter(x=>{
+  const refs=topic?x.members.map(k=>companies.get(k)):[x];
+  return (topic||!$('matched').checked||x.topic)&&refs.some(c=>
+    (!$('priced').checked||c.revenue!=='unknown')&&[c.title,c.slug,c.batch,c.topic,c.industry,c.customer,c.revenue].join(' ').toLowerCase().includes(q));
+ });
+ for(const x of items){
+  let points=0,used=0;
+  keys.forEach((k,i)=>{const v=x.values[k];points+=w[i]*((v??3)-1);if(v!=null)used+=w[i]});
+  x.live=used?Math.round(250*points/sum)/10:null;x.known=sum?Math.round(1000*used/sum)/10:0;
+ }
+ items.sort((a,b)=>(b.live??-1)-(a.live??-1)||b.known-a.known||(a.title<b.title?-1:a.title>b.title?1:0));
+ $('summary').textContent=items.length+' 筆 · '+items.filter(x=>x.live===null).length+' 筆無適用分數。篩選只改變顯示範圍。';
+ items.forEach((x,j)=>{
+  const card=add($('items'),'div','','card');add(card,'small',x.live===null?'—':String(j+1).padStart(2,'0'));
+  const info=add(card,'div');add(info,'b',x.title);
+  add(add(info,'div','','bar'),'i').style.width=(x.live||0)+'%';
+  add(info,'small',topic?'相似案例 '+x.n+' 家 · 收費可判定 '+x.priced+'/'+x.n+(x.n<5?' · 小樣本':''):(x.topic||'未匹配 · 僅供初篩')+' · 已評權重 '+x.known+'%');
+  add(card,'strong',x.live===null?'—':x.live.toFixed(1));
+  const d=add(card,'details');add(d,'summary',topic?'分數依據、原型與參考公司':'分數依據與來源');
+  add(d,'p',keys.map(k=>names[k]+' '+(x.values[k]==null?'—':+x.values[k].toFixed(2))).join(' · '));
+  if(topic){
+   add(d,'p',x.task+'。對照方式為'+x.baseline+'。停止條件為'+x.stop+'。');
+   x.members.forEach(k=>source(add(d,'div'),companies.get(k)));
+  }else source(d,x);
+ });
+}
+$('count').textContent=data.companies.length+' 家公司　／　'+data.topics.length+' 個題目';
+for(const id of ['weights','search','priced','matched'])$(id).oninput=draw;
+for(const id of ['topics','companies'])$(id).onclick=()=>{mode=id;draw()};
+$('reset').onclick=()=>{keys.forEach(k=>$(k).value=data.weights[k]);$('search').value='';$('matched').checked=$('priced').checked=false;mode='topics';draw()};
+draw();
+</script></html>

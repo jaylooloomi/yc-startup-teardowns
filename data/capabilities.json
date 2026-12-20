@@ -1,0 +1,74 @@
+{
+  "tools/find_source.py": {
+    "commands": [],
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--batch",
+      "--catalog",
+      "--classified",
+      "--help",
+      "--list-batches",
+      "--role"
+    ]
+  },
+  "tools/research.py": {
+    "commands": [
+      "query",
+      "report",
+      "dashboard",
+      "sample",
+      "blind",
+      "compare"
+    ],
+    "input": "CLI arguments",
+    "output": "query JSON, report Markdown, dashboard HTML, review CSV",
+    "arguments": [
+      "--agent-role",
+      "--batch",
+      "--borderline",
+      "--customer",
+      "--file",
+      "--help",
+      "--industry",
+      "--revenue-model",
+      "--training-supplier",
+      "--year"
+    ]
+  },
+  "tools/opportunities.py": {
+    "commands": [],
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--build",
+      "--config",
+      "--help",
+      "--weights"
+    ]
+  },
+  "tools/yc.py": {
+    "commands": [
+      "status",
+      "search",
+      "company",
+      "compare",
+      "trends",
+      "opportunities",
+      "graph",
+      "plan"
+    ],
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--fields",
+      "--help",
+      "--limit",
+      "--market",
+      "--offset",
+      "--solo",
+      "--top",
+      "--year"
+    ]
+  }
+}

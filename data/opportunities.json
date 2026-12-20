@@ -1,0 +1,98 @@
+[
+  {
+    "topic": "房務交班清單",
+    "priority": 85.0,
+    "priced": 2,
+    "n": 4
+  },
+  {
+    "topic": "客服工單分流",
+    "priority": 82.9,
+    "priced": 2,
+    "n": 6
+  },
+  {
+    "topic": "招募面試排程整理",
+    "priority": 80.8,
+    "priced": 1,
+    "n": 6
+  },
+  {
+    "topic": "電商退貨原因歸類",
+    "priority": 80.4,
+    "priced": 3,
+    "n": 7
+  },
+  {
+    "topic": "課程錯題整理",
+    "priority": 76.9,
+    "priced": 1,
+    "n": 4
+  },
+  {
+    "topic": "影音文字校對",
+    "priority": 75.2,
+    "priced": 7,
+    "n": 8
+  },
+  {
+    "topic": "對帳異常清單",
+    "priority": 73.1,
+    "priced": 2,
+    "n": 8
+  },
+  {
+    "topic": "業務會後追蹤草稿",
+    "priority": 72.2,
+    "priced": 10,
+    "n": 21
+  },
+  {
+    "topic": "工廠訂單差異檢查",
+    "priority": 70.0,
+    "priced": 0,
+    "n": 8
+  },
+  {
+    "topic": "貨運約車衝突檢查",
+    "priority": 68.6,
+    "priced": 2,
+    "n": 7
+  },
+  {
+    "topic": "營建圖說版本比對",
+    "priority": 68.1,
+    "priced": 2,
+    "n": 8
+  },
+  {
+    "topic": "代理操作前核准與收據",
+    "priority": 62.9,
+    "priced": 2,
+    "n": 6
+  },
+  {
+    "topic": "合約條款差異摘要",
+    "priority": 61.4,
+    "priced": 1,
+    "n": 9
+  },
+  {
+    "topic": "診所預約改期分流",
+    "priority": 60.0,
+    "priced": 0,
+    "n": 7
+  },
+  {
+    "topic": "保險文件缺件預檢",
+    "priority": 56.3,
+    "priced": 0,
+    "n": 13
+  },
+  {
+    "topic": "程式碼審查摘要",
+    "priority": 55.6,
+    "priced": 18,
+    "n": 27
+  }
+]

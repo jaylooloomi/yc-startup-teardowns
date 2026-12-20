@@ -8,3 +8,38 @@ Use this repository to discover official YC source links, identify transferable 
 4. Load [the product teardown skill](skills/product-teardown/SKILL.md) for product features, comparative strengths, design patterns, defined-cohort trends, and a falsifiable experiment. Mark material statements as observed, claimed, inferred, or unknown.
 5. Keep new evidence in `sources/`, authored teardowns in `batches/`, and actual test records in `experiments/`. Do not overwrite research by re-importing data. Scope publication separately from analysis; do not push private material.
 6. For post-snapshot changes and daily launches, read `data/radar/` in reverse date order. The [initial radar archive](data/radar/2026-12-15_to_2026-12-18.json) covers 2026-12-15 to 2026-12-18; later entries use `YYYY-MM-DD.json`. `first_seen` is not an official joining date. The [teardown index](data/index.json) is separate from the radar and catalog.
+
+## Research and maintenance
+
+Read [dataset counts](data/agent-index.json) and [command inventory](data/capabilities.json) first. Index tuples are path, count, latest evidence date or null, scope. Historical, supplemented, curated and sampled counts differ. Use [classification definitions](docs/company-classification.md) before filtering. For blind review and cohort analysis follow [research tools](docs/research.md). For ranking follow [scoring](docs/opportunities.md). Pricing signals do not establish sales.
+Refresh after edits with `python tools/opportunities.py --build reports`, then `python tools/agent_index.py`. Run `python tools/check_consistency.py` and `python -m unittest discover -s tests` before publishing.
+
+## Unified JSON interface
+
+Use `python tools/yc.py status`, `search "customer support"`, `company plyxl`, `compare plyxl operon`, `trends --year 2026` or `opportunities --market taiwan --solo` after the same script prefix. Use --fields slug,company --limit 5 --offset 0 for short company pages. Search covers named batches with supplements and partial Chinese annotations. Market and solo double respective weights. Compare returns aligned source records. Trends cover sampled classifications only.
+
+Use `python tools/yc.py graph atlia` or a topic title to join [hypotheses](data/problems.json), proposed personas, workflows, prototype ideas and [company edges](data/relationships.json). Keyword matches are candidate comparisons only. Model and buyer edges are inferences, unknown means insufficient evidence.
+
+- [startup-discovery](skills/startup-discovery/SKILL.md) — Select startup ideas for a founder with concrete constraints.
+
+- [pain-point-mining](skills/pain-point-mining/SKILL.md) — Identify recurring pain points from sampled companies.
+
+- [competitor-analysis](skills/competitor-analysis/SKILL.md) — Compare potential competitors and substitutes.
+
+- [business-model-analysis](skills/business-model-analysis/SKILL.md) — Assess who pays and how a product charges.
+
+- [taiwan-localization](skills/taiwan-localization/SKILL.md) — Assess a workflow for Taiwan market entry.
+
+- [solo-founder-fit](skills/solo-founder-fit/SKILL.md) — Evaluate solo founder feasibility.
+
+- [opportunity-scoring](skills/opportunity-scoring/SKILL.md) — Rank opportunities and explain sensitivity to scoring assumptions.
+
+- [mvp-planning](skills/mvp-planning/SKILL.md) — Define an MVP for a selected opportunity.
+
+- [market-validation](skills/market-validation/SKILL.md) — Design a falsifiable customer validation experiment.
+
+## Optional local MCP
+
+Install in a virtual environment with `python -m pip install -r requirements-mcp.txt`. Configure a stdio client with the absolute virtual environment Python executable as command and the absolute path to `tools/yc_mcp.py` as its only argument. No network listener or API keys. Discover tools via tools/list. Run `python -m unittest discover -s tests -p test_mcp.py` for a real stdio handshake.
+
+[Founder scenarios and CLI examples](docs/agent-workflows.md) — `python tools/yc.py plan docs/founder-example.json --top 10`
