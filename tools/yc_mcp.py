@@ -4,7 +4,7 @@ from itertools import islice
 from mcp.server.fastmcp import FastMCP
 
 from research import DATA, ROOT, read
-from coverage_yc import expanded as records
+from coverage_yc import commercial, expanded as records
 from yc import company, competitors, search, topics, trends
 
 app = FastMCP("YC research")
@@ -82,9 +82,8 @@ def generate_mvp_plan(title: str) -> dict:
 @app.tool()
 def get_evidence(slug: str) -> dict:
     """Return directory source and archived commercial review when present."""
-    archive = read(ROOT / "sources/commercial/2026-12-20.json")
-    return dict(profile=company(slug), archive_date=archive["as_of"],
-                review=next((r for r in archive["items"] if r["slug"] == slug), None))
+    review = next((r for r in commercial() if r["slug"] == slug), None)
+    return dict(profile=company(slug), archive_date=review and review["as_of"], review=review)
 
 
 if __name__ == "__main__":

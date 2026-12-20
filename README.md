@@ -6,9 +6,9 @@
 
 [![Agent Skills](https://img.shields.io/badge/Agent-Skills-5542c6)](skills/product-teardown/SKILL.md) [![JSON catalog](https://img.shields.io/badge/Catalog-JSON-177a5f)](data/catalog/index.json) [![2027 Winter](https://img.shields.io/badge/2027-Winter-e86525)](data/catalog/W27.json) [![2026 cohorts](https://img.shields.io/badge/Cohorts-2026-3b6ac5)](#2026)
 
-<!-- agent-stats --> catalog 6417 · reviewed 9 · taiwan 16 · coverage 3189 · sample 680 · topics 100 · teardowns 17 · W27 union 34
+<!-- agent-stats --> catalog 6417 · reviewed 9 · taiwan 68 · coverage 3189 · sample 680 · topics 100 · teardowns 17 · W27 union 34
 
-[Agent guide](llms.txt)
+[Agent guide](llms.txt) · [Idea studio](docs/index.html) — download this single HTML file and open it locally.
 
 ![Startup evidence cards break into product features and become an experiment](docs/images/yc-teardowns-hero.png)
 

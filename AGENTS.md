@@ -49,3 +49,7 @@ Use `python tools/yc.py coverage --fields slug,industry,customer,layer` for [exp
 Use `python tools/yc.py taiwan 房務` or MCP taiwan_competitors for [Taiwan alternatives](reports/taiwan.md). Preserve price terms, relationship and source URL.
 
 See [P9–P12](docs/agent-workflows.md) for finance, personal ranking, tracking and research evaluation. Keep private profiles and model outputs outside the repository. Use `python tools/benchmark.py --mcp` for interface checks.
+
+## Brainstorming
+
+For ideation start with [startup discovery](skills/startup-discovery/SKILL.md). Run `python tools/yc.py plan docs/founder-example.json --top 5 --fields title,hypothesis,user,priority`. Ask for constraints only if needed. Compare against local alternatives, check `python tools/yc.py evidence resend` for billing provenance, and distinguish ranked topics from new ideas. Return a target buyer, first interview and rejection criterion for each idea. [Idea studio](docs/index.html) generates a prompt locally. Regenerate it last with `python tools/studio.py`.

@@ -24,6 +24,10 @@
     "proposed_user": "剪輯師"
   },
   {
+    "topic": "語言口說練習",
+    "proposed_user": "語言教師"
+  },
+  {
     "topic": "對帳異常清單",
     "proposed_user": "會計助理"
   },
@@ -112,6 +116,10 @@
     "proposed_user": "開發者"
   },
   {
+    "topic": "電話留言歸檔",
+    "proposed_user": "總機"
+  },
+  {
     "topic": "PDF 表格轉錄",
     "proposed_user": "行政助理"
   },
@@ -148,10 +156,6 @@
     "proposed_user": "行政助理"
   },
   {
-    "topic": "語言口說練習",
-    "proposed_user": "語言教師"
-  },
-  {
     "topic": "資安問卷佐證整理",
     "proposed_user": "資安專員"
   },
@@ -178,10 +182,6 @@
   {
     "topic": "軟體測試案例整理",
     "proposed_user": "測試員"
-  },
-  {
-    "topic": "電話留言歸檔",
-    "proposed_user": "總機"
   },
   {
     "topic": "合約條款差異摘要",
@@ -328,6 +328,14 @@
     "proposed_user": "業務助理"
   },
   {
+    "topic": "訂閱帳單用量核對",
+    "proposed_user": "營運會計"
+  },
+  {
+    "topic": "學習教材出題",
+    "proposed_user": "教師"
+  },
+  {
     "topic": "稅務附件歸檔",
     "proposed_user": "記帳員"
   },
@@ -336,16 +344,8 @@
     "proposed_user": "理賠助理"
   },
   {
-    "topic": "學習教材出題",
-    "proposed_user": "教師"
-  },
-  {
     "topic": "製造品檢紀錄",
     "proposed_user": "品管員"
-  },
-  {
-    "topic": "訂閱帳單用量核對",
-    "proposed_user": "營運會計"
   },
   {
     "topic": "財務月結清單",
@@ -368,16 +368,16 @@
     "proposed_user": "病歷管理員"
   },
   {
-    "topic": "保單續期提醒",
-    "proposed_user": "保險業務"
+    "topic": "文件索引補標",
+    "proposed_user": "檔案管理員"
   },
   {
     "topic": "工地進度日報",
     "proposed_user": "工地主任"
   },
   {
-    "topic": "文件索引補標",
-    "proposed_user": "檔案管理員"
+    "topic": "保單續期提醒",
+    "proposed_user": "保險業務"
   },
   {
     "topic": "支付失敗彙整",

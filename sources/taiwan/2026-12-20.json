@@ -192,6 +192,649 @@
       "terms": null,
       "source": "https://blog.104.com.tw/employer-brand-21-1/",
       "relation": "substitute"
+    },
+    {
+      "name": "Speak",
+      "topics": [
+        "語言口說練習"
+      ],
+      "feature": "AI 口說練習",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.speak.com/tw/one-coin",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "iClinic",
+      "topics": [
+        "診所預約改期分流",
+        "診所行政來訊排程"
+      ],
+      "feature": "診所 LINE 預約與來訊",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.iclinic.com.tw/",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "富邦行動產險",
+      "topics": [
+        "保單續期提醒"
+      ],
+      "feature": "查閱保單期間及保障內容",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.fubon.com/insurance/b2c/content/app/index.html",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "國泰人壽理賠服務",
+      "topics": [
+        "保險文件缺件預檢",
+        "保險理賠案件追蹤"
+      ],
+      "feature": "理賠文件準備與案件進度",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.cathaylife.com.tw/cathaylife/services/claim",
+      "relation": "substitute",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "享效資訊",
+      "topics": [
+        "合約條款差異摘要",
+        "法律案件時程"
+      ],
+      "feature": "法律案件進度與合約管理",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.sslawinfo.tw/",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "朋程 QMS",
+      "topics": [
+        "製造品檢紀錄"
+      ],
+      "feature": "製程及來料檢驗紀錄",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.ponchen.com/QMS.html",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "去趣 chicTrip",
+      "topics": [
+        "旅遊行程衝突檢查"
+      ],
+      "feature": "旅遊行程規劃",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://play.google.com/store/apps/details?hl=zh-TW&id=com.hotaimotor.chicTrip",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "Bananas",
+      "topics": [
+        "租賃到期追蹤",
+        "房仲物件摘要"
+      ],
+      "feature": "仲介物件管理與租約提醒",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.bananas.com.tw/services/estate-agent",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "Jobdone 施工日誌",
+      "topics": [
+        "工地進度日報"
+      ],
+      "feature": "工程進度計算與施工報表",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.jobdone.cc/features/public-construction-diary",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "智神農",
+      "topics": [
+        "農場作業日誌"
+      ],
+      "feature": "農務排程與紀錄",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://karwee.com.tw/products/zhishennong",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "iCHEF",
+      "topics": [
+        "餐飲訂單彙總"
+      ],
+      "feature": "外送訂單整合",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://support.ichefpos.com/?page_id=19104",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "雲端 HIS",
+      "topics": [
+        "醫療請款退件整理"
+      ],
+      "feature": "健保費用申報流程",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.nhi.gov.tw/ch/dl-90653-4731e39f73ba48a3b5051ffb4d2d1d27-1.pdf#page=4",
+      "relation": "substitute",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "MediStructured",
+      "topics": [
+        "醫療紀錄缺欄檢查"
+      ],
+      "feature": "病歷表單欄位與範本",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://smart-healthcare.com.tw/medistructured/",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "中華電信智慧建築",
+      "topics": [
+        "能源帳單趨勢",
+        "碳盤查憑證整理"
+      ],
+      "feature": "用電監控與營建碳盤查",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.cht.com.tw/home/campaign/intelligent-building/service.html",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "104 HR Max 教育訓練",
+      "topics": [
+        "員工訓練進度"
+      ],
+      "feature": "員工學習進度追蹤",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://ehr.104.com.tw/products/HRMax/lms/",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "聯準 ISMS",
+      "topics": [
+        "法遵證據清冊",
+        "稽核抽樣工作底稿",
+        "資安問卷佐證整理"
+      ],
+      "feature": "控制項、稽核及文件管理",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://icsda.org.tw/isms-pims-consulting/",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "文中費用管理",
+      "topics": [
+        "稅務附件歸檔",
+        "費用報銷分類"
+      ],
+      "feature": "憑證辨識、費用傳票與申報",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.winton.com.tw/248-products/merp/merp-202109",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "綠界金流",
+      "topics": [
+        "支付失敗彙整",
+        "訂閱帳單用量核對"
+      ],
+      "feature": "定期交易失敗代碼查表",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://support.ecpay.com.tw/31408/",
+      "relation": "substitute",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "玉山貸款補件平台",
+      "topics": [
+        "貸款文件進度追蹤"
+      ],
+      "feature": "補件清單及進度查詢",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.esunbank.com/zh-tw/about/faq/content?q=online_account%2F072",
+      "relation": "substitute",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "QSearch",
+      "topics": [
+        "網紅合作名單",
+        "品牌評論整理"
+      ],
+      "feature": "網紅篩選與品牌輿情",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.qsearch.cc/zh-tw/solutions/community-management",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "Tagtoo DXP",
+      "topics": [
+        "行銷廣告素材檢查"
+      ],
+      "feature": "素材分類與廣告分析",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.tagtoo.com/products/data-exchange-platform",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "南山業務員智能對練",
+      "topics": [
+        "銷售演練回饋"
+      ],
+      "feature": "企業內部銷售情境模擬",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.ithome.com.tw/news/176100",
+      "relation": "substitute",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "Excel Power Query",
+      "topics": [
+        "試算表欄位標準化",
+        "PDF 表格轉錄"
+      ],
+      "feature": "匯入及整理 PDF 資料表",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://support.microsoft.com/zh-tw/excel/import-data-from-data-sources-power-query",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "叡揚 Vital Knowledge",
+      "topics": [
+        "文件索引補標",
+        "企業搜尋結果去重",
+        "員工福利問答"
+      ],
+      "feature": "內部知識建檔與搜尋",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.gsscloud.com/tw/vital-knowledge/",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "Azure DevOps",
+      "topics": [
+        "軟體測試案例整理",
+        "產品錯誤回報分群",
+        "開發需求規格整理"
+      ],
+      "feature": "需求、測試結果與缺陷關聯",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://learn.microsoft.com/zh-tw/azure/devops/pipelines/test/requirements-traceability?view=azure-devops",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Azure 成本管理",
+      "topics": [
+        "雲端費用歸戶"
+      ],
+      "feature": "用量與支出警示",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://learn.microsoft.com/zh-tw/azure/cost-management-billing/costs/cost-mgt-alerts-monitor-usage-spending",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Microsoft Purview",
+      "topics": [
+        "資料庫欄位字典"
+      ],
+      "feature": "資料資產目錄",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://learn.microsoft.com/zh-tw/purview/governance-solutions-overview",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Visual Studio Copilot",
+      "topics": [
+        "程式碼審查摘要"
+      ],
+      "feature": "程式碼檢閱",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://learn.microsoft.com/zh-tw/visualstudio/ide/copilot-chat-context",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Power Automate",
+      "topics": [
+        "代理操作前核准與收據",
+        "流程步驟盤點"
+      ],
+      "feature": "工作流程核准",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://learn.microsoft.com/zh-tw/power-automate/get-started-approvals",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Azure API Management",
+      "topics": [
+        "API 文件範例核對"
+      ],
+      "feature": "匯入並管理 API",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://learn.microsoft.com/zh-tw/azure/api-management/visual-studio-code-tutorial",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Microsoft Entra",
+      "topics": [
+        "權限複核清單"
+      ],
+      "feature": "應用程式與群組存取權複核",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://learn.microsoft.com/zh-tw/entra/id-governance/review-your-access",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Azure Monitor",
+      "topics": [
+        "服務異常事件摘要"
+      ],
+      "feature": "事件活動記錄",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://learn.microsoft.com/zh-tw/azure/azure-monitor/essentials/activity-log-schema",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Azure Data Factory",
+      "topics": [
+        "資料管線排程監測"
+      ],
+      "feature": "管線執行監視",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://learn.microsoft.com/zh-tw/azure/data-factory/monitor-visually",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Outlook Copilot",
+      "topics": [
+        "電子郵件回覆待辦",
+        "業務外聯草稿"
+      ],
+      "feature": "電子郵件草稿",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://support.microsoft.com/zh-tw/outlook/copilot-pages/draft-an-email-message-with-copilot-in-outlook",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "威力導演",
+      "topics": [
+        "音訊剪輯標記"
+      ],
+      "feature": "時間軸與音軌編輯",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://tw.cyberlink.com/stat/edms/pdr_training/cht/basic_03.html",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "Copilot Studio",
+      "topics": [
+        "客服聊天機器人回放"
+      ],
+      "feature": "對話工作階段分析",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://learn.microsoft.com/zh-tw/microsoft-copilot-studio/analytics-overview",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Power BI",
+      "topics": [
+        "資料報表異常標記"
+      ],
+      "feature": "時間序列異常偵測",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://learn.microsoft.com/zh-tw/power-bi/visuals/power-bi-visualization-anomaly-detection",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Microsoft Planner",
+      "topics": [
+        "專案延誤預警"
+      ],
+      "feature": "專案任務規劃",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://support.microsoft.com/zh-tw/planner/teams/advanced-capabilities-with-premium-plans-in-planner",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Microsoft Forms",
+      "topics": [
+        "表單缺漏檢查"
+      ],
+      "feature": "問卷欄位設定",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://support.microsoft.com/zh-tw/forms/format-your-survey-or-quiz-questions",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Microsoft Teams 語音信箱",
+      "topics": [
+        "電話留言歸檔"
+      ],
+      "feature": "語音留言查閱",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://support.microsoft.com/zh-tw/teams/calls-devices/check-your-voicemail-in-microsoft-teams",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "PowerPoint",
+      "topics": [
+        "簡報數字核對"
+      ],
+      "feature": "同步更新試算表資料",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://support.microsoft.com/zh-tw/powerpoint/insert-and-update-excel-data-in-powerpoint",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Teams 會議",
+      "topics": [
+        "會議議程彙整"
+      ],
+      "feature": "會議排程與討論",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://support.microsoft.com/zh-tw/teams/education/quick-start/schedule-and-join-a-meeting",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Cloud Translation",
+      "topics": [
+        "翻譯術語一致性"
+      ],
+      "feature": "翻譯詞彙表",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://docs.cloud.google.com/translate/docs/advanced/glossary?hl=zh-TW",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Publer",
+      "topics": [
+        "社群貼文排程"
+      ],
+      "feature": "跨平台社群排程",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://moge.ai/tw/product/publer",
+      "relation": "substitute",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Rankking",
+      "topics": [
+        "搜尋排名監測",
+        "內容行銷選題"
+      ],
+      "feature": "搜尋關鍵字規劃",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://ranking.works/help/keyword-research/",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "證交所公開資訊觀測站",
+      "topics": [
+        "投資研究來源核對"
+      ],
+      "feature": "上市公司資訊檢索",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://academy.twse.com.tw/page/library/tips/6.html",
+      "relation": "substitute",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "SharePoint 文件庫",
+      "topics": [
+        "融資資料室索引"
+      ],
+      "feature": "共享文件與索引",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://support.microsoft.com/zh-tw/sharepoint/documents-and-library/what-is-a-document-library",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "FleetCare",
+      "topics": [
+        "車隊保養提醒",
+        "維修工單排程"
+      ],
+      "feature": "車輛與設備維護排程",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://bubbletown.tw/ai/services/litron-fleetcare",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "iTEC ERP",
+      "topics": [
+        "現金流情境比較"
+      ],
+      "feature": "財務及現金流量報表",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.itecerp.com/%E8%B2%A1-%E8%B2%A1%E5%8B%99%E7%AE%A1%E7%90%86/%E8%B2%A1%E5%8B%99%E6%9C%83%E8%A8%88.html",
+      "relation": "adjacent",
+      "scope": "taiwan_reference"
+    },
+    {
+      "name": "iPhone 照片",
+      "topics": [
+        "圖片素材重複檢查"
+      ],
+      "feature": "辨識重複照片與影片",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://support.apple.com/zh-tw/guide/iphone/iph1978d9c23/27/ios/27",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "Azure OpenAI 評分器",
+      "topics": [
+        "模型評測結果比對"
+      ],
+      "feature": "模型輸出評估",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://learn.microsoft.com/zh-tw/azure/foundry/concepts/evaluation-evaluators/azure-openai-graders",
+      "relation": "adjacent",
+      "scope": "localized_reference"
+    },
+    {
+      "name": "SharePoint 版本歷程",
+      "topics": [
+        "提示詞版本紀錄"
+      ],
+      "feature": "以文件歷程保存提示詞版本",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://support.microsoft.com/zh-tw/sharepoint/documents-and-library/restore-a-previous-version-of-an-item-or-file-in-sharepoint",
+      "relation": "substitute",
+      "scope": "localized_reference"
     }
   ]
 }

@@ -1,0 +1,26 @@
+"""Compile a standalone static founder workbench from public data only."""
+import json
+import sys
+
+from research import ROOT, read
+from founder import plans
+from yc import topics
+
+
+def build():
+    profile = read(ROOT / "docs/founder-example.json")
+    rows = plans(dict(profile, budget_twd=1000000, development_weeks=52))
+    lookup = {r["title"]: r for r in topics(True, True)}
+    for r in rows:
+        r["values"] = lookup[r["title"]]["values"]
+    data = json.dumps(dict(profile=profile, rows=rows), ensure_ascii=False, separators=(",", ":"))
+    return (ROOT / "tools/studio.html").read_text(encoding="utf8").replace("/*PUBLIC*/", data.replace("<", r"\u003c"))
+
+
+if __name__ == "__main__":
+    path = ROOT / "docs/index.html"
+    if "--check" in sys.argv:
+        if path.read_text(encoding="utf8") != build():
+            sys.exit("Run python tools/studio.py")
+    else:
+        path.write_text(build(), encoding="utf8")

@@ -66,3 +66,12 @@ class Planning(unittest.TestCase):
         self.assertEqual(personal["finance"]["cac_twd"], baseline["cac_twd"])
         self.assertGreater(personal["founder_fit"]["delta"], 0)
         self.assertEqual(personal["finance"]["target_accounts"], personal["scenario"]["accounts"])
+
+    def test_exact_vendor_over_module(self):
+        from tools.benchmark import CASES, select_result
+        case = next(c for c in CASES if c["query"] == "Jobdone")
+        base = dict(name="Jobdone", price_twd=None, source="product", as_of="2026-12-20")
+        module = dict(base, name="Jobdone 施工日誌", source="module")
+        self.assertEqual(select_result(case, [module, base])["source"], "product")
+        with self.assertRaises(ValueError):
+            select_result(case, [base, base])

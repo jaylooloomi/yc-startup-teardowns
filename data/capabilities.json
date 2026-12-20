@@ -60,7 +60,8 @@
       "coverage",
       "taiwan",
       "finance",
-      "track"
+      "track",
+      "evidence"
     ],
     "input": "CLI arguments",
     "output": "JSON by default",
