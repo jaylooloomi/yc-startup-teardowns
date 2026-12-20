@@ -120,6 +120,896 @@
       "region": "unknown",
       "willingness_to_pay": "unknown",
       "url": "https://ithelp.ithome.com.tw/questions/10212071"
+    },
+    {
+      "topic": "工廠訂單差異檢查",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/AccountingDepartment/comments/1w274pn/how_do_you_handle_po_vs_invoice_price_differences/",
+      "date": "2026-08-30",
+      "kind": "adjacent",
+      "summary": "採購人員詢問訂單與發票價格不符時的處理方式，未涉及原始報價單。"
+    },
+    {
+      "topic": "代理操作前核准與收據",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/AIsafety/comments/1yn02j1/agentic_ai/",
+      "date": "2026-12-17",
+      "kind": "direct",
+      "summary": "希望限制"
+    },
+    {
+      "topic": "業務會後追蹤草稿",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/salesengineers/comments/1qlvxqt/how_do_you_handle_postmeeting_followup_emails/",
+      "date": "2026-01-24",
+      "kind": "direct",
+      "summary": "業務通話後需將筆記改寫成跟進郵件，詢問他人做法。"
+    },
+    {
+      "topic": "診所預約改期分流",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/medicine/comments/1ygxzw9/patient_portal_self_scheduling_or_how_to_rapidly/",
+      "date": "2026-12-09",
+      "kind": "adjacent",
+      "summary": "診所開放病患自助預約後，第一線人員反映排程流程出現問題。"
+    },
+    {
+      "topic": "貨運約車衝突檢查",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/FreightBrokers/comments/q164ag",
+      "date": "2021-10-04",
+      "kind": "direct",
+      "summary": "貨主反映收貨方要求先派車才能預約，與承運方的流程衝突。"
+    },
+    {
+      "topic": "保險文件缺件預檢",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/legaladvice/comments/13kiy7e",
+      "date": "2023-05-18",
+      "kind": "adjacent",
+      "summary": "寵物保險理賠遇到文件缺漏爭議，非投保前檢查案例。"
+    },
+    {
+      "topic": "合約條款差異摘要",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Lawyertalk/comments/1sy2vbo/does_anyone_know_how_to_redline/",
+      "date": "2026-04-28",
+      "kind": "alternative",
+      "summary": "法律工作者以文件比對功能複查合約標記的變更。"
+    },
+    {
+      "topic": "課程錯題整理",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Mcat/comments/1t0rjjv/error_log/",
+      "date": "2026-05-01",
+      "kind": "adjacent",
+      "summary": "考生想避免因漏讀或誤解題目而重複犯錯，未說明教師端需求。"
+    },
+    {
+      "topic": "程式碼審查摘要",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/programming/comments/18mghkp",
+      "date": "2023-12-20",
+      "kind": "adjacent",
+      "summary": "開發者討論程式碼審查方法，未指明需要自動摘要。"
+    },
+    {
+      "topic": "影音文字校對",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/editors/comments/z1basc",
+      "date": "2022-11-21",
+      "kind": "direct",
+      "summary": "剪輯者面對客戶要求修訂逐字字幕，需判斷哪些口語內容應調整。"
+    },
+    {
+      "topic": "電子郵件回覆待辦",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/ADHD/comments/1cr3i0l",
+      "date": "2024-05-13",
+      "kind": "direct",
+      "summary": "寄出工作郵件後難以追蹤後續回覆。"
+    },
+    {
+      "topic": "PDF 表格轉錄",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/excel/comments/1gsqyjq/any_ideas_on_how_to_extract_table_data_from_pdf/",
+      "date": "2024-11-16",
+      "kind": "direct",
+      "summary": "從"
+    },
+    {
+      "topic": "文件索引補標",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/DataHoarder/comments/1wxsk64/file_organisers/",
+      "date": "2026-10-04",
+      "kind": "alternative",
+      "summary": "討論建議用標籤式檔案瀏覽器整理文件。"
+    },
+    {
+      "topic": "內部知識問答引用",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/chatbot/comments/1qstpfv/how_are_enterprises_choosing_between_dedicated_ai/",
+      "date": "2026-02-01",
+      "kind": "adjacent",
+      "summary": "企業用途的提問者在比較知識庫聊天工具，未確認引文查核需求。"
+    },
+    {
+      "topic": "企業搜尋結果去重",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/sharepoint/comments/154uxo8",
+      "date": "2023-07-20",
+      "kind": "adjacent",
+      "summary": "詢問"
+    },
+    {
+      "topic": "會議議程彙整",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/projectmanagement/comments/1ario9v",
+      "date": "2024-02-15",
+      "kind": "direct",
+      "summary": "專案管理者詢問會議議程要多早準備與採用哪些工具。"
+    },
+    {
+      "topic": "專案延誤預警",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/projectmanagement/comments/1mk7mgd",
+      "date": "2025-08-07",
+      "kind": "direct",
+      "summary": "同時管理多個專案時遇到持續延期，詢問如何應對。"
+    },
+    {
+      "topic": "流程步驟盤點",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/sysadmin/comments/18923zp/how_do_you_document_random_procedures_and/",
+      "date": "2023-12-02",
+      "kind": "direct",
+      "summary": "系統管理員想知道如何記錄零散流程和自動化作業。"
+    },
+    {
+      "topic": "表單缺漏檢查",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/excel/comments/s763ve",
+      "date": "2022-01-18",
+      "kind": "direct",
+      "summary": "希望在試算表中強制填妥指定欄位。"
+    },
+    {
+      "topic": "語音逐字稿校訂",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/premiere/comments/1szdbmh/auto_transcription_cutting_off_first_and_last_word/",
+      "date": "2026-04-29",
+      "kind": "direct",
+      "summary": "自動轉錄漏掉句首或句尾的字，增加人工校訂量。"
+    },
+    {
+      "topic": "電話留言歸檔",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1qiwvj3/how_to_handle_calls_forwarding_and_voicemail_with/",
+      "date": "2026-01-21",
+      "kind": "direct",
+      "summary": "全遠端小團隊難以共同管理來電。"
+    },
+    {
+      "topic": "翻譯術語一致性",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/TranslationStudies/comments/d8jg2k",
+      "date": "2019-09-24",
+      "kind": "adjacent",
+      "summary": "訪談提到譯者選詞困難，未確認跨文件自動統一的需求。"
+    },
+    {
+      "topic": "簡報數字核對",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/excel/comments/gi3m2e",
+      "date": "2020-05-12",
+      "kind": "direct",
+      "summary": "希望將試算表儲存格的數值連到簡報文字。"
+    },
+    {
+      "topic": "研究報告摘要",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/PublicPolicy/comments/1bqq349",
+      "date": "2024-03-29",
+      "kind": "direct",
+      "summary": "研究生詢問如何整合多篇文獻的發現。"
+    },
+    {
+      "topic": "資料報表異常標記",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/PowerBI/comments/d5zrst",
+      "date": "2019-09-18",
+      "kind": "direct",
+      "summary": "尋求能自動找出資料異常的警示方式。"
+    },
+    {
+      "topic": "銷售名單去重",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/salesforce/comments/v98k04",
+      "date": "2022-06-10",
+      "kind": "direct",
+      "summary": "詢問如何處理"
+    },
+    {
+      "topic": "商機階段整理",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/SalesOperations/comments/1wy1txn/crm_data_is_always_outdated_by_friday_how_are/",
+      "date": "2026-10-05",
+      "kind": "direct",
+      "summary": "銷售團隊的"
+    },
+    {
+      "topic": "業務外聯草稿",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Entrepreneur/comments/1rfzl9r/how_to_write_good_outreach_emails/",
+      "date": "2026-02-27",
+      "kind": "alternative",
+      "summary": "討論建議先向潛客提供價值再提出請求。"
+    },
+    {
+      "topic": "銷售演練回饋",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/sales/comments/19ac517/how_do_you_practice_coldcalling_objections/",
+      "date": "2024-01-19",
+      "kind": "direct",
+      "summary": "詢問如何演練陌生開發遇到的異議。"
+    },
+    {
+      "topic": "報價提案核對",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Rag/comments/1wxaxu2/intern_building_an_rfp_compliance_checker_rag/",
+      "date": "2026-10-04",
+      "kind": "direct",
+      "summary": "投標規格與技術提案自動比對結果不可靠。"
+    },
+    {
+      "topic": "行銷廣告素材檢查",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/FacebookAds/comments/1rrtwh8/creative_ad_sizes_and_placement/",
+      "date": "2026-03-12",
+      "kind": "direct",
+      "summary": "投放廣告時不清楚如何依版位調整素材尺寸。"
+    },
+    {
+      "topic": "社群貼文排程",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/SocialMediaMarketing/comments/1q2yeas/q_what_tools_to_use_for_posting_content_across/",
+      "date": "2026-01-03",
+      "kind": "direct",
+      "summary": "希望以有限成本同時在五個平台發文。"
+    },
+    {
+      "topic": "網紅合作名單",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/influencermarketing/comments/1ymwnwz/influencer_marketing_people_whats_your_goto/",
+      "date": "2026-12-17",
+      "kind": "direct",
+      "summary": "行銷人員正為公司選擇管理網紅合作的工具。"
+    },
+    {
+      "topic": "搜尋排名監測",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/WebsiteSEO/comments/1ym2dhb/is_there_a_reliable_tool_to_check_keyword/",
+      "date": "2026-12-16",
+      "kind": "direct",
+      "summary": "手動查詢搜尋排名不便，想找穩定的追蹤工具。"
+    },
+    {
+      "topic": "內容行銷選題",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/socialmedia/comments/1v0ou4n/i_started_planning_my_social_media_content/",
+      "date": "2026-07-19",
+      "kind": "alternative",
+      "summary": "社群經營者分享從每天想貼文改成按月規劃的做法。"
+    },
+    {
+      "topic": "品牌評論整理",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/GoogleMyBusiness/comments/1vexpph/random_negative_google_review/",
+      "date": "2026-08-04",
+      "kind": "adjacent",
+      "summary": "商戶面對突發負評感到困擾，未確認批次分析需求。"
+    },
+    {
+      "topic": "電商商品描述校對",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/shopify_geeks/comments/1yi7yec/anyone_letting_claude_or_chatgpt_bulk_edit_their/",
+      "date": "2026-12-11",
+      "kind": "adjacent",
+      "summary": "店家討論使用"
+    },
+    {
+      "topic": "零售庫存預警",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/shopify/comments/1rx3jqg/almost_out_of_stock_message/",
+      "date": "2026-03-18",
+      "kind": "adjacent",
+      "summary": "商家討論接近缺貨的訊息顯示，未說明內部補貨門檻。"
+    },
+    {
+      "topic": "採購詢價比對",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/procurement/comments/18m7imf/managing_quotes_received_from_vendors/",
+      "date": "2023-12-19",
+      "kind": "alternative",
+      "summary": "有人使用資料夾與試算表主檔管理廠商報價。"
+    },
+    {
+      "topic": "供應鏈交期追蹤",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/supplychain/comments/1re436e/anyone_else_tired_of_constantly_chasing_suppliers/",
+      "date": "2026-02-25",
+      "kind": "direct",
+      "summary": "製造業採購需要反覆追問供應商訂單進度。"
+    },
+    {
+      "topic": "物流配送例外清單",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/shopify/comments/1vgdiz3/shopify_tracking_dashboard_keeps_labeling/",
+      "date": "2026-08-05",
+      "kind": "direct",
+      "summary": "商家反映物流後台把包裹標成遲送，需核實實際進度。"
+    },
+    {
+      "topic": "車隊保養提醒",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/fleetmanagement/comments/1o5vf7b/quickly_tracking_maintenance_with_a_photo/",
+      "date": "2025-10-13",
+      "kind": "alternative",
+      "summary": "開發者介紹用維修發票照片登錄保養及里程的做法，尚無採用證據。"
+    },
+    {
+      "topic": "餐飲訂單彙總",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/midlyinteresting/comments/1t93z5d/this_restaurant_has_five_different_delivery/",
+      "date": "2026-05-10",
+      "kind": "adjacent",
+      "summary": "餐廳同時使用多台外送平板，未確認業者採購意願。"
+    },
+    {
+      "topic": "旅遊行程衝突檢查",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/TravelHacks/comments/1efpdo1",
+      "date": "2024-07-30",
+      "kind": "direct",
+      "summary": "安排行程時希望工具能將移動時間算入。"
+    },
+    {
+      "topic": "租賃到期追蹤",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/PropertyManagement/comments/1mnn0sa/landlords_of_550_units_how_do_you_actually_keep/",
+      "date": "2025-08-11",
+      "kind": "direct",
+      "summary": "自管房東詢問如何兼顧租約到期、續約與維護追蹤。"
+    },
+    {
+      "topic": "房仲物件摘要",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/realtors/comments/1d27v8n",
+      "date": "2024-05-28",
+      "kind": "alternative",
+      "summary": "討論建議參考過去房源文案找出值得介紹的特徵。"
+    },
+    {
+      "topic": "工地進度日報",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Construction/comments/1pk6ouk/whats_your_system_for_tracking_daily_logs_and/",
+      "date": "2025-12-11",
+      "kind": "direct",
+      "summary": "商用工程需要每日記錄及彙整多家供應商的收據，行政負擔大。"
+    },
+    {
+      "topic": "維修工單排程",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Dynamics365/comments/1nbndv9/field_service_workorder_booking_with_workaround/",
+      "date": "2025-09-08",
+      "kind": "direct",
+      "summary": "現場派工需把技師前往倉庫和取貨的時間計入。"
+    },
+    {
+      "topic": "製造品檢紀錄",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Metrology/comments/1akzrjj",
+      "date": "2024-02-07",
+      "kind": "adjacent",
+      "summary": "製造業從業者詢問填寫尺寸檢驗表的經驗。"
+    },
+    {
+      "topic": "能源帳單趨勢",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/smarthome/comments/1jwvn97",
+      "date": "2025-04-12",
+      "kind": "adjacent",
+      "summary": "家庭使用者討論分項監測耗電的價值，未確認企業場景。"
+    },
+    {
+      "topic": "碳盤查憑證整理",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/carbonaccounting/comments/1y8xqi6/whats_been_the_hardest_part_of_collecting_scope_3/",
+      "date": "2026-11-30",
+      "kind": "adjacent",
+      "summary": "討論詢問向供應商取得範疇三資料的難處，非已驗證採購案。"
+    },
+    {
+      "topic": "農場作業日誌",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/farming/comments/1ich8qw",
+      "date": "2025-01-29",
+      "kind": "direct",
+      "summary": "農業從業者想了解其他人如何記錄成本與收益。"
+    },
+    {
+      "topic": "招募履歷欄位核對",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/recruiting/comments/12a4u7g",
+      "date": "2023-04-03",
+      "kind": "direct",
+      "summary": "求職者抱怨上傳履歷後仍需修正解析錯誤。"
+    },
+    {
+      "topic": "薪資異動核對",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/humanresources/comments/1y5fhvj/how_do_your_hr_and_payroll_teams_track_pay_issues/",
+      "date": "2026-11-25",
+      "kind": "alternative",
+      "summary": "人資人員提到用持續更新的試算表追蹤薪資問題。"
+    },
+    {
+      "topic": "員工訓練進度",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/humanresources/comments/1y717x7/how_do_midsize_companies_actually_track_mandatory/",
+      "date": "2026-11-27",
+      "kind": "direct",
+      "summary": "中型公司的人資人員詢問如何追蹤必修訓練。"
+    },
+    {
+      "topic": "員工福利問答",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/humanresources/comments/1mrbp49",
+      "date": "2025-08-15",
+      "kind": "alternative",
+      "summary": "福利與請假業務從業者在線答疑，提供人工問答參考。"
+    },
+    {
+      "topic": "學習教材出題",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/GetStudying/comments/1szxa0a/how_do_i_create_quizzes/",
+      "date": "2026-04-30",
+      "kind": "direct",
+      "summary": "學習者希望從讀過的內容建立測驗以便複習。"
+    },
+    {
+      "topic": "語言口說練習",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/languagelearning/comments/1pwmn7e/studying_english_every_day_but_still_afraid_to/",
+      "date": "2025-12-27",
+      "kind": "direct",
+      "summary": "英語學習者持續學習卻仍不敢開口。"
+    },
+    {
+      "topic": "醫療紀錄缺欄檢查",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/nursing/comments/1k2h4rk",
+      "date": "2025-04-18",
+      "kind": "adjacent",
+      "summary": "新進從業者擔心紀錄出錯，討論文件撰寫注意事項。"
+    },
+    {
+      "topic": "醫療請款退件整理",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/MedInsuranceBilling/comments/1swdkl7/need_your_review/",
+      "date": "2026-04-26",
+      "kind": "alternative",
+      "summary": "工具開發者自述長期處理拒付代碼與申訴信，具推廣動機。"
+    },
+    {
+      "topic": "診所行政來訊排程",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/FamilyMedicine/comments/1xeizv0/how_are_you_dealing_with_portal_messages/",
+      "date": "2026-10-24",
+      "kind": "direct",
+      "summary": "小型診所反映患者平台收件匣占用大量醫師時間。"
+    },
+    {
+      "topic": "保險理賠案件追蹤",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Progressiveinsurance/comments/1yooqti/another_havent_heard_back_from_adjuster_but_this/",
+      "date": "2026-12-19",
+      "kind": "direct",
+      "summary": "事故當事人反映等待理賠人員回覆過久。"
+    },
+    {
+      "topic": "保單續期提醒",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/ADHD/comments/19d5lmj",
+      "date": "2024-01-22",
+      "kind": "adjacent",
+      "summary": "使用者分享自行車保險到期續約經驗，未證明需要提醒軟體。"
+    },
+    {
+      "topic": "法律案件時程",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/paralegal/comments/1roal39/how_do_you_keep_track_of_all_the_different_filing/",
+      "date": "2026-03-09",
+      "kind": "adjacent",
+      "summary": "討論涉及法律文件截止日期管理，部分回覆質疑廣告動機。"
+    },
+    {
+      "topic": "法遵證據清冊",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Compliance/comments/1rwfsrs/why_is_collecting_evidence_the_worst_part_of_soc_2/",
+      "date": "2026-03-17",
+      "kind": "direct",
+      "summary": "團隊反映合規查核中蒐集佐證費時。"
+    },
+    {
+      "topic": "稽核抽樣工作底稿",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Accounting/comments/1ykvnao/some_auditors_really_dont_get_the_point_of_the_job/",
+      "date": "2026-12-14",
+      "kind": "adjacent",
+      "summary": "討論將查核樣本錯誤推論到整體的限制，未要求底稿軟體。"
+    },
+    {
+      "topic": "稅務附件歸檔",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/TaxActCommunity/comments/1ycowfb/before_december_gets_busier_give_your_tax/",
+      "date": "2026-12-04",
+      "kind": "alternative",
+      "summary": "有人建議將散落在信箱與紙本中的報稅文件集中保存。"
+    },
+    {
+      "topic": "應付帳款重複檢查",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Accounting/comments/1nofvhs/struggles_with_detecting_complex_duplicate/",
+      "date": "2025-09-23",
+      "kind": "direct",
+      "summary": "應付帳款主管遇到同一廠商款項經不同流程支付兩次。"
+    },
+    {
+      "topic": "費用報銷分類",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Accounting/comments/1ykj8ne/amex_and_chase_expenses_getting_mixed_up_with/",
+      "date": "2026-12-14",
+      "kind": "direct",
+      "summary": "企業卡交易與員工報銷混在一起，增加費用辨識難度。"
+    },
+    {
+      "topic": "現金流情境比較",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/excel/comments/18dqj28",
+      "date": "2023-12-08",
+      "kind": "direct",
+      "summary": "使用者受託重新設計現金流模型，詢問建模方式。"
+    },
+    {
+      "topic": "支付失敗彙整",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/SaaS/comments/1v1rsvo/how_do_you_actually_handle_failed_stripe_payments/",
+      "date": "2026-07-20",
+      "kind": "direct",
+      "summary": "使用"
+    },
+    {
+      "topic": "訂閱帳單用量核對",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/SaaS/comments/14xq6wf/what_is_an_acceptable_inaccuracy_in_usage_data/",
+      "date": "2023-07-12",
+      "kind": "adjacent",
+      "summary": "計量系統開發者徵詢用量誤差容忍度，非付款方的直接抱怨。"
+    },
+    {
+      "topic": "融資資料室索引",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/founder/comments/1xfk5t8/the_seed_data_room_id_set_up_before_anyone_asks/",
+      "date": "2026-10-26",
+      "kind": "alternative",
+      "summary": "貼文提出募資前準備資料室的文件清單。"
+    },
+    {
+      "topic": "投資研究來源核對",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/ValueInvesting/comments/17rc862",
+      "date": "2023-11-09",
+      "kind": "adjacent",
+      "summary": "投資新手尋找股票基本面資料工具，未明確要求自動核對來源。"
+    },
+    {
+      "topic": "貸款文件進度追蹤",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Mortgages/comments/1s0gsqm/why_do_lenders_keep_asking_for_more_documents/",
+      "date": "2026-03-22",
+      "kind": "direct",
+      "summary": "申辦房貸時反覆被要求補交文件。"
+    },
+    {
+      "topic": "資料庫欄位字典",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/dataengineering/comments/1fbrfzq",
+      "date": "2024-09-08",
+      "kind": "alternative",
+      "summary": "資料工程師用試算表向他人說明"
+    },
+    {
+      "topic": "資料管線排程監測",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/dataengineering/comments/1sf6bdy/manual_monitoring_as_data_engineer/",
+      "date": "2026-04-07",
+      "kind": "direct",
+      "summary": "管線已有失敗通知，仍需人工監看，詢問其他做法。"
+    },
+    {
+      "topic": "API 文件範例核對",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/developersIndia/comments/1qp5sjw/how_do_you_guys_actually_learn_new_apis_without/",
+      "date": "2026-01-28",
+      "kind": "adjacent",
+      "summary": "開發者反映"
+    },
+    {
+      "topic": "軟體測試案例整理",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/QualityAssurance/comments/1eqe8cy/which_tool_are_you_using_to_manage_your_test_cases/",
+      "date": "2024-08-12",
+      "kind": "direct",
+      "summary": "測試人員詢問可用於管理測試案例的工具。"
+    },
+    {
+      "topic": "產品錯誤回報分群",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/SoftwareEngineering/comments/1rks9ie/how_do_engineering_teams_actually_handle_bug/",
+      "date": "2026-03-04",
+      "kind": "adjacent",
+      "summary": "提問者想了解工程團隊如何分派錯誤回報，未特別確認去重需求。"
+    },
+    {
+      "topic": "開發需求規格整理",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/SoftwareEngineering/comments/1fdw6aj/requirements_gathering/",
+      "date": "2024-09-10",
+      "kind": "direct",
+      "summary": "軟體工程師表示蒐集需求有困難，向同業請教。"
+    },
+    {
+      "topic": "雲端費用歸戶",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/aws/comments/1xcqm50/we_stopped_putting_team_in_our_aws_cost/",
+      "date": "2026-10-22",
+      "kind": "alternative",
+      "summary": "團隊分享調整雲端資源成本分組標籤的做法。"
+    },
+    {
+      "topic": "服務異常事件摘要",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/devops/comments/ijhceu",
+      "date": "2020-08-30",
+      "kind": "direct",
+      "summary": "詢問如何記錄正式環境故障與相關事件。"
+    },
+    {
+      "topic": "資安問卷佐證整理",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/CustomerSuccess/comments/1nhfz2y/drowning_in_customer_security_questionnaires_any/",
+      "date": "2025-09-15",
+      "kind": "direct",
+      "summary": "企業銷售過程反覆遇到客戶資安問卷，團隊尋找減輕負擔的方法。"
+    },
+    {
+      "topic": "模型評測結果比對",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yo0dmy/lies_damned_lies_and_ai_benchmarks/",
+      "date": "2026-12-18",
+      "kind": "adjacent",
+      "summary": "討論提醒單一基準不足以比較表現相近的模型。"
+    },
+    {
+      "topic": "提示詞版本紀錄",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/AgentsOfAI/comments/1yeyddf/where_do_you_keep_prompts_in_git_or_in_a_tool/",
+      "date": "2026-12-07",
+      "kind": "alternative",
+      "summary": "有人建議每次輸出一併記錄提示詞版本。"
+    },
+    {
+      "topic": "客服聊天機器人回放",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/ChatGPT/comments/1qgpgwn/archived_chat/",
+      "date": "2026-01-19",
+      "kind": "adjacent",
+      "summary": "使用者遇到聊天歷史消失，未確認客服團隊的回放需求。"
+    },
+    {
+      "topic": "圖片素材重複檢查",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/DataHoarder/comments/1odo0gl/all_the_photos_and_videos_i_ever_took_i_need_to/",
+      "date": "2025-10-23",
+      "kind": "direct",
+      "summary": "使用者需要整理多年累積的影像及重複檔案。"
+    },
+    {
+      "topic": "音訊剪輯標記",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/podcasting/comments/1pyre0z/chapters_vs_timestamps/",
+      "date": "2025-12-29",
+      "kind": "adjacent",
+      "summary": "聽眾比較播客章節和時間戳，未證實剪輯端自動標記需求。"
     }
   ]
 }

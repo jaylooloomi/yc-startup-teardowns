@@ -54,7 +54,8 @@ class Discovery(unittest.TestCase):
         self.assertEqual(len(rows), 100)
         archive = json.loads((ROOT / "sources/demand/discussions.json").read_text(encoding="utf8"))
         self.assertEqual(sum(r["total_threads"] for r in rows), len(archive["items"]))
-        self.assertTrue(any(r["evidence"] == "unknown" for r in rows))
+        self.assertTrue(all(r["total_threads"] >= 1 for r in rows))
+        self.assertTrue(all(r["willingness_to_pay"] == "unknown" for r in rows))
         for row in rows:
             self.assertEqual(row["total_threads"], len({s["url"] for s in row["signals"]}))
             for signal in row["signals"]:

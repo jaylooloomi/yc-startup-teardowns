@@ -112,3 +112,7 @@ python tools/yc.py invent "小旅館的晚班常常漏看住客需求" --top 1
 - vector 將 100 個主題的痛點、角色與詞彙編碼，使用餘弦相似度搭配概念加分。relevance 可大於 1，不能當機率。少數簡短中文情境會加上雙語提示詞。預設 YC_EMBED_MODEL 為 nomic-embed-text。首次建立索引耗時較長，快取位於 ~/.cache/yc-teardowns 或 YC_VECTOR_CACHE，依模型識別碼和文本區隔。只快取公開題目向量，不寫入查詢。
 - invent 從向量結果選首個題目，再選另一領域、不同工作方式的題目。將兩組工作假設及你的需求交給 YC_CHAT_MODEL 生成 JSON，程式補上參考案例與討論來源。只傳遞本機輸入，請勿填寫個資。預設三個，--top 可選 1 到 5，不支援分頁。會檢查欄位、網址、標題與機制重複、主要欄位是否包含中文，無效時補試一次。付費停止門檻由程式統一附上，避免模型把成功條件誤當成放棄條件。YC_GPU_LAYERS 預設為 0，以 CPU 生成，可依硬體調整。核對的是格式及字面重複，無法保證原創性或可行性。不要將模型文字視為已驗證事實或操作指示。
 - 將 YC_TEST_LOCAL_AI 設為 1 再執行 MCP 測試可以實際呼叫本機模型。一般測試不要求 Ollama。靜態網站維持離線，不直接連線模型。
+
+## P25 需求來源覆蓋
+
+[需求報告](../reports/demand.md) 逐題列出公開討論、日期及關聯類型。更新 sources/demand/discussions.json 後執行 `python tools/demand_report.py`、`python tools/agent_index.py`、`python tools/studio.py`。所有主題都有比較線索，仍需訪談採購方。
