@@ -75,7 +75,7 @@ What the repository has actually run, as of 2026-12-20. Nothing here is a measur
 
 - **Tests:** `python -m unittest discover -s tests` ran 89 tests, all passing (local run on Python 3.14.2, Windows).
 - **Teardowns:** 17 company teardowns, all from the Winter 2027 batch, live in [`batches/W27/`](batches/W27/).
-- **Experiments:** 17 experiment records exist. **All 17 are `proposed`. None has been executed**, so no experiment result is claimed.
+- **Experiments:** [`experiments/`](experiments/) holds one prepared experiment (Plyxl, single-job record). Each of the 17 teardowns in `data/index.json` has `experiment_status` set to `proposed`. **None has been executed**, so no experiment result is claimed.
 - **Catalog:** the snapshot dated 2026-12-14 lists 6,417 distinct records from 2005 to 2027, and 854 companies from the 2026 batches. These are snapshot counts, not a claim of live completeness.
 
 ## Why
@@ -140,7 +140,7 @@ No. The catalog is a dated snapshot of previously indexed public directory recor
 No. A teardown describes what sources say and what can be inferred. Company claims are kept separate, and nothing in the repo has been validated with users.
 
 **Where are the results?**
-There are none yet. All 17 experiment records are `proposed`. A result is recorded only after a dated run.
+There are none yet. The one prepared experiment (Plyxl) and all 17 `experiment_status` entries are still `proposed`. A result is recorded only after a dated run.
 
 ## Limitations
 

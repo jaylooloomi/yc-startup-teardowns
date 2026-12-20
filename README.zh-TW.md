@@ -75,7 +75,7 @@ python tools/find_source.py --batch F26 --catalog     # 2026 秋季班名單
 
 - **測試：** 執行 `python -m unittest discover -s tests`，89 項全部通過（本機 Python 3.14.2，Windows）。
 - **拆解：** 目前有 17 篇公司拆解，全部來自 2027 冬季班，位於 [`batches/W27/`](batches/W27/)。
-- **實驗：** 有 17 筆實驗紀錄，**全部為 `proposed`（提案），尚未執行**，因此沒有任何實驗結果可以宣稱。
+- **實驗：** [`experiments/`](experiments/) 內有 1 個已備妥的實驗（Plyxl，單一工單記錄）。`data/index.json` 中 17 篇拆解的 `experiment_status` 皆為 `proposed`（提案）。**全部尚未執行**，因此沒有任何實驗結果可以宣稱。
 - **名單索引：** 2026-12-14 快照收錄 6,417 筆不重複紀錄（2005 至 2027），其中 2026 各班 854 家。這些是快照數字，不代表即時完整。
 
 ## 為什麼做這個
@@ -140,7 +140,7 @@ python tools/check_consistency.py
 不能。拆解描述的是來源說了什麼，以及可以推論什麼。公司宣稱會另外標記，而且 repo 內的結論尚未經過使用者驗證。
 
 **結果在哪裡？**
-目前還沒有。17 筆實驗紀錄全部是 `proposed`。只有附日期的執行才會寫入結果。
+目前還沒有。唯一備妥的實驗（Plyxl）與 17 筆 `experiment_status` 都還是 `proposed`。只有附日期的執行才會寫入結果。
 
 ## 限制
 
