@@ -215,3 +215,7 @@ python tools/decision.py "房務交班清單" "住客特殊需求・收件預檢
 ai.json 可使用 invent 完整輸出。可重複指定 --ideas。origin 的 catalog 取原始五項分數，inherited 沿用母題，source_mean 對兩個來源逐項平均，任一來源缺值則該項未知。後兩者只是參考，無法證明提案表現更好。manual 表示 --custom 提供的獨立評分，以 idea_id 為鍵並使用 P31 的五欄物件，可含小數。分數以本次權重重算，與公開榜單的權重可能不同。
 
 missing 列出未知項目，coverage_pct 是可用權重占比。分母只計已知權重，完全缺失時 score 為 null 並排在最後。不同覆蓋率的分數需另查缺失證據。同分依題名排序。P34 plan 可附 idea_id，AI 僅以 ID 套用回饋，其他類型仍相容舊版題名紀錄。
+
+## P41 統一 CLI
+
+`python tools/yc.py --help` 列出所有命令。source、research、ranking、board、exchange、brief、decision、venture、benchmark、daily-report 保留原腳本的參數、輸出格式與退出碼。例 `python tools/yc.py brief "房務交班清單" --spec build/spec`。原 opportunities 與 daily 仍回傳分頁 JSON。

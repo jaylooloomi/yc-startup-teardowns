@@ -25,7 +25,7 @@ ROUTES = {
 
 def outputs():
     from graph import views
-    from yc import COMMANDS
+    from yc import COMMANDS, ROUTES as aliases
     for name, rows in views().items():
         yield DATA / (name + ".json"), json.dumps(rows, ensure_ascii=False, indent=2) + "\n"
     catalog = read(DATA / "catalog/index.json")
@@ -54,6 +54,9 @@ def outputs():
                 "query report dashboard sample blind compare".split() if name == "research" else []), input="CLI arguments", output="Markdown" if name in ("daily", "brief") else "JSON by default" if name != "research"
                                   else "query JSON, report Markdown, dashboard HTML, review CSV",
                                   arguments=sorted(set(re.findall(r"--[a-z][a-z-]*", help_text))))
+    for alias, module in aliases.items():
+        route = commands[f"tools/{module}.py"]
+        route["entry"] = f"python tools/yc.py {alias}"
     for name, obj in (("agent-index", index), ("capabilities", commands)):
         yield DATA / (name + ".json"), json.dumps(obj, ensure_ascii=False, indent=2) + "\n"
     stats = " · ".join(f"{key} {value[1]}" for key, value in index.items() if isinstance(value, list))

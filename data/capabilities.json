@@ -15,7 +15,8 @@
       "--help",
       "--input",
       "--output"
-    ]
+    ],
+    "entry": "python tools/yc.py exchange"
   },
   "tools/find_source.py": {
     "purpose": "Locate dated YC records",
@@ -34,7 +35,8 @@
       "--help",
       "--list-batches",
       "--role"
-    ]
+    ],
+    "entry": "python tools/yc.py source"
   },
   "tools/research.py": {
     "purpose": "Audit cohort evidence",
@@ -62,7 +64,8 @@
       "--revenue-model",
       "--training-supplier",
       "--year"
-    ]
+    ],
+    "entry": "python tools/yc.py research"
   },
   "tools/opportunities.py": {
     "purpose": "Inspect scoring rules",
@@ -79,7 +82,8 @@
       "--config",
       "--help",
       "--weights"
-    ]
+    ],
+    "entry": "python tools/yc.py ranking"
   },
   "tools/yc.py": {
     "purpose": "Search and brainstorm",
@@ -112,7 +116,17 @@
       "vector",
       "invent",
       "prd",
-      "evidence"
+      "evidence",
+      "source",
+      "research",
+      "ranking",
+      "board",
+      "exchange",
+      "brief",
+      "decision",
+      "venture",
+      "benchmark",
+      "daily-report"
     ],
     "input": "CLI arguments",
     "output": "JSON by default",
@@ -141,7 +155,8 @@
       "--date",
       "--help",
       "--output"
-    ]
+    ],
+    "entry": "python tools/yc.py daily-report"
   },
   "tools/benchmark.py": {
     "purpose": "Check retrieval accuracy",
@@ -156,7 +171,8 @@
       "--help",
       "--mcp",
       "--tasks"
-    ]
+    ],
+    "entry": "python tools/yc.py benchmark"
   },
   "tools/board.py": {
     "purpose": "Private shortlist",
@@ -172,7 +188,8 @@
       "--note",
       "--rating",
       "--state"
-    ]
+    ],
+    "entry": "python tools/yc.py board"
   },
   "tools/brief.py": {
     "purpose": "PRD, specs, Codex tasks or MVP",
@@ -192,7 +209,8 @@
       "--prompt",
       "--scaffold",
       "--spec"
-    ]
+    ],
+    "entry": "python tools/yc.py brief"
   },
   "tools/decision.py": {
     "purpose": "Compare, size markets or track trials",
@@ -213,7 +231,8 @@
       "--market",
       "--record",
       "--weights"
-    ]
+    ],
+    "entry": "python tools/yc.py decision"
   },
   "tools/venture.py": {
     "purpose": "Competition, pricing and plan",
@@ -231,6 +250,7 @@
       "--plan",
       "--profile",
       "--prompt"
-    ]
+    ],
+    "entry": "python tools/yc.py venture"
   }
 }

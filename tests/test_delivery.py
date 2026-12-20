@@ -166,3 +166,16 @@ class Delivery(unittest.TestCase):
             self.assertIn(name, entry["example"])
             self.assertTrue(set(entry["next_tools"]) <= routes.keys())
             self.assertTrue(entry["purpose"] and entry["result"])
+
+    def test_unified_cli(self):
+        import subprocess
+        from research import ROOT
+        from yc import ROUTES
+        cli = [sys.executable, str(ROOT / "tools/yc.py")]
+        for name in ROUTES:
+            subprocess.run(cli + [name, "--help"], check=True, stdout=subprocess.PIPE)
+        subprocess.run(cli + ["exchange", self.b["title"], "住客特殊需求・收件預檢",
+                              "--output", str(self.out)], check=True)
+        result = subprocess.check_output(cli + ["decision", "--ideas", str(self.out)])
+        self.assertEqual(len(json.loads(result)["ranking"]), 2)
+        self.assertNotEqual(subprocess.run(cli + ["decision", "missing"], capture_output=True).returncode, 0)
