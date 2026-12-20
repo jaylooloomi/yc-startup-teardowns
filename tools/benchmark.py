@@ -40,12 +40,19 @@ def extract(case, row):
     return dict(value=row[case["field"]], source=row.get("source_url", row.get("source")), as_of=row["as_of"])
 
 
+def select_result(case, rows):
+    exact = [r for r in rows if r.get("name", r.get("slug")) == case["query"]]
+    matches = exact or rows
+    if len(matches) != 1:
+        raise ValueError(f"Expected one result for {case['id']}, got {len(matches)}")
+    return extract(case, matches[0])
+
+
 def cli_answers():
     answers = {}
     for c in CASES:
         raw = subprocess.check_output([sys.executable, "tools/yc.py", c["kind"], c["query"]], cwd=ROOT)
-        row, = json.loads(raw)["items"]
-        answers[c["id"]] = extract(c, row)
+        answers[c["id"]] = select_result(c, json.loads(raw)["items"])
     return answers
 
 
@@ -63,8 +70,7 @@ async def mcp_answers():
                                             {"query" if tw else "slug": c["query"]})
             if result.isError:
                 raise RuntimeError(c["id"])
-            row, = result.content
-            answers[c["id"]] = extract(c, json.loads(row.text))
+            answers[c["id"]] = select_result(c, [json.loads(row.text) for row in result.content])
     return answers
 
 
