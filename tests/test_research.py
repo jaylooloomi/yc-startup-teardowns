@@ -23,11 +23,33 @@ class ResearchTests(unittest.TestCase):
 
     def test_baseline(self):
         self.assertEqual([680, 90, 169, 419, 2, 220, 28, 143], r.counts(self.rows))
-        for field, unknown in (("industry", 3), ("customer", 184)):
+        for field, unknown in (("industry", 3), ("customer", 79), ("revenue_model", 501)):
             self.assertTrue(all(row[field] is not None for row in self.rows))
             self.assertEqual(unknown, sum(row[field] == "unknown" for row in self.rows))
-        self.assertEqual(17, sum(row["revenue_model"] is not None for row in self.rows))
         self.assertEqual(680, len({x["slug"] for x in self.rows}))
+
+    def test_commercial_evidence(self):
+        from tools import commercial_report
+        records = r.read(r.ROOT / "sources/commercial/2026-12-20.json")["items"]
+        rows = {x["slug"]: x for x in self.rows}
+        self.assertEqual(len(records), len({x["slug"] for x in records}))
+        self.assertEqual(663, sum("scope" not in x for x in records))
+        self.assertEqual(184, sum("customer" in x for x in records))
+        for item in records:
+            row = rows[item["slug"]]
+            self.assertEqual(item.get("revenue_model", "unknown"), row["revenue_model"])
+            if "pricing_source" in item:
+                self.assertTrue(item["pricing_source"].startswith("https://"))
+            if row["revenue_model"] != "unknown":
+                self.assertTrue(item["pricing_source"] and item["pricing_note"])
+            if "customer" in item:
+                self.assertEqual(item["customer"], row["customer"])
+                if item["customer"] != "unknown":
+                    self.assertTrue(item["customer_source"] and item["customer_note"])
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            commercial_report.report()
+        self.assertEqual(output.getvalue(), (r.ROOT / "reports/commercial.md").read_text(encoding="utf8"))
 
     def test_filter_and_markdown(self):
         selected = [x for x in self.rows if r.matches(x, {"batch": "W26", "borderline": "false"})]

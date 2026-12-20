@@ -23,13 +23,13 @@
     "source_url": "https://www.ycombinator.com/companies/tesser",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "給 coding agent 的拋棄式雲端開發機。產業與客群推論（batches/W27/tesser.md）︰開發雲端機，個人或團隊付費未明。未確認計價方式",
+    "rationale": "給 coding agent 的拋棄式雲端開發機。產業與客群推論（batches/W27/tesser.md）︰開發雲端機。方案頁有個人與團隊月費及按秒收費。",
     "agent_role": "infrastructure",
     "borderline": false,
     "training_supplier": false,
     "industry": "software",
-    "customer": "unknown",
-    "revenue_model": "unknown"
+    "customer": "mixed",
+    "revenue_model": "mixed"
   },
   {
     "schema_version": 1,
@@ -141,7 +141,7 @@
     "training_supplier": false,
     "industry": "healthcare",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -157,7 +157,7 @@
     "training_supplier": false,
     "industry": "logistics",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -173,7 +173,7 @@
     "training_supplier": false,
     "industry": "finance",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -189,7 +189,7 @@
     "training_supplier": false,
     "industry": "horizontal",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "subscription"
   },
   {
     "schema_version": 1,
@@ -311,12 +311,12 @@
     "source_url": "https://www.ycombinator.com/companies/risklytics",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "白話保險需求，交給持牌經紀人。產業與客群推論（batches/W27/risklytics.md）︰保險經紀轉介，付費方不明。未確認計價方式",
+    "rationale": "白話保險需求，交給持牌經紀人。產業與客群推論（batches/W27/risklytics.md）︰保險經紀轉介。官網列企業保險服務，未確認佣金條件。",
     "agent_role": "other",
     "borderline": false,
     "training_supplier": false,
     "industry": "finance",
-    "customer": "unknown",
+    "customer": "business",
     "revenue_model": "unknown"
   },
   {
@@ -349,7 +349,7 @@
     "training_supplier": false,
     "industry": "unknown",
     "customer": "unknown",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -365,7 +365,7 @@
     "training_supplier": false,
     "industry": "aerospace",
     "customer": "unknown",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -381,7 +381,7 @@
     "training_supplier": false,
     "industry": "finance",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -397,7 +397,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "usage"
   },
   {
     "schema_version": 1,
@@ -413,7 +413,7 @@
     "training_supplier": false,
     "industry": "manufacturing",
     "customer": "unknown",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -429,7 +429,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "usage"
   },
   {
     "schema_version": 1,
@@ -445,7 +445,7 @@
     "training_supplier": false,
     "industry": "manufacturing",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "mixed"
   },
   {
     "schema_version": 1,
@@ -461,7 +461,7 @@
     "training_supplier": false,
     "industry": "aerospace",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -476,8 +476,8 @@
     "borderline": true,
     "training_supplier": false,
     "industry": "software",
-    "customer": "unknown",
-    "revenue_model": null
+    "customer": "business",
+    "revenue_model": "sales"
   },
   {
     "schema_version": 1,
@@ -493,7 +493,7 @@
     "training_supplier": true,
     "industry": "healthcare",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -509,7 +509,7 @@
     "training_supplier": false,
     "industry": "manufacturing",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -525,7 +525,7 @@
     "training_supplier": false,
     "industry": "finance",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -540,7 +540,7 @@
     "borderline": false,
     "training_supplier": null,
     "industry": "unknown",
-    "customer": "unknown",
-    "revenue_model": null
+    "customer": "business",
+    "revenue_model": "unknown"
   }
 ]

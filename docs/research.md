@@ -1,6 +1,6 @@
 # 研究工作台
 
-[五年抽樣](../reports/2022-2026-sample.md) · [產業與客群](../reports/industry-customer.md) · [批次統計](../reports/cohorts.md) · [台灣機會排序](../reports/opportunities.md) · [互動式總覽](../reports/dashboard.html)
+[五年抽樣](../reports/2022-2026-sample.md) · [產業與客群](../reports/industry-customer.md) · [商業模式](../reports/commercial.md) · [批次統計](../reports/cohorts.md) · [台灣機會排序](../reports/opportunities.md) · [互動式總覽](../reports/dashboard.html)
 
 下載 dashboard.html 後用瀏覽器開啟，無須伺服器。資料內嵌，GitHub 檔案頁只會顯示原始碼。點選一條批次長條即可篩選，星號代表邊界。僅顯示已評估樣本。資料來自 data/classifications/，欄位定義見[分類規範](company-classification.md)。
 
@@ -14,6 +14,7 @@ python tools/find_source.py --batch S26 --catalog --classified
 python tools/research.py query --year 2026 --agent-role infrastructure --borderline false
 python tools/research.py query --industry finance --customer business --revenue-model subscription
 python tools/research.py query --training-supplier true
+python tools/commercial_report.py
 python tools/research.py report --batch SP26
 python tools/research.py report
 python tools/research.py dashboard --file reports/dashboard.html

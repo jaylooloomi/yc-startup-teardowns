@@ -23,9 +23,9 @@
 
 industry · software 181 / horizontal 102 / finance 98 / manufacturing 72 / healthcare 60 / other 20 / commerce 20 / construction 17 / media 16 / logistics 16 / aerospace 14 / legal 13 / real_estate 12 / defense 11 / hospitality 9 / education 8 / energy 6 / unknown 3 / agriculture 2
 
-customer · business 451 / unknown 184 / consumer 36 / government 6 / mixed 3
+customer · business 519 / unknown 79 / consumer 56 / mixed 19 / government 7
 
-revenue_model · 未研究 663 / unknown 16 / subscription 1
+revenue_model · unknown 501 / subscription 108 / mixed 27 / usage 25 / transaction 8 / sales 6 / services 3 / other 1 / licensing 1
 
 評估日期 2026-12-20 至 2026-12-20
 
