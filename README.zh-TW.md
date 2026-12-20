@@ -8,7 +8,7 @@
 
 ![把新創資料拆成產品特徵，再轉成可驗證的實驗](docs/images/yc-teardowns-hero.png)
 
-[公司分類規範與資料](docs/company-classification.md)
+[公司分類規範與資料](docs/company-classification.md) · [研究工具與互動式總覽](docs/research.md)
 
 ## Agent 快速開始
 

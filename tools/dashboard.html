@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YC · 公司研究</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:4vw;max-width:1320px;background:#f6f5f0;color:#17332f;font:15px/1.6 system-ui}
+header{display:flex;align-items:center;justify-content:space-between;border-top:4px solid #163d36}
+small{color:#54716c;letter-spacing:.06em}h1{letter-spacing:-.03em;font-size:clamp(23px,4vw,40px)}
+section{background:white;border:1px solid #deded6;padding:22px;border-radius:14px;margin:18px 0}
+select,input,button{font:inherit;background:white;border:1px solid #ced5cd;border-radius:7px;padding:7px;margin:4px}
+label{display:inline-grid;color:#496462;font-size:13px}input{min-width:220px}
+#stats{font-size:18px;font-weight:650}button{cursor:pointer;color:#075d55}button:hover{background:#daf1df}
+#bars button{display:grid;grid-template-columns:55px 1fr 108px;align-items:center;border:none;width:100%;text-align:left}
+.track{display:flex;height:15px;background:#eceee9;border-radius:3px;overflow:hidden}
+i{display:inline-block;height:100%;background:#10786e}i+i{background:#ef9055}
+b{text-align:right;font-variant-numeric:tabular-nums}table{border-collapse:collapse;width:100%}
+th,td{padding:10px;border-bottom:1px solid #e5e9e3;text-align:left}td:last-child{min-width:240px}
+a{color:#106f66}#list{overflow:auto;max-height:600px}th{position:sticky;top:0;background:#fff}
+</style>
+<header><h1>YC 公司研究 <small>／ 批次比較</small></h1><button id="reset">清除篩選</button></header>
+<div id="filters"><label>公司或產品<input id="q" placeholder="搜尋名稱、代號或摘要"></label></div>
+<section><div id="stats" aria-live="polite"></div>
+<p><span style="color:#10786e">■ 基礎設施</span>　<span style="color:#b45c18">■ 應用</span>　灰色為其他及未知。右側為兩類合計／篩選樣本。點選批次查看明細。</p>
+<div id="bars"></div><small>僅含已評估樣本。批次代表入選時間，產品定位以評估日為準。未研究與未知分開計數。</small></section>
+<section id="list"><table><thead><tr><th>公司 ↗</th><th>批次</th><th>角色</th><th>評估日期</th><th>判斷摘要</th></tr></thead><tbody id="rows"></tbody></table></section>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+const names={infrastructure:'基礎設施',application:'應用',other:'其他',unknown:'未知',null:'未研究',true:'是',false:'否'};
+const fields={year:'年度',batch:'批次',agent_role:'角色',industry:'產業',customer:'客群',revenue_model:'收費',borderline:'邊界',training_supplier:'訓練端'};
+for(const r of data)r.year='20'+r.batch.slice(-2);
+for(const [k,v] of Object.entries(fields)){
+ const label=document.createElement('label'),s=document.createElement('select');
+ label.textContent=v;s.id=k;s.add(new Option('全部',''));
+ for(const x of [...new Set(data.map(r=>String(r[k])))].sort())s.add(new Option(names[x]||x,x));
+ label.append(s);el('filters').append(label);
+}
+function draw(){
+ const q=el('q').value.toLowerCase().trim();
+ const a=data.filter(r=>Object.keys(fields).every(k=>!el(k).value||el(k).value===String(r[k]))&&
+ [r.company,r.slug,r.rationale].join(' ').toLowerCase().includes(q));
+ el('stats').textContent='篩選 '+a.length+' / '+data.length+' 家　·　邊界 '+a.filter(r=>r.borderline).length+'　·　訓練端 '+a.filter(r=>r.training_supplier).length;
+ el('bars').replaceChildren();el('rows').replaceChildren();
+ const order=b=>Number(b.slice(-2))*4+['W','SP','S','F'].indexOf(b.slice(0,-2));
+ for(const b of [...new Set(a.map(r=>r.batch))].sort((x,y)=>order(x)-order(y))){
+  const g=a.filter(r=>r.batch===b),btn=document.createElement('button');
+  const t=document.createElement('span'),v=document.createElement('b');t.className='track';
+  let total=0;
+  for(const role of ['infrastructure','application']){
+   const n=g.filter(r=>r.agent_role===role).length,i=document.createElement('i');total+=n;
+   i.style.width=100*n/g.length+'%';t.append(i);btn.title+=names[role]+' '+n+' ';
+  }
+  v.textContent=total+'/'+g.length+' · '+Math.round(100*total/g.length)+'%';
+  btn.append(b,t,v);btn.onclick=()=>{el('batch').value=b;draw()};el('bars').append(btn);
+ }
+ for(const r of a){
+  const tr=el('rows').insertRow(),link=document.createElement('a');
+  link.textContent=r.company;link.href=r.source_url;link.target='_blank';link.rel='noopener';tr.insertCell().append(link);
+  for(const v of [r.batch,names[r.agent_role]+(r.borderline?' *':''),r.as_of,r.rationale])tr.insertCell().textContent=v;
+ }
+}
+el('filters').oninput=draw;el('reset').onclick=()=>{document.querySelectorAll('input,select').forEach(e=>e.value='');draw()};draw();
+</script></html>

@@ -1,0 +1,70 @@
+import contextlib
+from datetime import date
+import io
+import unittest
+from unittest.mock import patch
+
+from tools import research as r
+from tools import radar_digest as radar
+
+
+class ResearchTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.rows = list(r.records())
+
+    def test_new_sample(self):
+        selected = list(r.sample())
+        keys = [(x["batch"], x["slug"]) for x in selected]
+        self.assertEqual(510, len(set(keys)))
+        for b in r.TARGETS:
+            self.assertEqual([s for batch, s in keys if batch == b],
+                             [x["slug"] for x in self.rows if x["batch"] == b])
+
+    def test_baseline(self):
+        self.assertEqual([680, 90, 169, 419, 2, 220, 28, 143], r.counts(self.rows))
+        self.assertEqual(17, sum(x["industry"] is not None for x in self.rows))
+        self.assertEqual(680, len({x["slug"] for x in self.rows}))
+
+    def test_filter_and_markdown(self):
+        selected = [x for x in self.rows if r.matches(x, {"batch": "W26", "borderline": "false"})]
+        self.assertEqual(41, len(selected))
+        text = io.StringIO()
+        with contextlib.redirect_stdout(text):
+            r.report(selected)
+        self.assertIn("|W26|198|130|41|", text.getvalue())
+
+    def test_blinding_and_missing(self):
+        answer = r.blind(self.rows)
+        self.assertEqual(set(answer[0]), {"slug", "batch", "source_url", "review"})
+        with self.assertRaises(ValueError):
+            r.compare(self.rows, answer)
+        for a, row in zip(answer, self.rows):
+            a["review"] = row["agent_role"]
+        with self.assertRaises(ValueError):
+            r.compare(self.rows, answer[:-1])
+        with self.assertRaises(ValueError):
+            r.compare(self.rows, answer + [answer[0]])
+        self.assertTrue(all(x["within_threshold"] for x in r.compare(self.rows, answer).values()))
+        rows = [x for x in self.rows if x["batch"] == "W26"]
+        other = r.blind(rows)
+        for x in other:
+            x["review"] = "other"
+        stats = r.compare(rows, other)["W26"]
+        self.assertFalse(stats["within_threshold"])
+        self.assertEqual(10, stats["matrix"]["infrastructure"]["other"])
+        self.assertEqual(28, len(stats["differences"]))
+
+    def test_radar_dates(self):
+        d = date(2026, 12, 20)
+        self.assertEqual([d], list(radar.days_since(d, d)))
+        self.assertFalse(radar.days_since(date(2000, 1, 1), date(2000, 1, 2)))
+
+    def test_radar_diff(self):
+        key = ("名單", "W26", "example")
+        text = io.StringIO()
+        d = date(2026, 12, 20)
+        with patch.object(radar, "snapshot", side_effect=[{key: "old"}, {key: "new"}]), contextlib.redirect_stdout(text):
+            radar.digest(d, d, "a", "b")
+        self.assertIn("old → new", text.getvalue())
+

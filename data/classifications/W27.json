@@ -7,13 +7,13 @@
     "source_url": "https://www.ycombinator.com/companies/agentweb",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "把網站操作變成 agent 可呼叫的動作",
+    "rationale": "把網站操作變成 agent 可呼叫的動作。產業與客群推論（batches/W27/agentweb.md）︰網站操作介面供整合端使用。未確認計價方式",
     "agent_role": "infrastructure",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "software",
+    "customer": "business",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -23,13 +23,13 @@
     "source_url": "https://www.ycombinator.com/companies/tesser",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "給 coding agent 的拋棄式雲端開發機",
+    "rationale": "給 coding agent 的拋棄式雲端開發機。產業與客群推論（batches/W27/tesser.md）︰開發雲端機，個人或團隊付費未明。未確認計價方式",
     "agent_role": "infrastructure",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "software",
+    "customer": "unknown",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -39,13 +39,13 @@
     "source_url": "https://www.ycombinator.com/companies/pancake",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "給 agent 用的 GTM 資料倉儲",
+    "rationale": "給 agent 用的 GTM 資料倉儲。產業與客群推論（batches/W27/pancake.md）︰企業銷售資料整合。未確認計價方式",
     "agent_role": "infrastructure",
     "borderline": true,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "horizontal",
+    "customer": "business",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -55,13 +55,13 @@
     "source_url": "https://www.ycombinator.com/companies/luminary",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "組織記憶、agent 分派與交付驗收",
+    "rationale": "組織記憶、agent 分派與交付驗收。產業與客群推論（batches/W27/luminary.md）︰企業工作分派。未確認計價方式",
     "agent_role": "infrastructure",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "horizontal",
+    "customer": "business",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -71,13 +71,13 @@
     "source_url": "https://www.ycombinator.com/companies/xulux",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "測試開發工具在各 agent 環境中是否可用",
+    "rationale": "測試開發工具在各 agent 環境中是否可用。產業與客群推論（batches/W27/xulux.md）︰開發工具供應商測試。未確認計價方式",
     "agent_role": "infrastructure",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "software",
+    "customer": "business",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -87,13 +87,13 @@
     "source_url": "https://www.ycombinator.com/companies/sisyphus-labs",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "Dori（super-agent）；另有 OmO／Doriterm 等執行工具",
+    "rationale": "Dori（super-agent）；另有 OmO／Doriterm 等執行工具。產業與客群推論（batches/W27/sisyphus-labs.md）︰開發者工具，個人或團隊付費未明。未確認計價方式",
     "agent_role": "application",
     "borderline": true,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "software",
+    "customer": "unknown",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -103,13 +103,13 @@
     "source_url": "https://www.ycombinator.com/companies/melso",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "自動駕駛的記帳、報稅與薪資事務所",
+    "rationale": "自動駕駛的記帳、報稅與薪資事務所。產業與客群推論（batches/W27/melso.md）︰自雇者與小公司會計，拆解記有公開月費",
     "agent_role": "application",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "finance",
+    "customer": "business",
+    "revenue_model": "subscription"
   },
   {
     "schema_version": 1,
@@ -119,13 +119,13 @@
     "source_url": "https://www.ycombinator.com/companies/asterline",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "用 agent 做預測市場的量化研究",
+    "rationale": "用 agent 做預測市場的量化研究。產業與客群推論（batches/W27/asterline.md）︰預測市場研究，付費者未確認。未確認計價方式",
     "agent_role": "application",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "finance",
+    "customer": "unknown",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -199,13 +199,13 @@
     "source_url": "https://www.ycombinator.com/companies/plyxl",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "依工廠既有流程做客製營運軟體",
+    "rationale": "依工廠既有流程做客製營運軟體。產業與客群推論（batches/W27/plyxl.md）︰小型製造商營運。未確認計價方式",
     "agent_role": "other",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "manufacturing",
+    "customer": "business",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -215,13 +215,13 @@
     "source_url": "https://www.ycombinator.com/companies/operon",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "把工廠圖紙整理成可查詢的設備關係",
+    "rationale": "把工廠圖紙整理成可查詢的設備關係。產業與客群推論（batches/W27/operon.md）︰工廠設備文件。未確認計價方式",
     "agent_role": "other",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "manufacturing",
+    "customer": "business",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -231,13 +231,13 @@
     "source_url": "https://www.ycombinator.com/companies/godpack",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "遊戲化購物",
+    "rationale": "遊戲化購物。產業與客群推論（batches/W27/godpack.md）︰消費者購物。未確認計價方式",
     "agent_role": "other",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "commerce",
+    "customer": "consumer",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -247,13 +247,13 @@
     "source_url": "https://www.ycombinator.com/companies/infinilearn",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "把數學練習放進 RPG",
+    "rationale": "把數學練習放進 RPG。產業與客群推論（batches/W27/infinilearn.md）︰數學遊戲，學生與付費者可能不同。未確認計價方式",
     "agent_role": "other",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "education",
+    "customer": "unknown",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -263,13 +263,13 @@
     "source_url": "https://www.ycombinator.com/companies/spita-labs",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "可軟體重配的模組化電路背板",
+    "rationale": "可軟體重配的模組化電路背板。產業與客群推論（batches/W27/spita-labs.md）︰電路背板，採購方未確認。未確認計價方式",
     "agent_role": "other",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "manufacturing",
+    "customer": "unknown",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -279,13 +279,13 @@
     "source_url": "https://www.ycombinator.com/companies/vibe-robotics",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "飯店房務機器人",
+    "rationale": "飯店房務機器人。產業與客群推論（batches/W27/vibe-robotics.md）︰飯店房務。未確認計價方式",
     "agent_role": "other",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "hospitality",
+    "customer": "business",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -295,13 +295,13 @@
     "source_url": "https://www.ycombinator.com/companies/nuum-robotics",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "進入機械內部維護的蛇形機器人",
+    "rationale": "進入機械內部維護的蛇形機器人。產業與客群推論（batches/W27/nuum-robotics.md）︰工業設備維護。未確認計價方式",
     "agent_role": "other",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "manufacturing",
+    "customer": "business",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -311,13 +311,13 @@
     "source_url": "https://www.ycombinator.com/companies/risklytics",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "白話保險需求，交給持牌經紀人",
+    "rationale": "白話保險需求，交給持牌經紀人。產業與客群推論（batches/W27/risklytics.md）︰保險經紀轉介，付費方不明。未確認計價方式",
     "agent_role": "other",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "finance",
+    "customer": "unknown",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -327,13 +327,13 @@
     "source_url": "https://www.ycombinator.com/companies/calmea",
     "report": "reports/W27-agent-infra.md",
     "evidence_kind": "inferred",
-    "rationale": "給床墊廠商的睡眠感測模組",
+    "rationale": "給床墊廠商的睡眠感測模組。產業與客群推論（batches/W27/calmea.md）︰床墊廠商整合睡眠感測器。未確認計價方式",
     "agent_role": "other",
     "borderline": false,
     "training_supplier": false,
-    "industry": null,
-    "customer": null,
-    "revenue_model": null
+    "industry": "healthcare",
+    "customer": "business",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,

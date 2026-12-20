@@ -22,6 +22,8 @@
 
 ## 初始資料與檢查
 
+以下為初版狀態。[擴樣後](research.md) 已有 680 筆，W27 的 17 篇拆解已補三個欄位。
+
 2026-12-20 的 [S26](../data/classifications/S26.json)、[F26](../data/classifications/F26.json)、[W27](../data/classifications/W27.json) 共 170 筆，沿用三份報告附錄與訓練端名單，未重新查頁或獨立複核。產業、客群、收費模式均尚未研究。例見 W27 的 AgentWeb（基礎設施）與 Opsis（資訊不足）。分類分歧沿用 [F26 邊界規則](../reports/F26-vs-W27-agent-infra.md)。
 
 執行 `python tools/check_consistency.py` 離線檢查欄位、列舉值、日期、重複鍵、索引與報告路徑。這是 v1 專用檢查。執行 `python -m unittest discover -s tests` 核對既有樣本數、分類、邊界及訓練端總數。擴樣時一併更新報告與預期值。

@@ -8,7 +8,7 @@
 
 ![Startup evidence cards break into product features and become an experiment](docs/images/yc-teardowns-hero.png)
 
-[Company classification schema and data](docs/company-classification.md)
+[Company classification schema and data](docs/company-classification.md) · [Research tools and dashboard](docs/research.md)
 
 ## Start here: agent quickstart
 

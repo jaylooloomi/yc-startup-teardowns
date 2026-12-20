@@ -21,6 +21,8 @@ def main():
     parser.add_argument("--batch", default="W27", help="Cohort code, e.g. W27, F26, SP26")
     parser.add_argument("--catalog", action="store_true", help="Include prior directory records")
     parser.add_argument("--list-batches", action="store_true", help="Return batch codes and counts")
+    parser.add_argument("--classified", action="store_true", help="Attach existing classification or null")
+    parser.add_argument("--role", choices=["application", "infrastructure", "other", "unknown", "unassessed"])
     args = parser.parse_args()
     catalog = ROOT / "data" / "catalog"
     if args.list_batches:
@@ -49,6 +51,13 @@ def main():
         row for row in sorted(rows.values(), key=lambda item: item["slug"])
         if q in " ".join([row["slug"], row["company"], *row.get("tags", [])]).casefold()
     ]
+    if args.classified or args.role:
+        path = ROOT / "data/classifications" / f"{code}.json"
+        by_slug = {r["slug"]: r for r in read(path)} if path.is_file() else {}
+        for row in matches:
+            row["classification"] = by_slug.get(row["slug"])
+        if args.role:
+            matches = [r for r in matches if (r["classification"] or {}).get("agent_role", "unassessed") == args.role]
     emit({
         "schema_version": 1, "batch": code, "full_cohort": False,
         "indexed_scope": "dated directory and curated entries" if older else "individually reviewed entries only",
