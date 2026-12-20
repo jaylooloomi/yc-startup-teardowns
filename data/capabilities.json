@@ -68,6 +68,7 @@
       "dedup",
       "review",
       "daily",
+      "vector",
       "evidence"
     ],
     "input": "CLI arguments",

@@ -21,3 +21,19 @@ class Ideation(unittest.TestCase):
         self.assertEqual(len({r["seed"] for r in one + two}), 6)
         for r in one:
             self.assertTrue(r["examples"] and r["test"] and r["status"] == "proposed")
+
+    def test_embedding_cache(self):
+        import os
+        import tempfile
+        from unittest.mock import patch
+        from tools import local_ai as ai
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, YC_VECTOR_CACHE=tmp):
+            with patch.object(ai, "embed", return_value=[[0, 1]]) as encode:
+                for digest in ("a", "a", "b"):
+                    self.assertEqual(ai.index("model", digest, ["a"], 2), [[0, 1]])
+                self.assertEqual(encode.call_count, 2)
+            with self.assertRaises(ValueError):
+                ai.unit([0, 0])
+            with patch.object(ai, "request", return_value={"models": [{"name":"model:cloud"}]}):
+                with self.assertRaises(ValueError):
+                    ai.installed("model:cloud")

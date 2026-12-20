@@ -26,7 +26,10 @@ class Server(unittest.IsolatedAsyncioTestCase):
                      generate_mvp_plan=dict(title="房務交班清單"), get_evidence=dict(slug="atlia"))
         async with stdio_client(params) as streams, ClientSession(*streams) as client:
             await client.initialize()
-            self.assertEqual(set(cases), {t.name for t in (await client.list_tools()).tools})
+            optional = dict(vector_search_ideas=dict(query="飯店交班", limit=1))
+            self.assertEqual(set(cases) | set(optional), {t.name for t in (await client.list_tools()).tools})
+            if os.getenv("YC_TEST_LOCAL_AI") == "1":
+                cases.update(optional)
             for name, args in cases.items():
                 result = await client.call_tool(name, args)
                 self.assertFalse(result.isError, result.content)

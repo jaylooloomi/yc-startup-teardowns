@@ -147,5 +147,14 @@ def daily_inspiration(day: str = "today") -> list[dict]:
     return daily(day)
 
 
+@app.tool()
+def vector_search_ideas(query: str, limit: int = 5) -> list[dict]:
+    """Hybrid embedding search over 100 topics. Requires local Ollama."""
+    from local_ai import vector_search
+    if not 1 <= limit <= 20:
+        raise ValueError("limit must be 1..20")
+    return vector_search(query)[:limit]
+
+
 if __name__ == "__main__":
     app.run(transport="stdio")
