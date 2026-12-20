@@ -45,7 +45,7 @@ def plans(profile):
         references = [dict(slug=r["slug"], yc=r["source_url"], as_of=r["as_of"],
                            inferred_buyer=r["customer"], inferred_model=r["revenue_model"],
                            commercial_pages=evidence.get(r["slug"], [])) for r in peers]
-        local = competitors(title)
+        local = competitors(title, exact=True)
         result.append(dict(title=title, founder_fit=fit_detail, priority=priority, finance=scenario(profile, cash) if 'finance' in profile else None, base_score=t["score"], weights=t["weights"],
                            matched_signals=fit, signals_possible=2 * len(peers), priced=t["priced"],
                            hypothesis=need, user=user, references=references,

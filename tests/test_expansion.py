@@ -30,4 +30,5 @@ class Expansion(unittest.TestCase):
             self.assertEqual(bool(row["price_twd"]), bool(row["terms"]))
         top = read(DATA.parent / "reports/opportunity-ranking.json")["topics"][:10]
         covered = {t for row in rows for t in row["topics"]}
+        self.assertEqual(covered, topics)
         self.assertTrue(all(t["title"] in covered for t in top))

@@ -27,10 +27,10 @@ def company(slug):
     return hits[0]
 
 
-def competitors(query=""):
+def competitors(query="", exact=False):
     archive = read(DATA.parent / "sources/taiwan/2026-12-20.json")
     return [dict(row, as_of=archive["as_of"]) for row in archive["items"]
-            if any(query.casefold() in v.casefold() for v in [row["name"], *row["topics"]])]
+            if (query in row["topics"] if exact else any(query.casefold() in v.casefold() for v in [row["name"], *row["topics"]]))]
 
 
 def topics(taiwan=False, solo=False):
