@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2026-12-20",
+      "tz": "Asia/Taipei",
+      "checked_at": "2026-12-20T01:07:05.656Z",
+      "coverage": "官方總名錄及 Launch YC 首頁沒有可讀的完整列表，故未逐筆核對全站。最後可讀的非官方差分生成於 2026-12-19T03:11:13.262Z，顯示一筆候選 Brookset（W27）；官方頁已核，且已在主分支既有索引，不計為本輪新加入。可見來源未核得本輪首次入列或有明確日期的同期新發表，不代表全站沒有。以下兩家皆為既有公司。",
+      "items": [
+        {
+          "name": "AquaShield",
+          "batch": "P26",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/aquashield",
+          "summary_zh": "替既有大樓加裝感測器，從用水變化找出疑似漏水的管段，讓維修不用先找遍整棟樓。"
+        },
+        {
+          "name": "ALT TEX",
+          "batch": "S22",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/alt-tex",
+          "summary_zh": "把食物廢料轉為紡織材料，為服飾品牌開發聚酯纖維的替代品。"
+        }
+      ]
+    }
+  ]
+}
