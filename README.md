@@ -55,3 +55,5 @@ Independent research project, not affiliated with Y Combinator. This repo links 
 MIT — free to use, modify, and use commercially; just keep the author credit and a link to this repo.
 
 See [LICENSE](LICENSE). Author: jaylooloomi · Repo: https://github.com/jaylooloomi/yc-startup-teardowns
+
+[Founder scenarios and CLI examples](docs/agent-workflows.md) — `python tools/yc.py plan docs/founder-example.json --top 10`

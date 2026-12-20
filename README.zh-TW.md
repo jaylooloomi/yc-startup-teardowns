@@ -53,3 +53,5 @@ python tools/find_source.py --batch F26 --catalog
 MIT 授權：可自由使用、修改與商用，只要附上作者與來源連結即可。
 
 詳見 [LICENSE](LICENSE)。作者：jaylooloomi · 倉庫：https://github.com/jaylooloomi/yc-startup-teardowns
+
+[Founder scenarios and CLI examples](docs/agent-workflows.md) — `python tools/yc.py plan docs/founder-example.json --top 10`

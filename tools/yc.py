@@ -5,9 +5,9 @@ import sys
 from collections import Counter
 
 from opportunities import CONFIG, rank
-from research import DATA, ROOT, read, records, roster
+from research import DATA, read, records, roster
 
-COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph"]
+COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan"]
 
 
 def directory():
@@ -47,7 +47,8 @@ def trends(year):
 
 def search(query):
     for r in directory():
-        if {"customer support": "客服"}.get(query.casefold(), query.casefold()) in " ".join(str(v) for v in r.values()).casefold():
+        text = " ".join(str(v) for v in r.values()).casefold()
+        if query.casefold() in text or (query.casefold() == "customer support" and "客服" in text):
             yield r
 
 
@@ -60,6 +61,10 @@ def run(a):
         return [dict(view=name, **r) for name in ("problems", "personas", "workflows", "solutions",
                 "competitors", "opportunities", "relationships") for r in read(DATA / (name + ".json"))
                 if r.get("slug") == key or r.get("topic") in names or r.get("topic") == key]
+    if cmd == "plan":
+        from pathlib import Path
+        from founder import plans
+        return plans(read(Path(a.args[0])))
     if cmd == "status":
         return [read(DATA / "agent-index.json")]
     if cmd == "search":
@@ -82,7 +87,7 @@ def main():
     p.add_argument("--offset", type=int, default=0)
     p.add_argument("--fields", help="comma-separated keys")
     a = p.parse_args()
-    if len(a.args) != {"graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
+    if len(a.args) != {"plan": 1, "graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
         p.error("wrong number of arguments")
     if not 1 <= a.limit <= 100 or a.offset < 0:
         p.error("limit must be 1..100 and offset nonnegative")
@@ -99,5 +104,5 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf8")
     try:
         main()
-    except ValueError as exc:
+    except (ValueError, OSError) as exc:
         sys.exit(str(exc))

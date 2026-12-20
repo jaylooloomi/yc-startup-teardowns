@@ -3,7 +3,8 @@ from itertools import islice
 
 from mcp.server.fastmcp import FastMCP
 
-from yc import DATA, ROOT, company, read, records, search, topics, trends
+from research import DATA, ROOT, read, records
+from yc import company, search, topics, trends
 
 app = FastMCP("YC research")
 

@@ -31,3 +31,17 @@ class Entry(unittest.TestCase):
         rows = self.query("graph", "atlia")["items"]
         self.assertTrue(any(r.get("hypothesis") for r in rows))
         self.assertTrue(any("atlia" in r.get("unverified_candidates", []) for r in rows))
+
+    def test_plan(self):
+        import tempfile
+        example = ROOT / "docs/founder-example.json"
+        plans = self.query("plan", str(example))["items"]
+        self.assertEqual(len(plans), 10)
+        for row in plans:
+            self.assertLessEqual(row["assumed_cash_twd"], 50000)
+            self.assertLessEqual(row["estimated_person_days"], 20)
+            self.assertEqual(row["scenario"]["accounts"], 51)
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "limited.json"
+            path.write_text(json.dumps(dict(json.loads(example.read_text()), budget_twd=1)))
+            self.assertEqual(self.query("plan", str(path))["total"], 0)

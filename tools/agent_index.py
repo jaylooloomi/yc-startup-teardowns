@@ -9,6 +9,7 @@ from research import DATA, ROOT, read, records, roster
 
 def outputs():
     from graph import views
+    from yc import COMMANDS
     for name, rows in views().items():
         yield DATA / (name + ".json"), json.dumps(rows, ensure_ascii=False, indent=2) + "\n"
     catalog = read(DATA / "catalog/index.json")
@@ -29,7 +30,8 @@ def outputs():
         if (ROOT / path).exists():
             help_text = subprocess.check_output([sys.executable, path, "--help"], cwd=ROOT,
                                                 encoding="utf8")
-            commands[path] = dict(usage=help_text.split("usage: ")[1].split("\n\n")[0].split(), input="CLI arguments", output="JSON by default" if name != "research"
+            commands[path] = dict(commands=COMMANDS if name == "yc" else (
+                "query report dashboard sample blind compare".split() if name == "research" else []), input="CLI arguments", output="JSON by default" if name != "research"
                                   else "query JSON, report Markdown, dashboard HTML, review CSV",
                                   arguments=sorted(set(re.findall(r"--[a-z][a-z-]*", help_text))))
     for name, obj in (("agent-index", index), ("capabilities", commands)):
