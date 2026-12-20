@@ -22,3 +22,12 @@ class Planning(unittest.TestCase):
         costs["monthly_churn_bps"] = 10001
         with self.assertRaises(ValueError):
             scenario(p)
+
+    def test_personalization(self):
+        from tools.personalize import personalize, validate, requirements
+        t = requirements("對帳異常清單", "會計助理", [{"industry": "finance"}])
+        self.assertEqual(personalize(70, {}, t)["priority"], 70)
+        self.assertGreater(personalize(70, {"skills": ["data"], "contacts": ["會計"]}, t)["priority"], 70)
+        self.assertLess(personalize(70, {"skills": ["audio"]}, t)["priority"], 70)
+        with self.assertRaises(ValueError):
+            validate({"skills": ["typo"]})
