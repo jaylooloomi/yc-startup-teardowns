@@ -267,10 +267,11 @@ def founder_scenarios(profile: dict, limit: int = 3) -> dict:
 
 @app.tool()
 def startup_research(query: str, limit: int = 5, full: bool = False, weights: list[int] | None = None,
-                     profile: dict | None = None, market_data: dict | None = None) -> dict:
+                     profile: dict | None = None, market_data: dict | None = None,
+                     board: dict | None = None) -> dict:
     """Offline ranked shortlist, demand, overlap and risks. Full adds PRD, finance and Markdown plan."""
     from startup import startup
-    return startup(query, limit, full, weights, profile, market_data)
+    return startup(query, limit, full, weights, profile, market_data, board)
 
 
 if __name__ == "__main__":

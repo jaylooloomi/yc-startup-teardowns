@@ -50,6 +50,16 @@ def retrieve(query):
     if not text:
         raise ValueError("請輸入工作情境或公司名稱")
     docs, idf = catalog()
+    for study in read(DATA / "index.json"):
+        slug = study["slug"]
+        if text not in (slug, normalize(study["name"])):
+            continue
+        pattern = read(DATA / "study-patterns.json").get(slug)
+        if pattern:
+            target = retrieve(pattern["topic"])[0]
+            source = dict(slug=slug, url="https://www.ycombinator.com/companies/" + slug)
+            return [dict(target, study=dict(**pattern, path=study["teardown"], slug=slug),
+                         matched=[slug], examples=[source] + [e for e in target["examples"] if e["slug"] != slug][:2])]
     query_terms = tokens(text)
     results = []
     for row, terms, bag, refs in docs:
@@ -109,6 +119,9 @@ def generate(query):
     for angle in ANGLES:
         for seed in seeds:
             item = proposal(seed, angle)
+            if "study" in seed:
+                item["study"] = seed["study"]
+                item["mvp"] = seed["study"]["pattern"] + "。" + item["mvp"]
             if item["title"] not in seen:
                 seen.add(item["title"])
                 results.append(item)

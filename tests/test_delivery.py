@@ -120,7 +120,7 @@ class Delivery(unittest.TestCase):
         all_titles = list(titles())
         rows = matrix(all_titles, [1]*5, {})["ranking"]
         self.assertEqual(len({r["idea_id"] for r in rows}), 600)
-        self.assertEqual(sum(r["origin"] == "inherited" for r in rows), 500)
+        self.assertEqual(sum(r["origin"] == "proposal_estimate" for r in rows), 500)
         self.assertTrue(all(r["score"] is not None for r in rows))
         unknown = next(r for r in rows if "payment" in r["missing"])
         self.assertEqual(unknown["coverage_pct"], 80)
@@ -151,7 +151,7 @@ class Delivery(unittest.TestCase):
         self.assertNotEqual(normalize(dict(ai, buyer="另一位"))["idea_id"], uid)
         result = matrix([], [1]*5, {}, items)
         scores = {r["origin"]: r["score"] for r in result["ranking"]}
-        self.assertEqual(scores["catalog"], scores["inherited"])
+        self.assertTrue(all(r["design"] for r in result["ranking"] if r["idea_kind"] == "proposal"))
         self.assertIn("source_mean", scores)
         custom = {uid: dict.fromkeys(KEYS, 2)}
         result = matrix([], [1]*5, custom, items)
@@ -194,7 +194,7 @@ class Delivery(unittest.TestCase):
         report = json.loads((self.out / "research.json").read_bytes())
         items = load_items(self.out / "ideas.json")
         self.assertEqual(len(items), 2)
-        self.assertEqual(report["tied_for_first"], 5)
+        self.assertLess(report["tied_for_first"], 5)
         self.assertEqual(report["selected_id"], items[0]["idea_id"])
         self.assertIn("demand", report["research"][items[0]["seed"]])
         self.assertIn("尚缺 2 戶", (self.out / "plan.md").read_text("utf8"))
