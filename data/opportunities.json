@@ -36,6 +36,12 @@
     "n": 8
   },
   {
+    "topic": "語言口說練習",
+    "priority": 75.0,
+    "priced": 1,
+    "n": 1
+  },
+  {
     "topic": "對帳異常清單",
     "priority": 73.1,
     "priced": 2,
@@ -121,8 +127,8 @@
   },
   {
     "topic": "商機階段整理",
-    "priority": 65.0,
-    "priced": 0,
+    "priority": 66.3,
+    "priced": 1,
     "n": 10
   },
   {
@@ -166,6 +172,12 @@
     "priority": 62.9,
     "priced": 2,
     "n": 6
+  },
+  {
+    "topic": "電話留言歸檔",
+    "priority": 62.6,
+    "priced": 2,
+    "n": 18
   },
   {
     "topic": "PDF 表格轉錄",
@@ -222,12 +234,6 @@
     "n": 2
   },
   {
-    "topic": "語言口說練習",
-    "priority": 62.5,
-    "priced": 0,
-    "n": 1
-  },
-  {
     "topic": "資安問卷佐證整理",
     "priority": 62.5,
     "priced": 0,
@@ -268,12 +274,6 @@
     "priority": 62.1,
     "priced": 1,
     "n": 15
-  },
-  {
-    "topic": "電話留言歸檔",
-    "priority": 61.9,
-    "priced": 1,
-    "n": 18
   },
   {
     "topic": "合約條款差異摘要",
@@ -367,8 +367,8 @@
   },
   {
     "topic": "API 文件範例核對",
-    "priority": 58.1,
-    "priced": 2,
+    "priority": 58.4,
+    "priced": 3,
     "n": 43
   },
   {
@@ -487,9 +487,21 @@
   },
   {
     "topic": "電子郵件回覆待辦",
-    "priority": 52.7,
-    "priced": 2,
+    "priority": 53.5,
+    "priced": 3,
     "n": 17
+  },
+  {
+    "topic": "訂閱帳單用量核對",
+    "priority": 52.3,
+    "priced": 1,
+    "n": 12
+  },
+  {
+    "topic": "學習教材出題",
+    "priority": 52.1,
+    "priced": 1,
+    "n": 15
   },
   {
     "topic": "稅務附件歸檔",
@@ -504,22 +516,10 @@
     "n": 10
   },
   {
-    "topic": "學習教材出題",
-    "priority": 51.3,
-    "priced": 0,
-    "n": 15
-  },
-  {
     "topic": "製造品檢紀錄",
     "priority": 51.3,
     "priced": 0,
     "n": 21
-  },
-  {
-    "topic": "訂閱帳單用量核對",
-    "priority": 51.3,
-    "priced": 0,
-    "n": 12
   },
   {
     "topic": "財務月結清單",
@@ -552,22 +552,22 @@
     "n": 7
   },
   {
+    "topic": "文件索引補標",
+    "priority": 48.5,
+    "priced": 2,
+    "n": 24
+  },
+  {
+    "topic": "工地進度日報",
+    "priority": 47.8,
+    "priced": 1,
+    "n": 23
+  },
+  {
     "topic": "保單續期提醒",
     "priority": 47.5,
     "priced": 0,
     "n": 36
-  },
-  {
-    "topic": "工地進度日報",
-    "priority": 47.5,
-    "priced": 0,
-    "n": 23
-  },
-  {
-    "topic": "文件索引補標",
-    "priority": 47.5,
-    "priced": 0,
-    "n": 24
   },
   {
     "topic": "支付失敗彙整",

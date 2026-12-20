@@ -63,15 +63,25 @@ def metadata(path):
             yield b["batch"], slug, source, r
 
 
+def commercial():
+    for filename in ("2026-12-20.json", "extension.json"):
+        archive = read(ROOT / "sources/commercial" / filename)
+        for item in archive["items"]:
+            yield dict(item, as_of=archive["as_of"])
+
+
 def build(path):
+    evidence = {r["slug"]: r for r in commercial()}
     sample = {r["slug"]: r for r in records()}
     for batch, slug, source, r in metadata(path):
         if slug in sample:
             yield dict(sample[slug], layer="sample", directory_slug=r["slug"])
         else:
+            fields = infer(r)
+            fields["revenue_model"] = evidence[slug]["revenue_model"]
             yield dict(schema_version=1, slug=slug, company=source["company"], batch=batch,
                        source_url=source["source_url"], directory_slug=r["slug"], layer="automatic",
-                       as_of="2026-12-20", evidence_kind="inferred", report="reports/coverage.md", **infer(r))
+                       as_of="2026-12-20", evidence_kind="inferred", report="reports/coverage.md", **fields)
 
 
 def expanded():

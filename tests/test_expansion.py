@@ -8,12 +8,17 @@ class Expansion(unittest.TestCase):
         self.assertEqual(len(rows), 3189)
         self.assertEqual(len({r["directory_slug"] for r in rows}), 3189)
         self.assertEqual(len(list(expanded())), 3223)
+        evidence = {r["slug"]: r for r in read(DATA.parent / "sources/commercial/extension.json")["items"]}
+        self.assertEqual(len(evidence), 2543)
         original = {r["slug"]: r for r in records()}
         for row in rows:
             if row["layer"] == "sample":
                 self.assertLessEqual(original[row["slug"]].items(), row.items())
             else:
-                self.assertIsNone(row["revenue_model"])
+                item = evidence[row["slug"]]
+                self.assertEqual(row["revenue_model"], item["revenue_model"])
+                if row["revenue_model"] != "unknown":
+                    self.assertTrue(item["pages"] and item["basis"])
                 self.assertTrue(row["rationale"])
 
     def test_local_evidence(self):

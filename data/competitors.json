@@ -65,6 +65,12 @@
     ]
   },
   {
+    "topic": "語言口說練習",
+    "unverified_candidates": [
+      "parrot"
+    ]
+  },
+  {
     "topic": "對帳異常清單",
     "unverified_candidates": [
       "end-close",
@@ -324,6 +330,29 @@
     ]
   },
   {
+    "topic": "電話留言歸檔",
+    "unverified_candidates": [
+      "samora-ai",
+      "talking-computers",
+      "rezora-io",
+      "flowtel",
+      "roark",
+      "acrely",
+      "effigov",
+      "lemonslice",
+      "marr-labs",
+      "retell-ai",
+      "fixa",
+      "hamming-ai",
+      "hey-revia",
+      "struct",
+      "bland-ai",
+      "contour",
+      "prosper",
+      "aviaryai"
+    ]
+  },
+  {
     "topic": "PDF 表格轉錄",
     "unverified_candidates": [
       "fileforge",
@@ -387,12 +416,6 @@
     "unverified_candidates": [
       "rowflow",
       "dialect-2"
-    ]
-  },
-  {
-    "topic": "語言口說練習",
-    "unverified_candidates": [
-      "parrot"
     ]
   },
   {
@@ -465,29 +488,6 @@
       "instalab",
       "mosaicvoice",
       "scout-2"
-    ]
-  },
-  {
-    "topic": "電話留言歸檔",
-    "unverified_candidates": [
-      "samora-ai",
-      "talking-computers",
-      "rezora-io",
-      "flowtel",
-      "roark",
-      "acrely",
-      "effigov",
-      "lemonslice",
-      "marr-labs",
-      "retell-ai",
-      "fixa",
-      "hamming-ai",
-      "hey-revia",
-      "struct",
-      "bland-ai",
-      "contour",
-      "prosper",
-      "aviaryai"
     ]
   },
   {
@@ -999,6 +999,43 @@
     ]
   },
   {
+    "topic": "訂閱帳單用量核對",
+    "unverified_candidates": [
+      "praxis",
+      "lunabill",
+      "autumn",
+      "alguna",
+      "slicker",
+      "subsets",
+      "azuki",
+      "circular",
+      "kable",
+      "subscriptionflow",
+      "the-ankler",
+      "lotus"
+    ]
+  },
+  {
+    "topic": "學習教材出題",
+    "unverified_candidates": [
+      "excellence-learning",
+      "miyagi-labs",
+      "tegore",
+      "units",
+      "fluently",
+      "general-learning",
+      "issen",
+      "pair-ai",
+      "univerbal",
+      "ora-ai",
+      "studdy",
+      "marathon-education",
+      "national-finance-olympiad",
+      "stock-unlock",
+      "toko"
+    ]
+  },
+  {
     "topic": "稅務附件歸檔",
     "unverified_candidates": [
       "claimkit",
@@ -1033,26 +1070,6 @@
     ]
   },
   {
-    "topic": "學習教材出題",
-    "unverified_candidates": [
-      "excellence-learning",
-      "miyagi-labs",
-      "tegore",
-      "units",
-      "fluently",
-      "general-learning",
-      "issen",
-      "pair-ai",
-      "univerbal",
-      "ora-ai",
-      "studdy",
-      "marathon-education",
-      "national-finance-olympiad",
-      "stock-unlock",
-      "toko"
-    ]
-  },
-  {
     "topic": "製造品檢紀錄",
     "unverified_candidates": [
       "sponge",
@@ -1076,23 +1093,6 @@
       "cutr",
       "raven",
       "sculpt"
-    ]
-  },
-  {
-    "topic": "訂閱帳單用量核對",
-    "unverified_candidates": [
-      "praxis",
-      "lunabill",
-      "autumn",
-      "alguna",
-      "slicker",
-      "subsets",
-      "azuki",
-      "circular",
-      "kable",
-      "subscriptionflow",
-      "the-ankler",
-      "lotus"
     ]
   },
   {
@@ -1174,6 +1174,63 @@
     ]
   },
   {
+    "topic": "文件索引補標",
+    "unverified_candidates": [
+      "eigenpal",
+      "ontora",
+      "quantstruct",
+      "golpo",
+      "parsewise",
+      "abel",
+      "andy-ai",
+      "artos",
+      "powder",
+      "reducto",
+      "starjar",
+      "vespper",
+      "pulse-3",
+      "extend",
+      "hippo-scribe",
+      "lightski",
+      "pigeon",
+      "tiptap",
+      "mintlify",
+      "powerdocs",
+      "refinetrain-ai",
+      "invofox",
+      "pluralith",
+      "uplink"
+    ]
+  },
+  {
+    "topic": "工地進度日報",
+    "unverified_candidates": [
+      "gru-space",
+      "constor",
+      "gradon",
+      "flowmanual",
+      "plan0-ai",
+      "procindex",
+      "carma",
+      "cocrafter",
+      "inspectmind-ai",
+      "fresco",
+      "karmen",
+      "permitportal",
+      "merlin-ai",
+      "dill",
+      "hammr",
+      "dili",
+      "trayd",
+      "agave",
+      "hippobuild",
+      "permitflow",
+      "rdash",
+      "provision",
+      "tigereye"
+    ]
+  },
+  {
     "topic": "保單續期提醒",
     "unverified_candidates": [
       "verdex",
@@ -1212,63 +1269,6 @@
       "axle",
       "coverage-cat",
       "layerup"
-    ]
-  },
-  {
-    "topic": "工地進度日報",
-    "unverified_candidates": [
-      "gru-space",
-      "constor",
-      "gradon",
-      "flowmanual",
-      "plan0-ai",
-      "procindex",
-      "carma",
-      "cocrafter",
-      "inspectmind-ai",
-      "fresco",
-      "karmen",
-      "permitportal",
-      "merlin-ai",
-      "dill",
-      "hammr",
-      "dili",
-      "trayd",
-      "agave",
-      "hippobuild",
-      "permitflow",
-      "rdash",
-      "provision",
-      "tigereye"
-    ]
-  },
-  {
-    "topic": "文件索引補標",
-    "unverified_candidates": [
-      "eigenpal",
-      "ontora",
-      "quantstruct",
-      "golpo",
-      "parsewise",
-      "abel",
-      "andy-ai",
-      "artos",
-      "powder",
-      "reducto",
-      "starjar",
-      "vespper",
-      "pulse-3",
-      "extend",
-      "hippo-scribe",
-      "lightski",
-      "pigeon",
-      "tiptap",
-      "mintlify",
-      "powerdocs",
-      "refinetrain-ai",
-      "invofox",
-      "pluralith",
-      "uplink"
     ]
   },
   {

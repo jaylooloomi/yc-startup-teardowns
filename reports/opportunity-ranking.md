@@ -14,6 +14,7 @@
 |電商退貨原因歸類|80.4|5.00|3.86|3.00|4.00|5.00|3/7|
 |課程錯題整理|76.9|5.00|3.50|4.00|4.00|4.00|1/4|
 |影音文字校對|75.2|4.00|4.62|3.00|4.00|4.00|7/8|
+|語言口說練習|75.0|3.00|5.00|5.00|4.00|3.00|1/1|
 |對帳異常清單|73.1|4.00|3.50|3.00|5.00|4.00|2/8|
 |員工到職清單|72.5|4.00|—|5.00|4.00|4.00|0/1|
 |報價提案核對|72.5|4.00|—|5.00|4.00|4.00|0/2|
@@ -28,7 +29,7 @@
 |貨運約車衝突檢查|68.6|4.00|3.57|3.00|4.00|4.00|2/7|
 |營建圖說版本比對|68.1|3.00|3.50|3.00|5.00|4.00|2/8|
 |搜尋排名監測|66.7|3.00|3.67|5.00|4.00|3.00|1/3|
-|商機階段整理|65.0|4.00|—|3.00|4.00|4.00|0/10|
+|商機階段整理|66.3|4.00|3.20|3.00|4.00|4.00|1/10|
 |採購詢價比對|65.0|4.00|—|3.00|4.00|4.00|0/11|
 |物流配送例外清單|65.0|4.00|—|3.00|4.00|4.00|0/10|
 |碳盤查憑證整理|65.0|4.00|—|3.00|4.00|4.00|0/7|
@@ -36,6 +37,7 @@
 |車隊保養提醒|65.0|4.00|—|3.00|4.00|4.00|0/8|
 |模型評測結果比對|63.2|4.00|3.31|2.00|4.00|4.00|2/13|
 |代理操作前核准與收據|62.9|3.00|3.67|4.00|3.00|4.00|2/6|
+|電話留言歸檔|62.6|4.00|3.22|2.00|4.00|4.00|2/18|
 |PDF 表格轉錄|62.5|3.00|—|5.00|4.00|3.00|0/3|
 |內容行銷選題|62.5|3.00|—|5.00|4.00|3.00|0/2|
 |圖片素材重複檢查|62.5|3.00|—|5.00|4.00|3.00|0/3|
@@ -45,7 +47,6 @@
 |權限複核清單|62.5|4.00|—|5.00|3.00|3.00|0/3|
 |網紅合作名單|62.5|3.00|—|5.00|4.00|3.00|0/3|
 |表單缺漏檢查|62.5|3.00|—|5.00|4.00|3.00|0/2|
-|語言口說練習|62.5|3.00|—|5.00|4.00|3.00|0/1|
 |資安問卷佐證整理|62.5|4.00|—|5.00|3.00|3.00|0/1|
 |資料管線排程監測|62.5|3.00|—|5.00|4.00|3.00|0/2|
 |農場作業日誌|62.5|3.00|—|5.00|4.00|3.00|0/3|
@@ -53,7 +54,6 @@
 |銷售演練回饋|62.5|3.00|—|5.00|4.00|3.00|0/1|
 |服務異常事件摘要|62.2|4.00|3.15|2.00|4.00|4.00|1/13|
 |軟體測試案例整理|62.1|4.00|3.13|2.00|4.00|4.00|1/15|
-|電話留言歸檔|61.9|4.00|3.11|2.00|4.00|4.00|1/18|
 |合約條款差異摘要|61.4|4.00|3.22|3.00|4.00|3.00|1/9|
 |招募履歷欄位核對|61.3|4.00|—|2.00|4.00|4.00|0/14|
 |電商商品描述校對|61.3|4.00|—|2.00|4.00|4.00|0/17|
@@ -69,7 +69,7 @@
 |醫療請款退件整理|58.8|4.00|—|4.00|3.00|3.00|0/6|
 |雲端費用歸戶|58.8|3.00|—|4.00|4.00|3.00|0/5|
 |零售庫存預警|58.8|3.00|—|4.00|4.00|3.00|0/4|
-|API 文件範例核對|58.1|4.00|3.09|1.00|4.00|4.00|2/43|
+|API 文件範例核對|58.4|4.00|3.14|1.00|4.00|4.00|3/43|
 |房仲物件摘要|58.1|4.00|3.09|1.00|4.00|4.00|1/22|
 |員工訓練進度|57.5|3.00|—|5.00|3.00|3.00|0/2|
 |應付帳款重複檢查|57.5|3.00|—|5.00|3.00|3.00|0/2|
@@ -89,20 +89,20 @@
 |行銷廣告素材檢查|55.0|3.00|—|3.00|4.00|3.00|0/8|
 |試算表欄位標準化|55.0|3.00|—|3.00|4.00|3.00|0/11|
 |員工福利問答|53.8|3.00|—|4.00|3.00|3.00|0/6|
-|電子郵件回覆待辦|52.7|3.00|3.24|2.00|4.00|3.00|2/17|
+|電子郵件回覆待辦|53.5|3.00|3.35|2.00|4.00|3.00|3/17|
+|訂閱帳單用量核對|52.3|4.00|3.17|2.00|3.00|3.00|1/12|
+|學習教材出題|52.1|3.00|3.13|2.00|4.00|3.00|1/15|
 |稅務附件歸檔|52.1|4.00|3.14|2.00|3.00|3.00|1/14|
 |保險理賠案件追蹤|51.3|3.00|3.20|3.00|3.00|3.00|1/10|
-|學習教材出題|51.3|3.00|—|2.00|4.00|3.00|0/15|
 |製造品檢紀錄|51.3|3.00|—|2.00|4.00|3.00|0/21|
-|訂閱帳單用量核對|51.3|4.00|—|2.00|3.00|3.00|0/12|
 |財務月結清單|51.3|4.00|—|2.00|3.00|3.00|0/13|
 |資料庫欄位字典|51.3|3.00|—|2.00|4.00|3.00|0/12|
 |餐飲訂單彙總|51.3|3.00|—|2.00|4.00|3.00|0/12|
 |稽核抽樣工作底稿|50.0|3.00|—|3.00|3.00|3.00|0/9|
 |醫療紀錄缺欄檢查|50.0|3.00|—|3.00|3.00|3.00|0/7|
+|文件索引補標|48.5|3.00|3.17|1.00|4.00|3.00|2/24|
+|工地進度日報|47.8|3.00|3.04|1.00|4.00|3.00|1/23|
 |保單續期提醒|47.5|4.00|—|1.00|3.00|3.00|0/36|
-|工地進度日報|47.5|3.00|—|1.00|4.00|3.00|0/23|
-|文件索引補標|47.5|3.00|—|1.00|4.00|3.00|0/24|
 |支付失敗彙整|46.9|3.00|3.11|2.00|3.00|3.00|1/18|
 |診所行政來訊排程|46.3|3.00|—|2.00|3.00|3.00|0/13|
 |貸款文件進度追蹤|46.3|3.00|—|2.00|3.00|3.00|0/14|
@@ -111,7 +111,7 @@
 
 ## 解讀限制
 
-未匹配者中有 2076 家缺少適用訊號，不強制排名。其餘未匹配案例只供初篩。題目命中代表使用場景相關，無法證明公司提供相同功能。收費可判定數少於三家時，先查明採購方和現行替代方案。
+未匹配者中有 2065 家缺少適用訊號，不強制排名。其餘未匹配案例只供初篩。題目命中代表使用場景相關，無法證明公司提供相同功能。收費可判定數少於三家時，先查明採購方和現行替代方案。
 
 ## 待驗證的原型
 
@@ -152,6 +152,12 @@
 剪輯師比對繁中字幕和人名詞庫。對照方式為逐行校讀。出現下列情形就停止測試，誤改專有名詞。
 
 [cardboard](https://www.ycombinator.com/companies/cardboard)、[wideframe](https://www.ycombinator.com/companies/wideframe)、[youart](https://www.ycombinator.com/companies/youart)、[absurd](https://www.ycombinator.com/companies/absurd)、[cocreate](https://www.ycombinator.com/companies/cocreate)、[sync-2](https://www.ycombinator.com/companies/sync-2)、[diffusion-studio](https://www.ycombinator.com/companies/diffusion-studio)、[craze](https://www.ycombinator.com/companies/craze)
+
+### 語言口說練習
+
+語言教師以繁中合成資料執行「語言口說練習」，逐項確認並匯出結果。對照方式為語言教師手動逐項查核。出現下列情形就停止測試，發音回饋缺例句。
+
+[parrot](https://www.ycombinator.com/companies/parrot)
 
 ### 對帳異常清單
 
@@ -285,6 +291,12 @@
 
 [routant](https://www.ycombinator.com/companies/routant)、[versine](https://www.ycombinator.com/companies/versine)、[codag](https://www.ycombinator.com/companies/codag)、[allowance](https://www.ycombinator.com/companies/allowance)、[sherpa](https://www.ycombinator.com/companies/sherpa)、[agentweb](https://www.ycombinator.com/companies/agentweb)
 
+### 電話留言歸檔
+
+總機以繁中合成資料執行「電話留言歸檔」，逐項確認並匯出結果。對照方式為總機手動逐項查核。出現下列情形就停止測試，來電意圖未記錄。
+
+[samora-ai](https://www.ycombinator.com/companies/samora-ai)、[talking-computers](https://www.ycombinator.com/companies/talking-computers)、[rezora-io](https://www.ycombinator.com/companies/rezora-io)、[flowtel](https://www.ycombinator.com/companies/flowtel)、[roark](https://www.ycombinator.com/companies/roark)、[acrely](https://www.ycombinator.com/companies/acrely)、[effigov](https://www.ycombinator.com/companies/effigov)、[lemonslice](https://www.ycombinator.com/companies/lemonslice)、[marr-labs](https://www.ycombinator.com/companies/marr-labs)、[retell-ai](https://www.ycombinator.com/companies/retell-ai)、[fixa](https://www.ycombinator.com/companies/fixa)、[hamming-ai](https://www.ycombinator.com/companies/hamming-ai)、[hey-revia](https://www.ycombinator.com/companies/hey-revia)、[struct](https://www.ycombinator.com/companies/struct)、[bland-ai](https://www.ycombinator.com/companies/bland-ai)、[contour](https://www.ycombinator.com/companies/contour)、[prosper](https://www.ycombinator.com/companies/prosper)、[aviaryai](https://www.ycombinator.com/companies/aviaryai)
+
 ### PDF 表格轉錄
 
 行政助理以繁中合成資料執行「PDF 表格轉錄」，逐項確認並匯出結果。對照方式為行政助理手動逐項查核。出現下列情形就停止測試，表格跨頁錯位。
@@ -339,12 +351,6 @@
 
 [rowflow](https://www.ycombinator.com/companies/rowflow)、[dialect-2](https://www.ycombinator.com/companies/dialect-2)
 
-### 語言口說練習
-
-語言教師以繁中合成資料執行「語言口說練習」，逐項確認並匯出結果。對照方式為語言教師手動逐項查核。出現下列情形就停止測試，發音回饋缺例句。
-
-[parrot](https://www.ycombinator.com/companies/parrot)
-
 ### 資安問卷佐證整理
 
 資安專員以繁中合成資料執行「資安問卷佐證整理」，逐項確認並匯出結果。對照方式為資安專員手動逐項查核。出現下列情形就停止測試，回答缺佐證。
@@ -386,12 +392,6 @@
 測試員以繁中合成資料執行「軟體測試案例整理」，逐項確認並匯出結果。對照方式為測試員手動逐項查核。出現下列情形就停止測試，流程缺測試案例。
 
 [parameter](https://www.ycombinator.com/companies/parameter)、[veria-labs](https://www.ycombinator.com/companies/veria-labs)、[lark](https://www.ycombinator.com/companies/lark)、[docket](https://www.ycombinator.com/companies/docket)、[qualgent](https://www.ycombinator.com/companies/qualgent)、[codeant-ai](https://www.ycombinator.com/companies/codeant-ai)、[cekura-ai](https://www.ycombinator.com/companies/cekura-ai)、[intryc](https://www.ycombinator.com/companies/intryc)、[midship](https://www.ycombinator.com/companies/midship)、[narrative](https://www.ycombinator.com/companies/narrative)、[chatter](https://www.ycombinator.com/companies/chatter)、[growthbook](https://www.ycombinator.com/companies/growthbook)、[instalab](https://www.ycombinator.com/companies/instalab)、[mosaicvoice](https://www.ycombinator.com/companies/mosaicvoice)、[scout-2](https://www.ycombinator.com/companies/scout-2)
-
-### 電話留言歸檔
-
-總機以繁中合成資料執行「電話留言歸檔」，逐項確認並匯出結果。對照方式為總機手動逐項查核。出現下列情形就停止測試，來電意圖未記錄。
-
-[samora-ai](https://www.ycombinator.com/companies/samora-ai)、[talking-computers](https://www.ycombinator.com/companies/talking-computers)、[rezora-io](https://www.ycombinator.com/companies/rezora-io)、[flowtel](https://www.ycombinator.com/companies/flowtel)、[roark](https://www.ycombinator.com/companies/roark)、[acrely](https://www.ycombinator.com/companies/acrely)、[effigov](https://www.ycombinator.com/companies/effigov)、[lemonslice](https://www.ycombinator.com/companies/lemonslice)、[marr-labs](https://www.ycombinator.com/companies/marr-labs)、[retell-ai](https://www.ycombinator.com/companies/retell-ai)、[fixa](https://www.ycombinator.com/companies/fixa)、[hamming-ai](https://www.ycombinator.com/companies/hamming-ai)、[hey-revia](https://www.ycombinator.com/companies/hey-revia)、[struct](https://www.ycombinator.com/companies/struct)、[bland-ai](https://www.ycombinator.com/companies/bland-ai)、[contour](https://www.ycombinator.com/companies/contour)、[prosper](https://www.ycombinator.com/companies/prosper)、[aviaryai](https://www.ycombinator.com/companies/aviaryai)
 
 ### 合約條款差異摘要
 
@@ -609,6 +609,18 @@
 
 [inkbox](https://www.ycombinator.com/companies/inkbox)、[pumpgtm](https://www.ycombinator.com/companies/pumpgtm)、[vespin](https://www.ycombinator.com/companies/vespin)、[agentmail](https://www.ycombinator.com/companies/agentmail)、[slashy](https://www.ycombinator.com/companies/slashy)、[breez-labs](https://www.ycombinator.com/companies/breez-labs)、[apten](https://www.ycombinator.com/companies/apten)、[odo](https://www.ycombinator.com/companies/odo)、[panora](https://www.ycombinator.com/companies/panora)、[proxis](https://www.ycombinator.com/companies/proxis)、[scape](https://www.ycombinator.com/companies/scape)、[resend](https://www.ycombinator.com/companies/resend)、[upstream](https://www.ycombinator.com/companies/upstream)、[flike](https://www.ycombinator.com/companies/flike)、[groundmail](https://www.ycombinator.com/companies/groundmail)、[lightmeter](https://www.ycombinator.com/companies/lightmeter)、[loops](https://www.ycombinator.com/companies/loops)
 
+### 訂閱帳單用量核對
+
+營運會計以繁中合成資料執行「訂閱帳單用量核對」，逐項確認並匯出結果。對照方式為營運會計手動逐項查核。出現下列情形就停止測試，用量與帳單不符。
+
+[praxis](https://www.ycombinator.com/companies/praxis)、[lunabill](https://www.ycombinator.com/companies/lunabill)、[autumn](https://www.ycombinator.com/companies/autumn)、[alguna](https://www.ycombinator.com/companies/alguna)、[slicker](https://www.ycombinator.com/companies/slicker)、[subsets](https://www.ycombinator.com/companies/subsets)、[azuki](https://www.ycombinator.com/companies/azuki)、[circular](https://www.ycombinator.com/companies/circular)、[kable](https://www.ycombinator.com/companies/kable)、[subscriptionflow](https://www.ycombinator.com/companies/subscriptionflow)、[the-ankler](https://www.ycombinator.com/companies/the-ankler)、[lotus](https://www.ycombinator.com/companies/lotus)
+
+### 學習教材出題
+
+教師以繁中合成資料執行「學習教材出題」，逐項確認並匯出結果。對照方式為教師手動逐項查核。出現下列情形就停止測試，題目偏離教材。
+
+[excellence-learning](https://www.ycombinator.com/companies/excellence-learning)、[miyagi-labs](https://www.ycombinator.com/companies/miyagi-labs)、[tegore](https://www.ycombinator.com/companies/tegore)、[units](https://www.ycombinator.com/companies/units)、[fluently](https://www.ycombinator.com/companies/fluently)、[general-learning](https://www.ycombinator.com/companies/general-learning)、[issen](https://www.ycombinator.com/companies/issen)、[pair-ai](https://www.ycombinator.com/companies/pair-ai)、[univerbal](https://www.ycombinator.com/companies/univerbal)、[ora-ai](https://www.ycombinator.com/companies/ora-ai)、[studdy](https://www.ycombinator.com/companies/studdy)、[marathon-education](https://www.ycombinator.com/companies/marathon-education)、[national-finance-olympiad](https://www.ycombinator.com/companies/national-finance-olympiad)、[stock-unlock](https://www.ycombinator.com/companies/stock-unlock)、[toko](https://www.ycombinator.com/companies/toko)
+
 ### 稅務附件歸檔
 
 記帳員以繁中合成資料執行「稅務附件歸檔」，逐項確認並匯出結果。對照方式為記帳員手動逐項查核。出現下列情形就停止測試，附件錯置年度。
@@ -621,23 +633,11 @@
 
 [hesper-ai](https://www.ycombinator.com/companies/hesper-ai)、[adaptional](https://www.ycombinator.com/companies/adaptional)、[aegis](https://www.ycombinator.com/companies/aegis)、[avallon-ai](https://www.ycombinator.com/companies/avallon-ai)、[brighterway](https://www.ycombinator.com/companies/brighterway)、[claimsorted](https://www.ycombinator.com/companies/claimsorted)、[clearest-health](https://www.ycombinator.com/companies/clearest-health)、[eden-care](https://www.ycombinator.com/companies/eden-care)、[cozmo-ai](https://www.ycombinator.com/companies/cozmo-ai)、[stream](https://www.ycombinator.com/companies/stream)
 
-### 學習教材出題
-
-教師以繁中合成資料執行「學習教材出題」，逐項確認並匯出結果。對照方式為教師手動逐項查核。出現下列情形就停止測試，題目偏離教材。
-
-[excellence-learning](https://www.ycombinator.com/companies/excellence-learning)、[miyagi-labs](https://www.ycombinator.com/companies/miyagi-labs)、[tegore](https://www.ycombinator.com/companies/tegore)、[units](https://www.ycombinator.com/companies/units)、[fluently](https://www.ycombinator.com/companies/fluently)、[general-learning](https://www.ycombinator.com/companies/general-learning)、[issen](https://www.ycombinator.com/companies/issen)、[pair-ai](https://www.ycombinator.com/companies/pair-ai)、[univerbal](https://www.ycombinator.com/companies/univerbal)、[ora-ai](https://www.ycombinator.com/companies/ora-ai)、[studdy](https://www.ycombinator.com/companies/studdy)、[marathon-education](https://www.ycombinator.com/companies/marathon-education)、[national-finance-olympiad](https://www.ycombinator.com/companies/national-finance-olympiad)、[stock-unlock](https://www.ycombinator.com/companies/stock-unlock)、[toko](https://www.ycombinator.com/companies/toko)
-
 ### 製造品檢紀錄
 
 品管員以繁中合成資料執行「製造品檢紀錄」，逐項確認並匯出結果。對照方式為品管員手動逐項查核。出現下列情形就停止測試，未登錄缺陷。
 
 [sponge](https://www.ycombinator.com/companies/sponge)、[applied-kinetics](https://www.ycombinator.com/companies/applied-kinetics)、[polemos-industries](https://www.ycombinator.com/companies/polemos-industries)、[sinter-systems](https://www.ycombinator.com/companies/sinter-systems)、[control-seat](https://www.ycombinator.com/companies/control-seat)、[dawn-industries](https://www.ycombinator.com/companies/dawn-industries)、[guild](https://www.ycombinator.com/companies/guild)、[textsidekick](https://www.ycombinator.com/companies/textsidekick)、[abinitio-bio](https://www.ycombinator.com/companies/abinitio-bio)、[prototypingio](https://www.ycombinator.com/companies/prototypingio)、[walter](https://www.ycombinator.com/companies/walter)、[allus-ai](https://www.ycombinator.com/companies/allus-ai)、[groundcontrol](https://www.ycombinator.com/companies/groundcontrol)、[mesmer](https://www.ycombinator.com/companies/mesmer)、[yoneda-labs](https://www.ycombinator.com/companies/yoneda-labs)、[loombotic](https://www.ycombinator.com/companies/loombotic)、[serial](https://www.ycombinator.com/companies/serial)、[cognitio-labs](https://www.ycombinator.com/companies/cognitio-labs)、[cutr](https://www.ycombinator.com/companies/cutr)、[raven](https://www.ycombinator.com/companies/raven)、[sculpt](https://www.ycombinator.com/companies/sculpt)
-
-### 訂閱帳單用量核對
-
-營運會計以繁中合成資料執行「訂閱帳單用量核對」，逐項確認並匯出結果。對照方式為營運會計手動逐項查核。出現下列情形就停止測試，用量與帳單不符。
-
-[praxis](https://www.ycombinator.com/companies/praxis)、[lunabill](https://www.ycombinator.com/companies/lunabill)、[autumn](https://www.ycombinator.com/companies/autumn)、[alguna](https://www.ycombinator.com/companies/alguna)、[slicker](https://www.ycombinator.com/companies/slicker)、[subsets](https://www.ycombinator.com/companies/subsets)、[azuki](https://www.ycombinator.com/companies/azuki)、[circular](https://www.ycombinator.com/companies/circular)、[kable](https://www.ycombinator.com/companies/kable)、[subscriptionflow](https://www.ycombinator.com/companies/subscriptionflow)、[the-ankler](https://www.ycombinator.com/companies/the-ankler)、[lotus](https://www.ycombinator.com/companies/lotus)
 
 ### 財務月結清單
 
@@ -669,11 +669,11 @@
 
 [sutrix](https://www.ycombinator.com/companies/sutrix)、[hubble-ai](https://www.ycombinator.com/companies/hubble-ai)、[careswift](https://www.ycombinator.com/companies/careswift)、[edgetrace](https://www.ycombinator.com/companies/edgetrace)、[codes-health](https://www.ycombinator.com/companies/codes-health)、[vetrec](https://www.ycombinator.com/companies/vetrec)、[slingshot](https://www.ycombinator.com/companies/slingshot)
 
-### 保單續期提醒
+### 文件索引補標
 
-保險業務以繁中合成資料執行「保單續期提醒」，逐項確認並匯出結果。對照方式為保險業務手動逐項查核。出現下列情形就停止測試，漏發續約提醒。
+檔案管理員以繁中合成資料執行「文件索引補標」，逐項確認並匯出結果。對照方式為檔案管理員手動逐項查核。出現下列情形就停止測試，文件難以搜尋。
 
-[verdex](https://www.ycombinator.com/companies/verdex)、[covera](https://www.ycombinator.com/companies/covera)、[redoubt-insurance](https://www.ycombinator.com/companies/redoubt-insurance)、[denta](https://www.ycombinator.com/companies/denta)、[insurf](https://www.ycombinator.com/companies/insurf)、[prescience-inc](https://www.ycombinator.com/companies/prescience-inc)、[princeps](https://www.ycombinator.com/companies/princeps)、[qlo](https://www.ycombinator.com/companies/qlo)、[huscarl](https://www.ycombinator.com/companies/huscarl)、[kinro](https://www.ycombinator.com/companies/kinro)、[klaimee](https://www.ycombinator.com/companies/klaimee)、[copycat-ai](https://www.ycombinator.com/companies/copycat-ai)、[vantel](https://www.ycombinator.com/companies/vantel)、[fernstone](https://www.ycombinator.com/companies/fernstone)、[solva](https://www.ycombinator.com/companies/solva)、[blume-benefits](https://www.ycombinator.com/companies/blume-benefits)、[furtherai](https://www.ycombinator.com/companies/furtherai)、[healia](https://www.ycombinator.com/companies/healia)、[lucite](https://www.ycombinator.com/companies/lucite)、[riskcube](https://www.ycombinator.com/companies/riskcube)、[loula](https://www.ycombinator.com/companies/loula)、[mantys](https://www.ycombinator.com/companies/mantys)、[mulligan](https://www.ycombinator.com/companies/mulligan)、[pledge-health](https://www.ycombinator.com/companies/pledge-health)、[velos](https://www.ycombinator.com/companies/velos)、[sohar-health](https://www.ycombinator.com/companies/sohar-health)、[strada](https://www.ycombinator.com/companies/strada)、[armilla-ai](https://www.ycombinator.com/companies/armilla-ai)、[clupp](https://www.ycombinator.com/companies/clupp)、[curacel](https://www.ycombinator.com/companies/curacel)、[imt-care](https://www.ycombinator.com/companies/imt-care)、[policyfly](https://www.ycombinator.com/companies/policyfly)、[albiware-inc](https://www.ycombinator.com/companies/albiware-inc)、[axle](https://www.ycombinator.com/companies/axle)、[coverage-cat](https://www.ycombinator.com/companies/coverage-cat)、[layerup](https://www.ycombinator.com/companies/layerup)
+[eigenpal](https://www.ycombinator.com/companies/eigenpal)、[ontora](https://www.ycombinator.com/companies/ontora)、[quantstruct](https://www.ycombinator.com/companies/quantstruct)、[golpo](https://www.ycombinator.com/companies/golpo)、[parsewise](https://www.ycombinator.com/companies/parsewise)、[abel](https://www.ycombinator.com/companies/abel)、[andy-ai](https://www.ycombinator.com/companies/andy-ai)、[artos](https://www.ycombinator.com/companies/artos)、[powder](https://www.ycombinator.com/companies/powder)、[reducto](https://www.ycombinator.com/companies/reducto)、[starjar](https://www.ycombinator.com/companies/starjar)、[vespper](https://www.ycombinator.com/companies/vespper)、[pulse-3](https://www.ycombinator.com/companies/pulse-3)、[extend](https://www.ycombinator.com/companies/extend)、[hippo-scribe](https://www.ycombinator.com/companies/hippo-scribe)、[lightski](https://www.ycombinator.com/companies/lightski)、[pigeon](https://www.ycombinator.com/companies/pigeon)、[tiptap](https://www.ycombinator.com/companies/tiptap)、[mintlify](https://www.ycombinator.com/companies/mintlify)、[powerdocs](https://www.ycombinator.com/companies/powerdocs)、[refinetrain-ai](https://www.ycombinator.com/companies/refinetrain-ai)、[invofox](https://www.ycombinator.com/companies/invofox)、[pluralith](https://www.ycombinator.com/companies/pluralith)、[uplink](https://www.ycombinator.com/companies/uplink)
 
 ### 工地進度日報
 
@@ -681,11 +681,11 @@
 
 [gru-space](https://www.ycombinator.com/companies/gru-space)、[constor](https://www.ycombinator.com/companies/constor)、[gradon](https://www.ycombinator.com/companies/gradon)、[flowmanual](https://www.ycombinator.com/companies/flowmanual)、[plan0-ai](https://www.ycombinator.com/companies/plan0-ai)、[procindex](https://www.ycombinator.com/companies/procindex)、[carma](https://www.ycombinator.com/companies/carma)、[cocrafter](https://www.ycombinator.com/companies/cocrafter)、[inspectmind-ai](https://www.ycombinator.com/companies/inspectmind-ai)、[fresco](https://www.ycombinator.com/companies/fresco)、[karmen](https://www.ycombinator.com/companies/karmen)、[permitportal](https://www.ycombinator.com/companies/permitportal)、[merlin-ai](https://www.ycombinator.com/companies/merlin-ai)、[dill](https://www.ycombinator.com/companies/dill)、[hammr](https://www.ycombinator.com/companies/hammr)、[dili](https://www.ycombinator.com/companies/dili)、[trayd](https://www.ycombinator.com/companies/trayd)、[agave](https://www.ycombinator.com/companies/agave)、[hippobuild](https://www.ycombinator.com/companies/hippobuild)、[permitflow](https://www.ycombinator.com/companies/permitflow)、[rdash](https://www.ycombinator.com/companies/rdash)、[provision](https://www.ycombinator.com/companies/provision)、[tigereye](https://www.ycombinator.com/companies/tigereye)
 
-### 文件索引補標
+### 保單續期提醒
 
-檔案管理員以繁中合成資料執行「文件索引補標」，逐項確認並匯出結果。對照方式為檔案管理員手動逐項查核。出現下列情形就停止測試，文件難以搜尋。
+保險業務以繁中合成資料執行「保單續期提醒」，逐項確認並匯出結果。對照方式為保險業務手動逐項查核。出現下列情形就停止測試，漏發續約提醒。
 
-[eigenpal](https://www.ycombinator.com/companies/eigenpal)、[ontora](https://www.ycombinator.com/companies/ontora)、[quantstruct](https://www.ycombinator.com/companies/quantstruct)、[golpo](https://www.ycombinator.com/companies/golpo)、[parsewise](https://www.ycombinator.com/companies/parsewise)、[abel](https://www.ycombinator.com/companies/abel)、[andy-ai](https://www.ycombinator.com/companies/andy-ai)、[artos](https://www.ycombinator.com/companies/artos)、[powder](https://www.ycombinator.com/companies/powder)、[reducto](https://www.ycombinator.com/companies/reducto)、[starjar](https://www.ycombinator.com/companies/starjar)、[vespper](https://www.ycombinator.com/companies/vespper)、[pulse-3](https://www.ycombinator.com/companies/pulse-3)、[extend](https://www.ycombinator.com/companies/extend)、[hippo-scribe](https://www.ycombinator.com/companies/hippo-scribe)、[lightski](https://www.ycombinator.com/companies/lightski)、[pigeon](https://www.ycombinator.com/companies/pigeon)、[tiptap](https://www.ycombinator.com/companies/tiptap)、[mintlify](https://www.ycombinator.com/companies/mintlify)、[powerdocs](https://www.ycombinator.com/companies/powerdocs)、[refinetrain-ai](https://www.ycombinator.com/companies/refinetrain-ai)、[invofox](https://www.ycombinator.com/companies/invofox)、[pluralith](https://www.ycombinator.com/companies/pluralith)、[uplink](https://www.ycombinator.com/companies/uplink)
+[verdex](https://www.ycombinator.com/companies/verdex)、[covera](https://www.ycombinator.com/companies/covera)、[redoubt-insurance](https://www.ycombinator.com/companies/redoubt-insurance)、[denta](https://www.ycombinator.com/companies/denta)、[insurf](https://www.ycombinator.com/companies/insurf)、[prescience-inc](https://www.ycombinator.com/companies/prescience-inc)、[princeps](https://www.ycombinator.com/companies/princeps)、[qlo](https://www.ycombinator.com/companies/qlo)、[huscarl](https://www.ycombinator.com/companies/huscarl)、[kinro](https://www.ycombinator.com/companies/kinro)、[klaimee](https://www.ycombinator.com/companies/klaimee)、[copycat-ai](https://www.ycombinator.com/companies/copycat-ai)、[vantel](https://www.ycombinator.com/companies/vantel)、[fernstone](https://www.ycombinator.com/companies/fernstone)、[solva](https://www.ycombinator.com/companies/solva)、[blume-benefits](https://www.ycombinator.com/companies/blume-benefits)、[furtherai](https://www.ycombinator.com/companies/furtherai)、[healia](https://www.ycombinator.com/companies/healia)、[lucite](https://www.ycombinator.com/companies/lucite)、[riskcube](https://www.ycombinator.com/companies/riskcube)、[loula](https://www.ycombinator.com/companies/loula)、[mantys](https://www.ycombinator.com/companies/mantys)、[mulligan](https://www.ycombinator.com/companies/mulligan)、[pledge-health](https://www.ycombinator.com/companies/pledge-health)、[velos](https://www.ycombinator.com/companies/velos)、[sohar-health](https://www.ycombinator.com/companies/sohar-health)、[strada](https://www.ycombinator.com/companies/strada)、[armilla-ai](https://www.ycombinator.com/companies/armilla-ai)、[clupp](https://www.ycombinator.com/companies/clupp)、[curacel](https://www.ycombinator.com/companies/curacel)、[imt-care](https://www.ycombinator.com/companies/imt-care)、[policyfly](https://www.ycombinator.com/companies/policyfly)、[albiware-inc](https://www.ycombinator.com/companies/albiware-inc)、[axle](https://www.ycombinator.com/companies/axle)、[coverage-cat](https://www.ycombinator.com/companies/coverage-cat)、[layerup](https://www.ycombinator.com/companies/layerup)
 
 ### 支付失敗彙整
 
