@@ -24,3 +24,13 @@ class Delivery(unittest.TestCase):
         self.assertNotIn("fake", doc)
         row["title"] = "<script>"
         self.assertRaises(ValueError, brief.from_idea, row)
+
+    def test_spec(self):
+        from delivery import bundle
+        bundle(self.b, self.out, "draft")
+        db = sqlite3.connect(":memory:")
+        db.executescript((self.out / "schema.sql").read_text())
+        self.assertEqual([], db.execute("SELECT * FROM approved").fetchall())
+        api = json.loads((self.out / "openapi.json").read_bytes())
+        self.assertIn("patch", api["paths"]["/cases"])
+        self.assertRaises(FileExistsError, bundle, self.b, self.out, "again")

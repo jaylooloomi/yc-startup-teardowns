@@ -136,12 +136,17 @@ if __name__ == "__main__":
     src.add_argument("--prompt")
     src.add_argument("--idea", type=Path)
     parser.add_argument("--index", type=int, default=1)
-    parser.add_argument("--output", type=Path)
+    dest = parser.add_mutually_exclusive_group()
+    dest.add_argument("--output", type=Path)
+    dest.add_argument("--spec", type=Path)
     args = parser.parse_args()
     try:
         b = resolve(args)
         doc = markdown(b)
-        if args.output:
+        if args.spec:
+            from delivery import bundle
+            bundle(b, args.spec, doc)
+        elif args.output:
             args.output.parent.mkdir(parents=True, exist_ok=True)
             args.output.write_text(doc, encoding="utf8")
         else:

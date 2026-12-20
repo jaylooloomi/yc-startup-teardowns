@@ -128,7 +128,8 @@
       "--idea",
       "--index",
       "--output",
-      "--prompt"
+      "--prompt",
+      "--spec"
     ]
   }
 }

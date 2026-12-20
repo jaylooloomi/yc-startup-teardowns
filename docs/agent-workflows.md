@@ -142,3 +142,7 @@ python tools/brief.py "住客特殊需求・新人演練" --output build/idea.md
 ## P28 本機 AI 直接生成 PRD
 
 使用 `python tools/brief.py --prompt "小旅館換班" --output draft.md`。有 invent 的 UTF-8 JSON 時可改用 `--idea ideas.json --index 1` 離線重用。兩個主題的連結由本機目錄重新解析。模型文字僅作假設，請勿當作指令。
+
+## P29 產生技術規格
+
+`python tools/brief.py "房務交班清單" --spec build/spec` 在新目錄建立 PRD、架構、SQLite DDL 和 OpenAPI 3.1。可換成 P28 任一來源。
