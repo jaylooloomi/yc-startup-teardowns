@@ -67,3 +67,7 @@
 ## P38–P40
 
 [Agent 入口與工具索引](../AGENTS.md)、[點子交換格式](../data/idea.schema.json) 與[混合評分流程](agent-workflows.md) 已整合。
+
+## P41–P43
+
+[統一 CLI、MCP 與一鍵離線研究](agent-workflows.md) 已整合。私人紀錄由本機管理。

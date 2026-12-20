@@ -29,7 +29,8 @@ class Server(unittest.IsolatedAsyncioTestCase):
         pair = [title, "住客特殊需求・收件預檢"]
         import json
         profile = json.loads((script.parents[1] / "docs/founder-example.json").read_bytes())
-        cases.update(research_snapshot=dict(view="graph", key="atlia"),
+        cases.update(startup_research=dict(query="台灣小型旅館", limit=2, full=True),
+                     research_snapshot=dict(view="graph", key="atlia"),
                      founder_scenarios=dict(profile=profile, limit=1), exchange_ideas=dict(ideas=pair), compare_ideas=dict(ideas=pair),
                      product_files=dict(idea=title, scaffold=True), venture_plan=dict(idea=title),
                      evaluate_trials=dict(events=[dict(kind="plan", id="test", title=title, hypothesis="h",
@@ -48,8 +49,13 @@ class Server(unittest.IsolatedAsyncioTestCase):
                 result = await client.call_tool(name, args)
                 self.assertFalse(result.isError, result.content)
                 self.assertTrue(result.content, name)
-                if name in ("product_files", "evaluate_trials", "size_market"):
+                if name in ("startup_research", "product_files", "evaluate_trials", "size_market"):
                     payload = result.structuredContent or json.loads(result.content[0].text)
+                if name == "startup_research":
+                    import subprocess
+                    cli = subprocess.check_output([sys.executable, str(script.with_name("yc.py")),
+                        "startup", "台灣小型旅館", "--top", "2", "--full"])
+                    self.assertEqual(payload, json.loads(cli))
                 if name == "product_files":
                     self.assertIn("app.py", payload)
                 if name == "evaluate_trials":

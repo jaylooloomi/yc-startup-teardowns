@@ -76,3 +76,5 @@ P38–P40. Keep the full semantic, ideas or invent JSON. Each item follows [Idea
 P41. Start at `python tools/yc.py --help`. For delegated commands use COMMAND --help. Check entry in data/capabilities.json for the unified invocation. Legacy scripts remain supported.
 
 P42. MCP accepts inline data via exchange_ideas, compare_ideas, size_market, evaluate_trials, venture_plan, product_files, research_snapshot and founder_scenarios. Keep private logs local. MCP returns artifacts as text and never writes to client paths.
+
+P43. For a single offline pass use `python tools/yc.py startup "台灣小型旅館" --full --top 3` or MCP startup_research. Inspect research, overlap, matrix coverage and tied_for_first before treating selected_id as a lead. Optional --output NEW_DIR saves research.json, ideas.json and (with --full) plan.md. Omit --market unless its scope matches the selected idea.

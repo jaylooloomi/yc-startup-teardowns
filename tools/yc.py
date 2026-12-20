@@ -16,7 +16,7 @@ ROUTES = {
     "source": "find_source", "research": "research", "ranking": "opportunities",
     "board": "board", "exchange": "idea_exchange", "brief": "brief",
     "decision": "decision", "venture": "venture", "benchmark": "benchmark",
-    "daily-report": "daily",
+    "daily-report": "daily", "startup": "startup", "brainstorm": "startup",
 }
 COMMANDS.extend(ROUTES)
 

@@ -8,6 +8,7 @@ from research import DATA, ROOT, read, records, roster
 
 
 ROUTES = {
+    "startup": ("Research, rank and draft a plan", '"台灣小型旅館" --full', "JSON or new directory", ["decision", "brief"]),
     "idea_exchange": ("Normalize titles and saved ideas", '"房務交班清單"', "items[] per data/idea.schema.json", ["decision", "brief", "venture"]),
     "find_source": ("Locate dated YC records", "--batch W27 --catalog", "JSON", ["yc"]),
     "research": ("Audit cohort evidence", "--help", "Depends on subcommand", []),
@@ -56,7 +57,9 @@ def outputs():
                                   arguments=sorted(set(re.findall(r"--[a-z][a-z-]*", help_text))))
     for alias, module in aliases.items():
         route = commands[f"tools/{module}.py"]
-        route["entry"] = f"python tools/yc.py {alias}"
+        route.setdefault("entry", f"python tools/yc.py {alias}")
+        if module == "startup":
+            route.setdefault("aliases", []).append(alias)
     for name, obj in (("agent-index", index), ("capabilities", commands)):
         yield DATA / (name + ".json"), json.dumps(obj, ensure_ascii=False, indent=2) + "\n"
     stats = " · ".join(f"{key} {value[1]}" for key, value in index.items() if isinstance(value, list))

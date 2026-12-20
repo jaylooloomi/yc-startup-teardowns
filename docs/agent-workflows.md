@@ -233,3 +233,15 @@ missing 列出未知項目，coverage_pct 是可用權重占比。分母只計�
 | 驗證回饋 | evaluate_trials | events 依序提供 P34 計畫及結果，回傳判定，呼叫後即清除。持久保存用本機 decision --record |
 | 研究概況 | research_snapshot | view 支援 status、coverage、track、graph，graph 另需 key |
 | 個人排序 | founder_scenarios | profile 使用 P36 範例格式，回傳可行提案和財務情境 |
+
+## P43 一鍵發想與研究
+
+```sh
+python tools/yc.py brainstorm "台灣小型旅館" --top 3
+python tools/yc.py startup "台灣小型旅館" --full --profile docs/founder-example.json --market sources/market/tw-hotels.json --output build/hotel-research
+python tools/yc.py brief --idea build/hotel-research/ideas.json --index 1 --scaffold build/hotel-demo
+```
+
+brainstorm 與 startup 使用同一流程。MCP 使用 startup_research，limit 對應 --top，profile 與 market_data 直接傳 JSON。離線搜尋與固定提案生成不需要模型。無匹配會提示更換關鍵字。先依 ID 去重，再按 P40 對所有候選評分，最後取前 1–25 筆。matrix 提供分數來源與覆蓋率，overlap 列出相似提案，research 按母題整合討論、反方理由與停止條件。財務資料只供檢視，不改排序。
+
+第一筆提供競品分析。tied_for_first 計入未顯示的同分者，並列按題名選一筆示範。--full 加入首筆 PRD、定價及企劃書。未提供 profile 時採範例假設，沒有市場資料時維持未知。--output 僅建立新目錄，research.json 保存完整結果，ideas.json 可再送入評分或原型工具，完整模式另存 plan.md。私人輸出請放在版本庫外。
