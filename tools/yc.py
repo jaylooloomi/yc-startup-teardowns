@@ -8,7 +8,7 @@ from coverage_yc import expanded
 from opportunities import CONFIG, rank
 from research import DATA, read, records, roster
 
-COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage", "taiwan", "finance"]
+COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage", "taiwan", "finance", "track"]
 
 
 def directory():
@@ -72,6 +72,11 @@ def run(a):
         return [dict(view=name, **r) for name in ("problems", "personas", "workflows", "solutions",
                 "competitors", "opportunities", "relationships") for r in read(DATA / (name + ".json"))
                 if r.get("slug") == key or r.get("topic") in names or r.get("topic") == key]
+    if cmd == "track":
+        from tracker import track
+        report = track()
+        changes = report.pop("changes")
+        return [dict(**report, **change) for change in changes] or [report]
     if cmd == "finance":
         from pathlib import Path
         from economics import scenario

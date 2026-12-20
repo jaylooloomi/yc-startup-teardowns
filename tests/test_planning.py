@@ -31,3 +31,15 @@ class Planning(unittest.TestCase):
         self.assertLess(personalize(70, {"skills": ["audio"]}, t)["priority"], 70)
         with self.assertRaises(ValueError):
             validate({"skills": ["typo"]})
+
+    def test_tracking(self):
+        from tools.tracker import compare
+        def state(title, price, version=1):
+            return dict(version=version, weights={}, rows={title: dict(rank=1, score=80, price=price)})
+        old = state("A", 10)
+        self.assertFalse(list(compare(old, old)))
+        self.assertEqual([r["status"] for r in compare(old, state("B", 10))], ["added", "removed"])
+        change, = compare(old, state("A", 20))
+        self.assertEqual(change["rank_gain"], 0)
+        changed, = compare(old, state("A", 20, 2))
+        self.assertNotIn("rank_gain", changed)

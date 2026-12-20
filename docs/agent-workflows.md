@@ -32,3 +32,7 @@ python tools/yc.py plan docs/founder-example.json --top 10
 ## P10 個人化推薦
 
 `python tools/yc.py plan docs/founder-personalized.json --fields title,priority,founder_fit --top 3`。複製示例到專案外，僅填角色與領域，不放客戶姓名。skills 選 audio、vision、data、automation 或 text，依題目關鍵字估計主要技能。contacts 比對使用者職稱，interests 比對題名，皆為子字串。industries 依分類代碼精確比對候選公司最常見的兩個具體產業。每個已填且能比較的面向占 7.5%，命中為滿分，未命中為零，剩餘沿用原分。founder_fit 提供調整前分數、差值、比對目標及命中詞。未填保留原排名。
+
+## P11 版本追蹤
+
+`python tools/yc.py track --fields title,status,baseline,rank_gain` 查看最近一次不同快照。完整歷史由 Git 留存，日、週、月工作與推送自動產生 opportunity-changes.json。比較現有排名與第一父系中最近的不同版本，包含新增與移除、分數、公司名單、計價證據筆數及台灣方案價格條件。排名增益為舊名次減新名次。權重或版本不同時不計差值。baseline_local 為 false 表示舊版沒有本地資料。沒有可比歷史時 baseline 為 null。只追蹤專案已更新的公開資料，沒有自動抓取市場報價。
