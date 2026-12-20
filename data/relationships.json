@@ -1,0 +1,6187 @@
+[
+  {
+    "slug": "freestyle-ai",
+    "batch": "F24",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/freestyle-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "crouton",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/crouton",
+    "kind": "inferred"
+  },
+  {
+    "slug": "hybrd",
+    "batch": "F24",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/hybrd",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sphinx",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sphinx",
+    "kind": "inferred"
+  },
+  {
+    "slug": "reticular",
+    "batch": "F24",
+    "buyer": "consumer",
+    "model": "sales",
+    "source": "https://www.ycombinator.com/companies/reticular",
+    "kind": "inferred"
+  },
+  {
+    "slug": "abundant",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/abundant",
+    "kind": "inferred"
+  },
+  {
+    "slug": "gait",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/gait",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cekura-ai",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/cekura-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "durate",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/durate",
+    "kind": "inferred"
+  },
+  {
+    "slug": "afternoon-co",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/afternoon-co",
+    "kind": "inferred"
+  },
+  {
+    "slug": "fixa",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/fixa",
+    "kind": "inferred"
+  },
+  {
+    "slug": "smooth",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/smooth",
+    "kind": "inferred"
+  },
+  {
+    "slug": "capy",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/capy",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sunset",
+    "batch": "F24",
+    "buyer": "mixed",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/sunset",
+    "kind": "inferred"
+  },
+  {
+    "slug": "relvy-ai",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/relvy-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "careforce",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/careforce",
+    "kind": "inferred"
+  },
+  {
+    "slug": "archilabs",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/archilabs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "humanlayer",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/humanlayer",
+    "kind": "inferred"
+  },
+  {
+    "slug": "apolink",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/apolink",
+    "kind": "inferred"
+  },
+  {
+    "slug": "freebuff",
+    "batch": "F24",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/freebuff",
+    "kind": "inferred"
+  },
+  {
+    "slug": "beglaubigtde",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/beglaubigtde",
+    "kind": "inferred"
+  },
+  {
+    "slug": "metreecs",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/metreecs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sandra-ai",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sandra-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "vortexify",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/vortexify",
+    "kind": "inferred"
+  },
+  {
+    "slug": "vaya",
+    "batch": "F24",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/vaya",
+    "kind": "inferred"
+  },
+  {
+    "slug": "candle",
+    "batch": "F24",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/candle",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tiny",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tiny",
+    "kind": "inferred"
+  },
+  {
+    "slug": "archil",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/archil",
+    "kind": "inferred"
+  },
+  {
+    "slug": "endstack",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/endstack",
+    "kind": "inferred"
+  },
+  {
+    "slug": "innate",
+    "batch": "F24",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/innate",
+    "kind": "inferred"
+  },
+  {
+    "slug": "riveter",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/riveter",
+    "kind": "inferred"
+  },
+  {
+    "slug": "diffusion-studio",
+    "batch": "F24",
+    "buyer": "mixed",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/diffusion-studio",
+    "kind": "inferred"
+  },
+  {
+    "slug": "moonset-health",
+    "batch": "F24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/moonset-health",
+    "kind": "inferred"
+  },
+  {
+    "slug": "alex",
+    "batch": "F24",
+    "buyer": "mixed",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/alex",
+    "kind": "inferred"
+  },
+  {
+    "slug": "mixy",
+    "batch": "F25",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/mixy",
+    "kind": "inferred"
+  },
+  {
+    "slug": "absurd",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/absurd",
+    "kind": "inferred"
+  },
+  {
+    "slug": "compyle",
+    "batch": "F25",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/compyle",
+    "kind": "inferred"
+  },
+  {
+    "slug": "uplane",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/uplane",
+    "kind": "inferred"
+  },
+  {
+    "slug": "answerthis",
+    "batch": "F25",
+    "buyer": "mixed",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/answerthis",
+    "kind": "inferred"
+  },
+  {
+    "slug": "goldbridge",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/goldbridge",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sorce",
+    "batch": "F25",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sorce",
+    "kind": "inferred"
+  },
+  {
+    "slug": "rovr",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/rovr",
+    "kind": "inferred"
+  },
+  {
+    "slug": "alder",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/alder",
+    "kind": "inferred"
+  },
+  {
+    "slug": "denki",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/denki",
+    "kind": "inferred"
+  },
+  {
+    "slug": "exonic",
+    "batch": "F25",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/exonic",
+    "kind": "inferred"
+  },
+  {
+    "slug": "layers",
+    "batch": "F25",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/layers",
+    "kind": "inferred"
+  },
+  {
+    "slug": "caddy",
+    "batch": "F25",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/caddy",
+    "kind": "inferred"
+  },
+  {
+    "slug": "clerked",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/clerked",
+    "kind": "inferred"
+  },
+  {
+    "slug": "openroll",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/openroll",
+    "kind": "inferred"
+  },
+  {
+    "slug": "nessie",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/nessie",
+    "kind": "inferred"
+  },
+  {
+    "slug": "selfin",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/selfin",
+    "kind": "inferred"
+  },
+  {
+    "slug": "amera",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/amera",
+    "kind": "inferred"
+  },
+  {
+    "slug": "specific-labs",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/specific-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "helonic",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/helonic",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sourcebot",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/sourcebot",
+    "kind": "inferred"
+  },
+  {
+    "slug": "brickanta",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/brickanta",
+    "kind": "inferred"
+  },
+  {
+    "slug": "brickwise",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/brickwise",
+    "kind": "inferred"
+  },
+  {
+    "slug": "minro",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/minro",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sava-trust-company",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sava-trust-company",
+    "kind": "inferred"
+  },
+  {
+    "slug": "casey",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/casey",
+    "kind": "inferred"
+  },
+  {
+    "slug": "aleph-lab",
+    "batch": "F25",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/aleph-lab",
+    "kind": "inferred"
+  },
+  {
+    "slug": "dome",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/dome",
+    "kind": "inferred"
+  },
+  {
+    "slug": "zalos",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/zalos",
+    "kind": "inferred"
+  },
+  {
+    "slug": "lightberry",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/lightberry",
+    "kind": "inferred"
+  },
+  {
+    "slug": "lakonia",
+    "batch": "F25",
+    "buyer": "government",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/lakonia",
+    "kind": "inferred"
+  },
+  {
+    "slug": "crunched",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/crunched",
+    "kind": "inferred"
+  },
+  {
+    "slug": "scoop",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/scoop",
+    "kind": "inferred"
+  },
+  {
+    "slug": "mayflower",
+    "batch": "F25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/mayflower",
+    "kind": "inferred"
+  },
+  {
+    "slug": "antimattr",
+    "batch": "F26",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/antimattr",
+    "kind": "inferred"
+  },
+  {
+    "slug": "axiomat",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/axiomat",
+    "kind": "inferred"
+  },
+  {
+    "slug": "opencrawl",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/opencrawl",
+    "kind": "inferred"
+  },
+  {
+    "slug": "routant",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/routant",
+    "kind": "inferred"
+  },
+  {
+    "slug": "rystic",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/rystic",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tilo",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tilo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "composal",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/composal",
+    "kind": "inferred"
+  },
+  {
+    "slug": "confetti",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/confetti",
+    "kind": "inferred"
+  },
+  {
+    "slug": "databuddy",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/databuddy",
+    "kind": "inferred"
+  },
+  {
+    "slug": "faraday",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/faraday",
+    "kind": "inferred"
+  },
+  {
+    "slug": "halmos-labs",
+    "batch": "F26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/halmos-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "reason",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/reason",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sona8",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sona8",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sutrix",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sutrix",
+    "kind": "inferred"
+  },
+  {
+    "slug": "verno",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/verno",
+    "kind": "inferred"
+  },
+  {
+    "slug": "vexo",
+    "batch": "F26",
+    "buyer": "consumer",
+    "model": "sales",
+    "source": "https://www.ycombinator.com/companies/vexo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "volaren",
+    "batch": "F26",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/volaren",
+    "kind": "inferred"
+  },
+  {
+    "slug": "adalat-ai",
+    "batch": "F26",
+    "buyer": "government",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/adalat-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "aikido-technologies",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/aikido-technologies",
+    "kind": "inferred"
+  },
+  {
+    "slug": "anywhere",
+    "batch": "F26",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/anywhere",
+    "kind": "inferred"
+  },
+  {
+    "slug": "aviern",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/aviern",
+    "kind": "inferred"
+  },
+  {
+    "slug": "avout",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/avout",
+    "kind": "inferred"
+  },
+  {
+    "slug": "axonnic",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/axonnic",
+    "kind": "inferred"
+  },
+  {
+    "slug": "evident-machines",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/evident-machines",
+    "kind": "inferred"
+  },
+  {
+    "slug": "lyon",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/lyon",
+    "kind": "inferred"
+  },
+  {
+    "slug": "metalcraft",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/metalcraft",
+    "kind": "inferred"
+  },
+  {
+    "slug": "nodus-compute",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/nodus-compute",
+    "kind": "inferred"
+  },
+  {
+    "slug": "outworld-labs",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/outworld-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "resin-technologies",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/resin-technologies",
+    "kind": "inferred"
+  },
+  {
+    "slug": "runtime-si",
+    "batch": "F26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/runtime-si",
+    "kind": "inferred"
+  },
+  {
+    "slug": "shepherd-robotics",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/shepherd-robotics",
+    "kind": "inferred"
+  },
+  {
+    "slug": "stasis",
+    "batch": "F26",
+    "buyer": "consumer",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/stasis",
+    "kind": "inferred"
+  },
+  {
+    "slug": "telamont",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/telamont",
+    "kind": "inferred"
+  },
+  {
+    "slug": "the-agentic-data-co",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/the-agentic-data-co",
+    "kind": "inferred"
+  },
+  {
+    "slug": "agent-relay",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/agent-relay",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ample-computer",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/ample-computer",
+    "kind": "inferred"
+  },
+  {
+    "slug": "graphide",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/graphide",
+    "kind": "inferred"
+  },
+  {
+    "slug": "letter-dev",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/letter-dev",
+    "kind": "inferred"
+  },
+  {
+    "slug": "papaya",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/papaya",
+    "kind": "inferred"
+  },
+  {
+    "slug": "plek-ai",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/plek-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "versine",
+    "batch": "F26",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/versine",
+    "kind": "inferred"
+  },
+  {
+    "slug": "altair-health",
+    "batch": "F26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/altair-health",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ascenix",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ascenix",
+    "kind": "inferred"
+  },
+  {
+    "slug": "championeffect",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/championeffect",
+    "kind": "inferred"
+  },
+  {
+    "slug": "elimentary",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/elimentary",
+    "kind": "inferred"
+  },
+  {
+    "slug": "frontrunner",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/frontrunner",
+    "kind": "inferred"
+  },
+  {
+    "slug": "habu",
+    "batch": "F26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/habu",
+    "kind": "inferred"
+  },
+  {
+    "slug": "nxtcure-labs",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/nxtcure-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "primordiant",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/primordiant",
+    "kind": "inferred"
+  },
+  {
+    "slug": "quivly-ai",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/quivly-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sentient-os",
+    "batch": "F26",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sentient-os",
+    "kind": "inferred"
+  },
+  {
+    "slug": "trepo",
+    "batch": "F26",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/trepo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "vouchwealth",
+    "batch": "F26",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/vouchwealth",
+    "kind": "inferred"
+  },
+  {
+    "slug": "voyager",
+    "batch": "F26",
+    "buyer": "mixed",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/voyager",
+    "kind": "inferred"
+  },
+  {
+    "slug": "bayworks",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/bayworks",
+    "kind": "inferred"
+  },
+  {
+    "slug": "canos",
+    "batch": "F26",
+    "buyer": "consumer",
+    "model": "sales",
+    "source": "https://www.ycombinator.com/companies/canos",
+    "kind": "inferred"
+  },
+  {
+    "slug": "dreamscale-labs",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/dreamscale-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "epsilab-com",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/epsilab-com",
+    "kind": "inferred"
+  },
+  {
+    "slug": "kairox-systems",
+    "batch": "F26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/kairox-systems",
+    "kind": "inferred"
+  },
+  {
+    "slug": "nines",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/nines",
+    "kind": "inferred"
+  },
+  {
+    "slug": "nitroduck",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/nitroduck",
+    "kind": "inferred"
+  },
+  {
+    "slug": "odin-robotics",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/odin-robotics",
+    "kind": "inferred"
+  },
+  {
+    "slug": "oro-ai",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/oro-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ratlog",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ratlog",
+    "kind": "inferred"
+  },
+  {
+    "slug": "spine",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/spine",
+    "kind": "inferred"
+  },
+  {
+    "slug": "taanai",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/taanai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "trylatent",
+    "batch": "F26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/trylatent",
+    "kind": "inferred"
+  },
+  {
+    "slug": "uxduck",
+    "batch": "F26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/uxduck",
+    "kind": "inferred"
+  },
+  {
+    "slug": "raven",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/raven",
+    "kind": "inferred"
+  },
+  {
+    "slug": "landeed",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/landeed",
+    "kind": "inferred"
+  },
+  {
+    "slug": "argovox",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/argovox",
+    "kind": "inferred"
+  },
+  {
+    "slug": "entvin",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/entvin",
+    "kind": "inferred"
+  },
+  {
+    "slug": "overwatch",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/overwatch",
+    "kind": "inferred"
+  },
+  {
+    "slug": "clearline",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "other",
+    "source": "https://www.ycombinator.com/companies/clearline",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sanifu",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sanifu",
+    "kind": "inferred"
+  },
+  {
+    "slug": "pulppo",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/pulppo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "penguin-ai",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/penguin-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "bridgecard",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/bridgecard",
+    "kind": "inferred"
+  },
+  {
+    "slug": "coris",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/coris",
+    "kind": "inferred"
+  },
+  {
+    "slug": "silkchart",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/silkchart",
+    "kind": "inferred"
+  },
+  {
+    "slug": "typewise",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/typewise",
+    "kind": "inferred"
+  },
+  {
+    "slug": "elessar",
+    "batch": "S22",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/elessar",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cashboard",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/cashboard",
+    "kind": "inferred"
+  },
+  {
+    "slug": "maya-labs",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/maya-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "makeasite",
+    "batch": "S22",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/makeasite",
+    "kind": "inferred"
+  },
+  {
+    "slug": "voltic",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/voltic",
+    "kind": "inferred"
+  },
+  {
+    "slug": "craze",
+    "batch": "S22",
+    "buyer": "unknown",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/craze",
+    "kind": "inferred"
+  },
+  {
+    "slug": "terraferma",
+    "batch": "S22",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/terraferma",
+    "kind": "inferred"
+  },
+  {
+    "slug": "manatee",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/manatee",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cambio-2",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/cambio-2",
+    "kind": "inferred"
+  },
+  {
+    "slug": "oneleet",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/oneleet",
+    "kind": "inferred"
+  },
+  {
+    "slug": "foodcourt",
+    "batch": "S22",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/foodcourt",
+    "kind": "inferred"
+  },
+  {
+    "slug": "anchor",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/anchor",
+    "kind": "inferred"
+  },
+  {
+    "slug": "kemnet",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/kemnet",
+    "kind": "inferred"
+  },
+  {
+    "slug": "alma",
+    "batch": "S22",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/alma",
+    "kind": "inferred"
+  },
+  {
+    "slug": "krave-mart",
+    "batch": "S22",
+    "buyer": "consumer",
+    "model": "sales",
+    "source": "https://www.ycombinator.com/companies/krave-mart",
+    "kind": "inferred"
+  },
+  {
+    "slug": "biggerpicture",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/biggerpicture",
+    "kind": "inferred"
+  },
+  {
+    "slug": "signatur-biosciences",
+    "batch": "S22",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/signatur-biosciences",
+    "kind": "inferred"
+  },
+  {
+    "slug": "magic-2",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/magic-2",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ping",
+    "batch": "S22",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ping",
+    "kind": "inferred"
+  },
+  {
+    "slug": "paragon-ai",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/paragon-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ballerine",
+    "batch": "S22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ballerine",
+    "kind": "inferred"
+  },
+  {
+    "slug": "harnessrouter",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/harnessrouter",
+    "kind": "inferred"
+  },
+  {
+    "slug": "syntheticfi",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/syntheticfi",
+    "kind": "inferred"
+  },
+  {
+    "slug": "baserun",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/baserun",
+    "kind": "inferred"
+  },
+  {
+    "slug": "apoxy",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/apoxy",
+    "kind": "inferred"
+  },
+  {
+    "slug": "twenty",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/twenty",
+    "kind": "inferred"
+  },
+  {
+    "slug": "fragment",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/fragment",
+    "kind": "inferred"
+  },
+  {
+    "slug": "watto-ai",
+    "batch": "S23",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/watto-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cargo",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/cargo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "empirical-health",
+    "batch": "S23",
+    "buyer": "consumer",
+    "model": "services",
+    "source": "https://www.ycombinator.com/companies/empirical-health",
+    "kind": "inferred"
+  },
+  {
+    "slug": "glade",
+    "batch": "S23",
+    "buyer": "mixed",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/glade",
+    "kind": "inferred"
+  },
+  {
+    "slug": "catamaran",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/catamaran",
+    "kind": "inferred"
+  },
+  {
+    "slug": "healthtech-1",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/healthtech-1",
+    "kind": "inferred"
+  },
+  {
+    "slug": "codestory",
+    "batch": "S23",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/codestory",
+    "kind": "inferred"
+  },
+  {
+    "slug": "line-build",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/line-build",
+    "kind": "inferred"
+  },
+  {
+    "slug": "deasy-labs",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/deasy-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sizeless",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sizeless",
+    "kind": "inferred"
+  },
+  {
+    "slug": "flint-2",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/flint-2",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sweep",
+    "batch": "S23",
+    "buyer": "unknown",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/sweep",
+    "kind": "inferred"
+  },
+  {
+    "slug": "foundation-2",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/foundation-2",
+    "kind": "inferred"
+  },
+  {
+    "slug": "zelos-cloud",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/zelos-cloud",
+    "kind": "inferred"
+  },
+  {
+    "slug": "automorphic",
+    "batch": "S23",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/automorphic",
+    "kind": "inferred"
+  },
+  {
+    "slug": "spine-ai",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/spine-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "capi-money",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/capi-money",
+    "kind": "inferred"
+  },
+  {
+    "slug": "arcimus",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/arcimus",
+    "kind": "inferred"
+  },
+  {
+    "slug": "clearest-health",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "transaction",
+    "source": "https://www.ycombinator.com/companies/clearest-health",
+    "kind": "inferred"
+  },
+  {
+    "slug": "trainy",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/trainy",
+    "kind": "inferred"
+  },
+  {
+    "slug": "solve-intelligence",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/solve-intelligence",
+    "kind": "inferred"
+  },
+  {
+    "slug": "atla",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/atla",
+    "kind": "inferred"
+  },
+  {
+    "slug": "unhaze",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/unhaze",
+    "kind": "inferred"
+  },
+  {
+    "slug": "proprise",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/proprise",
+    "kind": "inferred"
+  },
+  {
+    "slug": "proof-of-human",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/proof-of-human",
+    "kind": "inferred"
+  },
+  {
+    "slug": "bretton-ai",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/bretton-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tempo-2",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tempo-2",
+    "kind": "inferred"
+  },
+  {
+    "slug": "serra",
+    "batch": "S23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/serra",
+    "kind": "inferred"
+  },
+  {
+    "slug": "augment-inc",
+    "batch": "S24",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/augment-inc",
+    "kind": "inferred"
+  },
+  {
+    "slug": "baseline-ai",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/baseline-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "pathpilot",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/pathpilot",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ember-robotics",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ember-robotics",
+    "kind": "inferred"
+  },
+  {
+    "slug": "dodo",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/dodo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ares-industries",
+    "batch": "S24",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ares-industries",
+    "kind": "inferred"
+  },
+  {
+    "slug": "polymet",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/polymet",
+    "kind": "inferred"
+  },
+  {
+    "slug": "mdhub",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/mdhub",
+    "kind": "inferred"
+  },
+  {
+    "slug": "mica-ai",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/mica-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "draft-the-record",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/draft-the-record",
+    "kind": "inferred"
+  },
+  {
+    "slug": "pipeshift",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/pipeshift",
+    "kind": "inferred"
+  },
+  {
+    "slug": "zoa-research",
+    "batch": "S24",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/zoa-research",
+    "kind": "inferred"
+  },
+  {
+    "slug": "conductor-quantum",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/conductor-quantum",
+    "kind": "inferred"
+  },
+  {
+    "slug": "silurian",
+    "batch": "S24",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/silurian",
+    "kind": "inferred"
+  },
+  {
+    "slug": "comfy-deploy",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/comfy-deploy",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ontra-mobility",
+    "batch": "S24",
+    "buyer": "government",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ontra-mobility",
+    "kind": "inferred"
+  },
+  {
+    "slug": "hexclave",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/hexclave",
+    "kind": "inferred"
+  },
+  {
+    "slug": "outerport",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/outerport",
+    "kind": "inferred"
+  },
+  {
+    "slug": "coval",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/coval",
+    "kind": "inferred"
+  },
+  {
+    "slug": "unbound",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/unbound",
+    "kind": "inferred"
+  },
+  {
+    "slug": "pinnacle",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/pinnacle",
+    "kind": "inferred"
+  },
+  {
+    "slug": "finosu",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/finosu",
+    "kind": "inferred"
+  },
+  {
+    "slug": "autarc",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/autarc",
+    "kind": "inferred"
+  },
+  {
+    "slug": "proxis",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/proxis",
+    "kind": "inferred"
+  },
+  {
+    "slug": "blaze-2",
+    "batch": "S24",
+    "buyer": "mixed",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/blaze-2",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cartage",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/cartage",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sagecare",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sagecare",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cheers",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/cheers",
+    "kind": "inferred"
+  },
+  {
+    "slug": "vera-health",
+    "batch": "S24",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/vera-health",
+    "kind": "inferred"
+  },
+  {
+    "slug": "haystackeditor",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/haystackeditor",
+    "kind": "inferred"
+  },
+  {
+    "slug": "propaya",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/propaya",
+    "kind": "inferred"
+  },
+  {
+    "slug": "synnax",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/synnax",
+    "kind": "inferred"
+  },
+  {
+    "slug": "runlocal-ai",
+    "batch": "S24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/runlocal-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "remade",
+    "batch": "S24",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/remade",
+    "kind": "inferred"
+  },
+  {
+    "slug": "channel3",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/channel3",
+    "kind": "inferred"
+  },
+  {
+    "slug": "interfere",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/interfere",
+    "kind": "inferred"
+  },
+  {
+    "slug": "doe",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/doe",
+    "kind": "inferred"
+  },
+  {
+    "slug": "astor",
+    "batch": "S25",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/astor",
+    "kind": "inferred"
+  },
+  {
+    "slug": "clodo",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/clodo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "agentmail",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/agentmail",
+    "kind": "inferred"
+  },
+  {
+    "slug": "contextfort",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/contextfort",
+    "kind": "inferred"
+  },
+  {
+    "slug": "stormy",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/stormy",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cocreate",
+    "batch": "S25",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/cocreate",
+    "kind": "inferred"
+  },
+  {
+    "slug": "riverbank",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/riverbank",
+    "kind": "inferred"
+  },
+  {
+    "slug": "pally",
+    "batch": "S25",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/pally",
+    "kind": "inferred"
+  },
+  {
+    "slug": "dedalus-labs",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/dedalus-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "pleom",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/pleom",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sotto",
+    "batch": "S25",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/sotto",
+    "kind": "inferred"
+  },
+  {
+    "slug": "modelence",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/modelence",
+    "kind": "inferred"
+  },
+  {
+    "slug": "nuntius",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/nuntius",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tesora",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tesora",
+    "kind": "inferred"
+  },
+  {
+    "slug": "trace-so",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/trace-so",
+    "kind": "inferred"
+  },
+  {
+    "slug": "topological",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/topological",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ambral",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ambral",
+    "kind": "inferred"
+  },
+  {
+    "slug": "novaflow",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/novaflow",
+    "kind": "inferred"
+  },
+  {
+    "slug": "pingo",
+    "batch": "S25",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/pingo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "acrely",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/acrely",
+    "kind": "inferred"
+  },
+  {
+    "slug": "avelian-health",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/avelian-health",
+    "kind": "inferred"
+  },
+  {
+    "slug": "outrove",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/outrove",
+    "kind": "inferred"
+  },
+  {
+    "slug": "costream",
+    "batch": "S25",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/costream",
+    "kind": "inferred"
+  },
+  {
+    "slug": "nautilus",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/nautilus",
+    "kind": "inferred"
+  },
+  {
+    "slug": "datafruit",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/datafruit",
+    "kind": "inferred"
+  },
+  {
+    "slug": "kernel",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/kernel",
+    "kind": "inferred"
+  },
+  {
+    "slug": "minimal-ai",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/minimal-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "realroots",
+    "batch": "S25",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/realroots",
+    "kind": "inferred"
+  },
+  {
+    "slug": "f4-industries",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/f4-industries",
+    "kind": "inferred"
+  },
+  {
+    "slug": "albacore-inc",
+    "batch": "S25",
+    "buyer": "government",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/albacore-inc",
+    "kind": "inferred"
+  },
+  {
+    "slug": "shor",
+    "batch": "S25",
+    "buyer": "business",
+    "model": "transaction",
+    "source": "https://www.ycombinator.com/companies/shor",
+    "kind": "inferred"
+  },
+  {
+    "slug": "erinys",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/erinys",
+    "kind": "inferred"
+  },
+  {
+    "slug": "derya",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/derya",
+    "kind": "inferred"
+  },
+  {
+    "slug": "screenpipe",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/screenpipe",
+    "kind": "inferred"
+  },
+  {
+    "slug": "shiraz-ai",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/shiraz-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "parasma",
+    "batch": "S26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/parasma",
+    "kind": "inferred"
+  },
+  {
+    "slug": "magma",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "licensing",
+    "source": "https://www.ycombinator.com/companies/magma",
+    "kind": "inferred"
+  },
+  {
+    "slug": "prescience-inc",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/prescience-inc",
+    "kind": "inferred"
+  },
+  {
+    "slug": "olam-labs",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/olam-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "evergrove",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/evergrove",
+    "kind": "inferred"
+  },
+  {
+    "slug": "peer",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/peer",
+    "kind": "inferred"
+  },
+  {
+    "slug": "wondertx",
+    "batch": "S26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/wondertx",
+    "kind": "inferred"
+  },
+  {
+    "slug": "riften",
+    "batch": "S26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/riften",
+    "kind": "inferred"
+  },
+  {
+    "slug": "osmaura",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/osmaura",
+    "kind": "inferred"
+  },
+  {
+    "slug": "atlia",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "transaction",
+    "source": "https://www.ycombinator.com/companies/atlia",
+    "kind": "inferred"
+  },
+  {
+    "slug": "neuromorphic",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/neuromorphic",
+    "kind": "inferred"
+  },
+  {
+    "slug": "duet-machines",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/duet-machines",
+    "kind": "inferred"
+  },
+  {
+    "slug": "florin",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/florin",
+    "kind": "inferred"
+  },
+  {
+    "slug": "os3",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/os3",
+    "kind": "inferred"
+  },
+  {
+    "slug": "rapidfolio",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/rapidfolio",
+    "kind": "inferred"
+  },
+  {
+    "slug": "lamb-labs",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/lamb-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ethos-space-resources",
+    "batch": "S26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ethos-space-resources",
+    "kind": "inferred"
+  },
+  {
+    "slug": "skymerse",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/skymerse",
+    "kind": "inferred"
+  },
+  {
+    "slug": "atlas-discovery",
+    "batch": "S26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/atlas-discovery",
+    "kind": "inferred"
+  },
+  {
+    "slug": "hop-aero",
+    "batch": "S26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/hop-aero",
+    "kind": "inferred"
+  },
+  {
+    "slug": "audun",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/audun",
+    "kind": "inferred"
+  },
+  {
+    "slug": "shielded",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/shielded",
+    "kind": "inferred"
+  },
+  {
+    "slug": "isengard-industries-inc",
+    "batch": "S26",
+    "buyer": "government",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/isengard-industries-inc",
+    "kind": "inferred"
+  },
+  {
+    "slug": "levocred-ai",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/levocred-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "joinmarble",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/joinmarble",
+    "kind": "inferred"
+  },
+  {
+    "slug": "synapse-semiconductor",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/synapse-semiconductor",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tovenai",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tovenai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "codag",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/codag",
+    "kind": "inferred"
+  },
+  {
+    "slug": "hilstart",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/hilstart",
+    "kind": "inferred"
+  },
+  {
+    "slug": "axelrod",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/axelrod",
+    "kind": "inferred"
+  },
+  {
+    "slug": "alloovium",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/alloovium",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ultrasonium",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ultrasonium",
+    "kind": "inferred"
+  },
+  {
+    "slug": "orikata-bio-pbc",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/orikata-bio-pbc",
+    "kind": "inferred"
+  },
+  {
+    "slug": "radley",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/radley",
+    "kind": "inferred"
+  },
+  {
+    "slug": "pango",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/pango",
+    "kind": "inferred"
+  },
+  {
+    "slug": "mentlio",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/mentlio",
+    "kind": "inferred"
+  },
+  {
+    "slug": "callbook-ai",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/callbook-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "assemble",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/assemble",
+    "kind": "inferred"
+  },
+  {
+    "slug": "openvector",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/openvector",
+    "kind": "inferred"
+  },
+  {
+    "slug": "zomma",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/zomma",
+    "kind": "inferred"
+  },
+  {
+    "slug": "standard-machines",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/standard-machines",
+    "kind": "inferred"
+  },
+  {
+    "slug": "coarena",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/coarena",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ronanrx-inc",
+    "batch": "S26",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/ronanrx-inc",
+    "kind": "inferred"
+  },
+  {
+    "slug": "impact-drones",
+    "batch": "S26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/impact-drones",
+    "kind": "inferred"
+  },
+  {
+    "slug": "omanta",
+    "batch": "S26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/omanta",
+    "kind": "inferred"
+  },
+  {
+    "slug": "trident",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/trident",
+    "kind": "inferred"
+  },
+  {
+    "slug": "6thsense",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/6thsense",
+    "kind": "inferred"
+  },
+  {
+    "slug": "prized",
+    "batch": "S26",
+    "buyer": "mixed",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/prized",
+    "kind": "inferred"
+  },
+  {
+    "slug": "enact",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/enact",
+    "kind": "inferred"
+  },
+  {
+    "slug": "palette-2",
+    "batch": "S26",
+    "buyer": "mixed",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/palette-2",
+    "kind": "inferred"
+  },
+  {
+    "slug": "talentpluto",
+    "batch": "S26",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/talentpluto",
+    "kind": "inferred"
+  },
+  {
+    "slug": "vernius-systems-inc",
+    "batch": "S26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/vernius-systems-inc",
+    "kind": "inferred"
+  },
+  {
+    "slug": "zaplar",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/zaplar",
+    "kind": "inferred"
+  },
+  {
+    "slug": "aktoria-robotics",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/aktoria-robotics",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tarebio",
+    "batch": "S26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tarebio",
+    "kind": "inferred"
+  },
+  {
+    "slug": "lumeria",
+    "batch": "S26",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/lumeria",
+    "kind": "inferred"
+  },
+  {
+    "slug": "neuron-industries",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/neuron-industries",
+    "kind": "inferred"
+  },
+  {
+    "slug": "greypoint-industries",
+    "batch": "S26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/greypoint-industries",
+    "kind": "inferred"
+  },
+  {
+    "slug": "dipole-labs",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/dipole-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "wondering",
+    "batch": "S26",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/wondering",
+    "kind": "inferred"
+  },
+  {
+    "slug": "hyperprobe",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/hyperprobe",
+    "kind": "inferred"
+  },
+  {
+    "slug": "datoric",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/datoric",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tokenless",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tokenless",
+    "kind": "inferred"
+  },
+  {
+    "slug": "petrarch",
+    "batch": "S26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/petrarch",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cubic",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/cubic",
+    "kind": "inferred"
+  },
+  {
+    "slug": "oncactus",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/oncactus",
+    "kind": "inferred"
+  },
+  {
+    "slug": "scalar-field",
+    "batch": "SP25",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/scalar-field",
+    "kind": "inferred"
+  },
+  {
+    "slug": "opusense-ai",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/opusense-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "theta",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/theta",
+    "kind": "inferred"
+  },
+  {
+    "slug": "auctor",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/auctor",
+    "kind": "inferred"
+  },
+  {
+    "slug": "refresh",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/refresh",
+    "kind": "inferred"
+  },
+  {
+    "slug": "zeon-systems",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/zeon-systems",
+    "kind": "inferred"
+  },
+  {
+    "slug": "foundation-industries",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/foundation-industries",
+    "kind": "inferred"
+  },
+  {
+    "slug": "freesolo",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/freesolo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "vesence",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/vesence",
+    "kind": "inferred"
+  },
+  {
+    "slug": "youlearn",
+    "batch": "SP25",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/youlearn",
+    "kind": "inferred"
+  },
+  {
+    "slug": "rimba",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/rimba",
+    "kind": "inferred"
+  },
+  {
+    "slug": "aravolta",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/aravolta",
+    "kind": "inferred"
+  },
+  {
+    "slug": "vassar-robotics",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/vassar-robotics",
+    "kind": "inferred"
+  },
+  {
+    "slug": "starsling",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/starsling",
+    "kind": "inferred"
+  },
+  {
+    "slug": "mlop",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/mlop",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sureform",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sureform",
+    "kind": "inferred"
+  },
+  {
+    "slug": "willow",
+    "batch": "SP25",
+    "buyer": "mixed",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/willow",
+    "kind": "inferred"
+  },
+  {
+    "slug": "alkali",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/alkali",
+    "kind": "inferred"
+  },
+  {
+    "slug": "acolite",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/acolite",
+    "kind": "inferred"
+  },
+  {
+    "slug": "leeroo",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/leeroo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "kashikoi",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/kashikoi",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sim",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/sim",
+    "kind": "inferred"
+  },
+  {
+    "slug": "bramante",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/bramante",
+    "kind": "inferred"
+  },
+  {
+    "slug": "atum-works",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/atum-works",
+    "kind": "inferred"
+  },
+  {
+    "slug": "jeevy-fabrication",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/jeevy-fabrication",
+    "kind": "inferred"
+  },
+  {
+    "slug": "hemut",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/hemut",
+    "kind": "inferred"
+  },
+  {
+    "slug": "wavedash",
+    "batch": "SP25",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/wavedash",
+    "kind": "inferred"
+  },
+  {
+    "slug": "mesmer",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/mesmer",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sygaldry-technologies",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sygaldry-technologies",
+    "kind": "inferred"
+  },
+  {
+    "slug": "nomi",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/nomi",
+    "kind": "inferred"
+  },
+  {
+    "slug": "lapel",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/lapel",
+    "kind": "inferred"
+  },
+  {
+    "slug": "mbodi-ai",
+    "batch": "SP25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/mbodi-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "surtr-defense-systems",
+    "batch": "SP26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/surtr-defense-systems",
+    "kind": "inferred"
+  },
+  {
+    "slug": "biostack-platforms",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/biostack-platforms",
+    "kind": "inferred"
+  },
+  {
+    "slug": "aquashield",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/aquashield",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ontora",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ontora",
+    "kind": "inferred"
+  },
+  {
+    "slug": "pairio",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/pairio",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sherpa",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/sherpa",
+    "kind": "inferred"
+  },
+  {
+    "slug": "armature",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/armature",
+    "kind": "inferred"
+  },
+  {
+    "slug": "gbrain",
+    "batch": "SP26",
+    "buyer": "mixed",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/gbrain",
+    "kind": "inferred"
+  },
+  {
+    "slug": "synphony",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/synphony",
+    "kind": "inferred"
+  },
+  {
+    "slug": "wakeshift",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/wakeshift",
+    "kind": "inferred"
+  },
+  {
+    "slug": "clara-2",
+    "batch": "SP26",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/clara-2",
+    "kind": "inferred"
+  },
+  {
+    "slug": "instabox",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/instabox",
+    "kind": "inferred"
+  },
+  {
+    "slug": "korso",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/korso",
+    "kind": "inferred"
+  },
+  {
+    "slug": "adialante",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/adialante",
+    "kind": "inferred"
+  },
+  {
+    "slug": "superlog",
+    "batch": "SP26",
+    "buyer": "mixed",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/superlog",
+    "kind": "inferred"
+  },
+  {
+    "slug": "flowscope",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/flowscope",
+    "kind": "inferred"
+  },
+  {
+    "slug": "twolabs",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/twolabs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "abinitio-bio",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/abinitio-bio",
+    "kind": "inferred"
+  },
+  {
+    "slug": "juno-chat",
+    "batch": "SP26",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/juno-chat",
+    "kind": "inferred"
+  },
+  {
+    "slug": "madrone",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/madrone",
+    "kind": "inferred"
+  },
+  {
+    "slug": "akkari",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/akkari",
+    "kind": "inferred"
+  },
+  {
+    "slug": "arlo-industries",
+    "batch": "SP26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/arlo-industries",
+    "kind": "inferred"
+  },
+  {
+    "slug": "gojiberry-ai",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/gojiberry-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "astraea",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/astraea",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tolmo",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tolmo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "memoir",
+    "batch": "SP26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/memoir",
+    "kind": "inferred"
+  },
+  {
+    "slug": "deep-interactions",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/deep-interactions",
+    "kind": "inferred"
+  },
+  {
+    "slug": "miso-labs",
+    "batch": "SP26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/miso-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "standard-signal",
+    "batch": "SP26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/standard-signal",
+    "kind": "inferred"
+  },
+  {
+    "slug": "userlens",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/userlens",
+    "kind": "inferred"
+  },
+  {
+    "slug": "thomas",
+    "batch": "SP26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/thomas",
+    "kind": "inferred"
+  },
+  {
+    "slug": "vespin",
+    "batch": "SP26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/vespin",
+    "kind": "inferred"
+  },
+  {
+    "slug": "savant",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/savant",
+    "kind": "inferred"
+  },
+  {
+    "slug": "uno-wallet",
+    "batch": "SP26",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/uno-wallet",
+    "kind": "inferred"
+  },
+  {
+    "slug": "rainbrand",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/rainbrand",
+    "kind": "inferred"
+  },
+  {
+    "slug": "saudara-ai",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/saudara-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "dayjob",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/dayjob",
+    "kind": "inferred"
+  },
+  {
+    "slug": "elbic",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/elbic",
+    "kind": "inferred"
+  },
+  {
+    "slug": "youart",
+    "batch": "SP26",
+    "buyer": "mixed",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/youart",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tenet-industries",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tenet-industries",
+    "kind": "inferred"
+  },
+  {
+    "slug": "drafted",
+    "batch": "SP26",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/drafted",
+    "kind": "inferred"
+  },
+  {
+    "slug": "arden",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/arden",
+    "kind": "inferred"
+  },
+  {
+    "slug": "hevn-inc",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/hevn-inc",
+    "kind": "inferred"
+  },
+  {
+    "slug": "autostep",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/autostep",
+    "kind": "inferred"
+  },
+  {
+    "slug": "lattice-health",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/lattice-health",
+    "kind": "inferred"
+  },
+  {
+    "slug": "govguard",
+    "batch": "SP26",
+    "buyer": "government",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/govguard",
+    "kind": "inferred"
+  },
+  {
+    "slug": "amboras",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/amboras",
+    "kind": "inferred"
+  },
+  {
+    "slug": "dispatch",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/dispatch",
+    "kind": "inferred"
+  },
+  {
+    "slug": "replicas",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/replicas",
+    "kind": "inferred"
+  },
+  {
+    "slug": "minicor",
+    "batch": "SP26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/minicor",
+    "kind": "inferred"
+  },
+  {
+    "slug": "asendia-ai",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/asendia-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "reasonblocks",
+    "batch": "SP26",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/reasonblocks",
+    "kind": "inferred"
+  },
+  {
+    "slug": "walter",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/walter",
+    "kind": "inferred"
+  },
+  {
+    "slug": "aice",
+    "batch": "SP26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/aice",
+    "kind": "inferred"
+  },
+  {
+    "slug": "hub-labs",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/hub-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "paper-star",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/paper-star",
+    "kind": "inferred"
+  },
+  {
+    "slug": "trellistech",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/trellistech",
+    "kind": "inferred"
+  },
+  {
+    "slug": "memory-store",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/memory-store",
+    "kind": "inferred"
+  },
+  {
+    "slug": "allowance",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/allowance",
+    "kind": "inferred"
+  },
+  {
+    "slug": "regbase",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/regbase",
+    "kind": "inferred"
+  },
+  {
+    "slug": "masterpiece",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/masterpiece",
+    "kind": "inferred"
+  },
+  {
+    "slug": "hedge",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/hedge",
+    "kind": "inferred"
+  },
+  {
+    "slug": "runtime",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/runtime",
+    "kind": "inferred"
+  },
+  {
+    "slug": "kelai",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/kelai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "kuli",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/kuli",
+    "kind": "inferred"
+  },
+  {
+    "slug": "shotwellai",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/shotwellai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "elyra",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/elyra",
+    "kind": "inferred"
+  },
+  {
+    "slug": "humwork",
+    "batch": "SP26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/humwork",
+    "kind": "inferred"
+  },
+  {
+    "slug": "national-finance-olympiad",
+    "batch": "W22",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/national-finance-olympiad",
+    "kind": "inferred"
+  },
+  {
+    "slug": "skylink",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/skylink",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ponyrun",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ponyrun",
+    "kind": "inferred"
+  },
+  {
+    "slug": "yhangry",
+    "batch": "W22",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/yhangry",
+    "kind": "inferred"
+  },
+  {
+    "slug": "spinach-ai",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/spinach-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "fleek",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/fleek",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sekilo",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sekilo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "reviving-mind",
+    "batch": "W22",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/reviving-mind",
+    "kind": "inferred"
+  },
+  {
+    "slug": "hyperbeam",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/hyperbeam",
+    "kind": "inferred"
+  },
+  {
+    "slug": "quan",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/quan",
+    "kind": "inferred"
+  },
+  {
+    "slug": "brown-foods",
+    "batch": "W22",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/brown-foods",
+    "kind": "inferred"
+  },
+  {
+    "slug": "fuell",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/fuell",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ravion",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/ravion",
+    "kind": "inferred"
+  },
+  {
+    "slug": "loops",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/loops",
+    "kind": "inferred"
+  },
+  {
+    "slug": "winter",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/winter",
+    "kind": "inferred"
+  },
+  {
+    "slug": "korrai",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/korrai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "govdash",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/govdash",
+    "kind": "inferred"
+  },
+  {
+    "slug": "subscriptionflow",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/subscriptionflow",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ploomber",
+    "batch": "W22",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ploomber",
+    "kind": "inferred"
+  },
+  {
+    "slug": "material-depot",
+    "batch": "W22",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/material-depot",
+    "kind": "inferred"
+  },
+  {
+    "slug": "complif",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/complif",
+    "kind": "inferred"
+  },
+  {
+    "slug": "unsaddl",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/unsaddl",
+    "kind": "inferred"
+  },
+  {
+    "slug": "engage-bio",
+    "batch": "W22",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/engage-bio",
+    "kind": "inferred"
+  },
+  {
+    "slug": "vessel",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/vessel",
+    "kind": "inferred"
+  },
+  {
+    "slug": "spadeworks",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/spadeworks",
+    "kind": "inferred"
+  },
+  {
+    "slug": "actipulse-neuroscience",
+    "batch": "W22",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/actipulse-neuroscience",
+    "kind": "inferred"
+  },
+  {
+    "slug": "origami-therapeutics-inc",
+    "batch": "W22",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/origami-therapeutics-inc",
+    "kind": "inferred"
+  },
+  {
+    "slug": "syrona-health",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/syrona-health",
+    "kind": "inferred"
+  },
+  {
+    "slug": "digi",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/digi",
+    "kind": "inferred"
+  },
+  {
+    "slug": "andi",
+    "batch": "W22",
+    "buyer": "mixed",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/andi",
+    "kind": "inferred"
+  },
+  {
+    "slug": "smarthelio",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/smarthelio",
+    "kind": "inferred"
+  },
+  {
+    "slug": "gimo",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/gimo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "glep",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/glep",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cashmere",
+    "batch": "W22",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/cashmere",
+    "kind": "inferred"
+  },
+  {
+    "slug": "floworks",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/floworks",
+    "kind": "inferred"
+  },
+  {
+    "slug": "mogara",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/mogara",
+    "kind": "inferred"
+  },
+  {
+    "slug": "fastgen",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/fastgen",
+    "kind": "inferred"
+  },
+  {
+    "slug": "designbase",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/designbase",
+    "kind": "inferred"
+  },
+  {
+    "slug": "relace",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/relace",
+    "kind": "inferred"
+  },
+  {
+    "slug": "struct",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/struct",
+    "kind": "inferred"
+  },
+  {
+    "slug": "numeral",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "services",
+    "source": "https://www.ycombinator.com/companies/numeral",
+    "kind": "inferred"
+  },
+  {
+    "slug": "kyber",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/kyber",
+    "kind": "inferred"
+  },
+  {
+    "slug": "texel-ai",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/texel-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "coldreach",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/coldreach",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sensorsurf",
+    "batch": "W23",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sensorsurf",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cardinal",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/cardinal",
+    "kind": "inferred"
+  },
+  {
+    "slug": "fluid-markets",
+    "batch": "W23",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/fluid-markets",
+    "kind": "inferred"
+  },
+  {
+    "slug": "diffuse-bio",
+    "batch": "W23",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/diffuse-bio",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sanvivo",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sanvivo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "langfuse",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/langfuse",
+    "kind": "inferred"
+  },
+  {
+    "slug": "berry",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/berry",
+    "kind": "inferred"
+  },
+  {
+    "slug": "metal",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/metal",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tableflow",
+    "batch": "W23",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tableflow",
+    "kind": "inferred"
+  },
+  {
+    "slug": "arroyo",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/arroyo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cobblestone",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/cobblestone",
+    "kind": "inferred"
+  },
+  {
+    "slug": "codeparrot-ai",
+    "batch": "W23",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/codeparrot-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "rubber-ducky-labs",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/rubber-ducky-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "double-coding-copilot",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/double-coding-copilot",
+    "kind": "inferred"
+  },
+  {
+    "slug": "avoca",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/avoca",
+    "kind": "inferred"
+  },
+  {
+    "slug": "speccheck",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/speccheck",
+    "kind": "inferred"
+  },
+  {
+    "slug": "helicone",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/helicone",
+    "kind": "inferred"
+  },
+  {
+    "slug": "finta",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/finta",
+    "kind": "inferred"
+  },
+  {
+    "slug": "stackai",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/stackai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "pier",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/pier",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sage-ai",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sage-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "traceloop",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/traceloop",
+    "kind": "inferred"
+  },
+  {
+    "slug": "honeydew",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/honeydew",
+    "kind": "inferred"
+  },
+  {
+    "slug": "dataglade",
+    "batch": "W23",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/dataglade",
+    "kind": "inferred"
+  },
+  {
+    "slug": "shiboleth",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/shiboleth",
+    "kind": "inferred"
+  },
+  {
+    "slug": "draftaid",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/draftaid",
+    "kind": "inferred"
+  },
+  {
+    "slug": "offdeal",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "transaction",
+    "source": "https://www.ycombinator.com/companies/offdeal",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tower",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tower",
+    "kind": "inferred"
+  },
+  {
+    "slug": "eris-biotech",
+    "batch": "W24",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/eris-biotech",
+    "kind": "inferred"
+  },
+  {
+    "slug": "centauri-ai",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/centauri-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cleva",
+    "batch": "W24",
+    "buyer": "mixed",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/cleva",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sync-2",
+    "batch": "W24",
+    "buyer": "mixed",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/sync-2",
+    "kind": "inferred"
+  },
+  {
+    "slug": "forge-rewards",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/forge-rewards",
+    "kind": "inferred"
+  },
+  {
+    "slug": "governgpt",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/governgpt",
+    "kind": "inferred"
+  },
+  {
+    "slug": "drymerge",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/drymerge",
+    "kind": "inferred"
+  },
+  {
+    "slug": "manifold-freight",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/manifold-freight",
+    "kind": "inferred"
+  },
+  {
+    "slug": "reprompt",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/reprompt",
+    "kind": "inferred"
+  },
+  {
+    "slug": "guide-labs",
+    "batch": "W24",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/guide-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "lemonslice",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/lemonslice",
+    "kind": "inferred"
+  },
+  {
+    "slug": "lumona",
+    "batch": "W24",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/lumona",
+    "kind": "inferred"
+  },
+  {
+    "slug": "feldy",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/feldy",
+    "kind": "inferred"
+  },
+  {
+    "slug": "salvy",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/salvy",
+    "kind": "inferred"
+  },
+  {
+    "slug": "scritch",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/scritch",
+    "kind": "inferred"
+  },
+  {
+    "slug": "relari",
+    "batch": "W24",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/relari",
+    "kind": "inferred"
+  },
+  {
+    "slug": "celest",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/celest",
+    "kind": "inferred"
+  },
+  {
+    "slug": "nanocorp",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/nanocorp",
+    "kind": "inferred"
+  },
+  {
+    "slug": "the-vibe-company",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/the-vibe-company",
+    "kind": "inferred"
+  },
+  {
+    "slug": "blacksmith",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/blacksmith",
+    "kind": "inferred"
+  },
+  {
+    "slug": "artisan",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/artisan",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tekton-dynamics",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tekton-dynamics",
+    "kind": "inferred"
+  },
+  {
+    "slug": "basepilot",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/basepilot",
+    "kind": "inferred"
+  },
+  {
+    "slug": "legora",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/legora",
+    "kind": "inferred"
+  },
+  {
+    "slug": "engines",
+    "batch": "W24",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/engines",
+    "kind": "inferred"
+  },
+  {
+    "slug": "andy-ai",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/andy-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "nuanced",
+    "batch": "W24",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/nuanced",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ryse",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "transaction",
+    "source": "https://www.ycombinator.com/companies/ryse",
+    "kind": "inferred"
+  },
+  {
+    "slug": "elodin",
+    "batch": "W24",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/elodin",
+    "kind": "inferred"
+  },
+  {
+    "slug": "downlink",
+    "batch": "W24",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/downlink",
+    "kind": "inferred"
+  },
+  {
+    "slug": "proception-inc",
+    "batch": "W25",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/proception-inc",
+    "kind": "inferred"
+  },
+  {
+    "slug": "finbar",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/finbar",
+    "kind": "inferred"
+  },
+  {
+    "slug": "weave-3",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/weave-3",
+    "kind": "inferred"
+  },
+  {
+    "slug": "alice-tech",
+    "batch": "W25",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/alice-tech",
+    "kind": "inferred"
+  },
+  {
+    "slug": "trava",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/trava",
+    "kind": "inferred"
+  },
+  {
+    "slug": "rocketable",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/rocketable",
+    "kind": "inferred"
+  },
+  {
+    "slug": "candor",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/candor",
+    "kind": "inferred"
+  },
+  {
+    "slug": "subtrace",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/subtrace",
+    "kind": "inferred"
+  },
+  {
+    "slug": "revise-robotics",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/revise-robotics",
+    "kind": "inferred"
+  },
+  {
+    "slug": "exin-therapeutics",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/exin-therapeutics",
+    "kind": "inferred"
+  },
+  {
+    "slug": "confident-ai",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/confident-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "vocality-health",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/vocality-health",
+    "kind": "inferred"
+  },
+  {
+    "slug": "openintake",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/openintake",
+    "kind": "inferred"
+  },
+  {
+    "slug": "infinite",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "transaction",
+    "source": "https://www.ycombinator.com/companies/infinite",
+    "kind": "inferred"
+  },
+  {
+    "slug": "spott",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/spott",
+    "kind": "inferred"
+  },
+  {
+    "slug": "misprint",
+    "batch": "W25",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/misprint",
+    "kind": "inferred"
+  },
+  {
+    "slug": "oki",
+    "batch": "W25",
+    "buyer": "consumer",
+    "model": "sales",
+    "source": "https://www.ycombinator.com/companies/oki",
+    "kind": "inferred"
+  },
+  {
+    "slug": "zeroentropy",
+    "batch": "W25",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/zeroentropy",
+    "kind": "inferred"
+  },
+  {
+    "slug": "enhanced-radar",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/enhanced-radar",
+    "kind": "inferred"
+  },
+  {
+    "slug": "fuse-ai",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/fuse-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tensorpool",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tensorpool",
+    "kind": "inferred"
+  },
+  {
+    "slug": "woz",
+    "batch": "W25",
+    "buyer": "mixed",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/woz",
+    "kind": "inferred"
+  },
+  {
+    "slug": "dexto",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/dexto",
+    "kind": "inferred"
+  },
+  {
+    "slug": "rebolt",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/rebolt",
+    "kind": "inferred"
+  },
+  {
+    "slug": "amby-health",
+    "batch": "W25",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/amby-health",
+    "kind": "inferred"
+  },
+  {
+    "slug": "verbiflow",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/verbiflow",
+    "kind": "inferred"
+  },
+  {
+    "slug": "carecycle",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/carecycle",
+    "kind": "inferred"
+  },
+  {
+    "slug": "artifact-2",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/artifact-2",
+    "kind": "inferred"
+  },
+  {
+    "slug": "harper",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/harper",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cedar",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/cedar",
+    "kind": "inferred"
+  },
+  {
+    "slug": "archon",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/archon",
+    "kind": "inferred"
+  },
+  {
+    "slug": "agentin-ai",
+    "batch": "W25",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/agentin-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cuckoo-labs",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/cuckoo-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "bild-ai",
+    "batch": "W25",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/bild-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "kyten-technologies",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/kyten-technologies",
+    "kind": "inferred"
+  },
+  {
+    "slug": "grade",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "transaction",
+    "source": "https://www.ycombinator.com/companies/grade",
+    "kind": "inferred"
+  },
+  {
+    "slug": "wideframe",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/wideframe",
+    "kind": "inferred"
+  },
+  {
+    "slug": "one-robot",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/one-robot",
+    "kind": "inferred"
+  },
+  {
+    "slug": "devfast",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/devfast",
+    "kind": "inferred"
+  },
+  {
+    "slug": "pocket",
+    "batch": "W26",
+    "buyer": "consumer",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/pocket",
+    "kind": "inferred"
+  },
+  {
+    "slug": "avoice",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/avoice",
+    "kind": "inferred"
+  },
+  {
+    "slug": "fern-bot",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/fern-bot",
+    "kind": "inferred"
+  },
+  {
+    "slug": "compresr",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/compresr",
+    "kind": "inferred"
+  },
+  {
+    "slug": "autositu",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/autositu",
+    "kind": "inferred"
+  },
+  {
+    "slug": "remy-ai",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/remy-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sparkles",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sparkles",
+    "kind": "inferred"
+  },
+  {
+    "slug": "milliray",
+    "batch": "W26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/milliray",
+    "kind": "inferred"
+  },
+  {
+    "slug": "fullseam",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/fullseam",
+    "kind": "inferred"
+  },
+  {
+    "slug": "q2q",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/q2q",
+    "kind": "inferred"
+  },
+  {
+    "slug": "origami-robotics",
+    "batch": "W26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/origami-robotics",
+    "kind": "inferred"
+  },
+  {
+    "slug": "terranox-ai",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/terranox-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "talking-computers",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/talking-computers",
+    "kind": "inferred"
+  },
+  {
+    "slug": "lucent",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/lucent",
+    "kind": "inferred"
+  },
+  {
+    "slug": "arc-prize-foundation",
+    "batch": "W26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/arc-prize-foundation",
+    "kind": "inferred"
+  },
+  {
+    "slug": "mango-medical-inc",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/mango-medical-inc",
+    "kind": "inferred"
+  },
+  {
+    "slug": "skillsync",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "transaction",
+    "source": "https://www.ycombinator.com/companies/skillsync",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ossus",
+    "batch": "W26",
+    "buyer": "government",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ossus",
+    "kind": "inferred"
+  },
+  {
+    "slug": "10x-science",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/10x-science",
+    "kind": "inferred"
+  },
+  {
+    "slug": "stilta",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/stilta",
+    "kind": "inferred"
+  },
+  {
+    "slug": "daivin",
+    "batch": "W26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/daivin",
+    "kind": "inferred"
+  },
+  {
+    "slug": "copperlane",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/copperlane",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cumulus-labs",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/cumulus-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "caretta",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/caretta",
+    "kind": "inferred"
+  },
+  {
+    "slug": "velum-labs",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/velum-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ditto-biosciences",
+    "batch": "W26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ditto-biosciences",
+    "kind": "inferred"
+  },
+  {
+    "slug": "remix-3",
+    "batch": "W26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/remix-3",
+    "kind": "inferred"
+  },
+  {
+    "slug": "octapulse",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/octapulse",
+    "kind": "inferred"
+  },
+  {
+    "slug": "rev1",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/rev1",
+    "kind": "inferred"
+  },
+  {
+    "slug": "polymorph",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/polymorph",
+    "kind": "inferred"
+  },
+  {
+    "slug": "palus-finance",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/palus-finance",
+    "kind": "inferred"
+  },
+  {
+    "slug": "fenrock-ai",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/fenrock-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "valgo",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/valgo",
+    "kind": "inferred"
+  },
+  {
+    "slug": "button-computer",
+    "batch": "W26",
+    "buyer": "consumer",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/button-computer",
+    "kind": "inferred"
+  },
+  {
+    "slug": "end-close",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/end-close",
+    "kind": "inferred"
+  },
+  {
+    "slug": "alt-x",
+    "batch": "W26",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/alt-x",
+    "kind": "inferred"
+  },
+  {
+    "slug": "inventoryquant",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/inventoryquant",
+    "kind": "inferred"
+  },
+  {
+    "slug": "servo7",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/servo7",
+    "kind": "inferred"
+  },
+  {
+    "slug": "luel",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/luel",
+    "kind": "inferred"
+  },
+  {
+    "slug": "moritz",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "services",
+    "source": "https://www.ycombinator.com/companies/moritz",
+    "kind": "inferred"
+  },
+  {
+    "slug": "byteport",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/byteport",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sila",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sila",
+    "kind": "inferred"
+  },
+  {
+    "slug": "crosslayer-labs",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/crosslayer-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "brownie",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/brownie",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sentrial",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/sentrial",
+    "kind": "inferred"
+  },
+  {
+    "slug": "menza",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/menza",
+    "kind": "inferred"
+  },
+  {
+    "slug": "anchorhead",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/anchorhead",
+    "kind": "inferred"
+  },
+  {
+    "slug": "visibl-semiconductors",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/visibl-semiconductors",
+    "kind": "inferred"
+  },
+  {
+    "slug": "mochacare",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/mochacare",
+    "kind": "inferred"
+  },
+  {
+    "slug": "panta",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/panta",
+    "kind": "inferred"
+  },
+  {
+    "slug": "lexius",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/lexius",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tensortest",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tensortest",
+    "kind": "inferred"
+  },
+  {
+    "slug": "ressl-ai",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/ressl-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "strand-ai",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/strand-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "voygr",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/voygr",
+    "kind": "inferred"
+  },
+  {
+    "slug": "cardboard",
+    "batch": "W26",
+    "buyer": "mixed",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/cardboard",
+    "kind": "inferred"
+  },
+  {
+    "slug": "human-archive",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/human-archive",
+    "kind": "inferred"
+  },
+  {
+    "slug": "21st",
+    "batch": "W26",
+    "buyer": "consumer",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/21st",
+    "kind": "inferred"
+  },
+  {
+    "slug": "zatanna",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/zatanna",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tepali",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/tepali",
+    "kind": "inferred"
+  },
+  {
+    "slug": "carrot-labs",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/carrot-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "aemon",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/aemon",
+    "kind": "inferred"
+  },
+  {
+    "slug": "pirislabs",
+    "batch": "W26",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/pirislabs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "agentweb",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/agentweb",
+    "kind": "inferred"
+  },
+  {
+    "slug": "tesser",
+    "batch": "W27",
+    "buyer": "mixed",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/tesser",
+    "kind": "inferred"
+  },
+  {
+    "slug": "pancake",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/pancake",
+    "kind": "inferred"
+  },
+  {
+    "slug": "luminary",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/luminary",
+    "kind": "inferred"
+  },
+  {
+    "slug": "xulux",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/xulux",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sisyphus-labs",
+    "batch": "W27",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sisyphus-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "melso",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/melso",
+    "kind": "inferred"
+  },
+  {
+    "slug": "asterline",
+    "batch": "W27",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/asterline",
+    "kind": "inferred"
+  },
+  {
+    "slug": "care-gp",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/care-gp",
+    "kind": "inferred"
+  },
+  {
+    "slug": "linklane",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/linklane",
+    "kind": "inferred"
+  },
+  {
+    "slug": "rote",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/rote",
+    "kind": "inferred"
+  },
+  {
+    "slug": "render",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "subscription",
+    "source": "https://www.ycombinator.com/companies/render",
+    "kind": "inferred"
+  },
+  {
+    "slug": "plyxl",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/plyxl",
+    "kind": "inferred"
+  },
+  {
+    "slug": "operon",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/operon",
+    "kind": "inferred"
+  },
+  {
+    "slug": "godpack",
+    "batch": "W27",
+    "buyer": "consumer",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/godpack",
+    "kind": "inferred"
+  },
+  {
+    "slug": "infinilearn",
+    "batch": "W27",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/infinilearn",
+    "kind": "inferred"
+  },
+  {
+    "slug": "spita-labs",
+    "batch": "W27",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/spita-labs",
+    "kind": "inferred"
+  },
+  {
+    "slug": "vibe-robotics",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/vibe-robotics",
+    "kind": "inferred"
+  },
+  {
+    "slug": "nuum-robotics",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/nuum-robotics",
+    "kind": "inferred"
+  },
+  {
+    "slug": "risklytics",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/risklytics",
+    "kind": "inferred"
+  },
+  {
+    "slug": "calmea",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/calmea",
+    "kind": "inferred"
+  },
+  {
+    "slug": "before-health",
+    "batch": "W27",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/before-health",
+    "kind": "inferred"
+  },
+  {
+    "slug": "colony",
+    "batch": "W27",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/colony",
+    "kind": "inferred"
+  },
+  {
+    "slug": "datanode",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/datanode",
+    "kind": "inferred"
+  },
+  {
+    "slug": "fluid",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/fluid",
+    "kind": "inferred"
+  },
+  {
+    "slug": "hiro-industries",
+    "batch": "W27",
+    "buyer": "unknown",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/hiro-industries",
+    "kind": "inferred"
+  },
+  {
+    "slug": "jog",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "usage",
+    "source": "https://www.ycombinator.com/companies/jog",
+    "kind": "inferred"
+  },
+  {
+    "slug": "protoflow-ai",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "mixed",
+    "source": "https://www.ycombinator.com/companies/protoflow-ai",
+    "kind": "inferred"
+  },
+  {
+    "slug": "rook-space",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/rook-space",
+    "kind": "inferred"
+  },
+  {
+    "slug": "lucebox",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "sales",
+    "source": "https://www.ycombinator.com/companies/lucebox",
+    "kind": "inferred"
+  },
+  {
+    "slug": "sculpta",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/sculpta",
+    "kind": "inferred"
+  },
+  {
+    "slug": "phase-robotics",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/phase-robotics",
+    "kind": "inferred"
+  },
+  {
+    "slug": "brookset",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/brookset",
+    "kind": "inferred"
+  },
+  {
+    "slug": "opsis",
+    "batch": "W27",
+    "buyer": "business",
+    "model": "unknown",
+    "source": "https://www.ycombinator.com/companies/opsis",
+    "kind": "inferred"
+  },
+  {
+    "slug": "atlia",
+    "topic": "房務交班清單",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "axelrod",
+    "topic": "房務交班清單",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "zaplar",
+    "topic": "房務交班清單",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "trellistech",
+    "topic": "房務交班清單",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "sandra-ai",
+    "topic": "客服工單分流",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "typewise",
+    "topic": "客服工單分流",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "lapel",
+    "topic": "客服工單分流",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "akkari",
+    "topic": "客服工單分流",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "memoir",
+    "topic": "客服工單分流",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "userlens",
+    "topic": "客服工單分流",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "sorce",
+    "topic": "招募面試排程整理",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "openroll",
+    "topic": "招募面試排程整理",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "arcimus",
+    "topic": "招募面試排程整理",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "serra",
+    "topic": "招募面試排程整理",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "asendia-ai",
+    "topic": "招募面試排程整理",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "spott",
+    "topic": "招募面試排程整理",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "metreecs",
+    "topic": "電商退貨原因歸類",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "channel3",
+    "topic": "電商退貨原因歸類",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "minimal-ai",
+    "topic": "電商退貨原因歸類",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "pango",
+    "topic": "電商退貨原因歸類",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "amboras",
+    "topic": "電商退貨原因歸類",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "rubber-ducky-labs",
+    "topic": "電商退貨原因歸類",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "lexius",
+    "topic": "電商退貨原因歸類",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "pingo",
+    "topic": "課程錯題整理",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "youlearn",
+    "topic": "課程錯題整理",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "alice-tech",
+    "topic": "課程錯題整理",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "infinilearn",
+    "topic": "課程錯題整理",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "diffusion-studio",
+    "topic": "影音文字校對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "absurd",
+    "topic": "影音文字校對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "craze",
+    "topic": "影音文字校對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "cocreate",
+    "topic": "影音文字校對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "youart",
+    "topic": "影音文字校對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "sync-2",
+    "topic": "影音文字校對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "wideframe",
+    "topic": "影音文字校對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "cardboard",
+    "topic": "影音文字校對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "clerked",
+    "topic": "對帳異常清單",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "joinmarble",
+    "topic": "對帳異常清單",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "mogara",
+    "topic": "對帳異常清單",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "finta",
+    "topic": "對帳異常清單",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "fullseam",
+    "topic": "對帳異常清單",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "palus-finance",
+    "topic": "對帳異常清單",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "end-close",
+    "topic": "對帳異常清單",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "melso",
+    "topic": "對帳異常清單",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "frontrunner",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "penguin-ai",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "silkchart",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "paragon-ai",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "twenty",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "unhaze",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "nomi",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "gojiberry-ai",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "vessel",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "floworks",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "coldreach",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "avoca",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "drymerge",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "artisan",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "fuse-ai",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "verbiflow",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "cedar",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "archon",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "cuckoo-labs",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "caretta",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "pancake",
+    "topic": "業務會後追蹤草稿",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "tiny",
+    "topic": "工廠訂單差異檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "faraday",
+    "topic": "工廠訂單差異檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "verno",
+    "topic": "工廠訂單差異檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "rimba",
+    "topic": "工廠訂單差異檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "pairio",
+    "topic": "工廠訂單差異檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "arden",
+    "topic": "工廠訂單差異檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "plyxl",
+    "topic": "工廠訂單差異檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "operon",
+    "topic": "工廠訂單差異檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "biggerpicture",
+    "topic": "貨運約車衝突檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "cartage",
+    "topic": "貨運約車衝突檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "peer",
+    "topic": "貨運約車衝突檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "hemut",
+    "topic": "貨運約車衝突檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "dayjob",
+    "topic": "貨運約車衝突檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "manifold-freight",
+    "topic": "貨運約車衝突檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "linklane",
+    "topic": "貨運約車衝突檢查",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "helonic",
+    "topic": "營建圖說版本比對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "brickanta",
+    "topic": "營建圖說版本比對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "telamont",
+    "topic": "營建圖說版本比對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "alloovium",
+    "topic": "營建圖說版本比對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "bild-ai",
+    "topic": "營建圖說版本比對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "avoice",
+    "topic": "營建圖說版本比對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "autositu",
+    "topic": "營建圖說版本比對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "sparkles",
+    "topic": "營建圖說版本比對",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "routant",
+    "topic": "代理操作前核准與收據",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "versine",
+    "topic": "代理操作前核准與收據",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "codag",
+    "topic": "代理操作前核准與收據",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "sherpa",
+    "topic": "代理操作前核准與收據",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "allowance",
+    "topic": "代理操作前核准與收據",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "agentweb",
+    "topic": "代理操作前核准與收據",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "beglaubigtde",
+    "topic": "合約條款差異摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "mayflower",
+    "topic": "合約條款差異摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "erinys",
+    "topic": "合約條款差異摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "osmaura",
+    "topic": "合約條款差異摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "regbase",
+    "topic": "合約條款差異摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "kyber",
+    "topic": "合約條款差異摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "legora",
+    "topic": "合約條款差異摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "openintake",
+    "topic": "合約條款差異摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "moritz",
+    "topic": "合約條款差異摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "durate",
+    "topic": "診所預約改期分流",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "careforce",
+    "topic": "診所預約改期分流",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "altair-health",
+    "topic": "診所預約改期分流",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "dodo",
+    "topic": "診所預約改期分流",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "mdhub",
+    "topic": "診所預約改期分流",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "evergrove",
+    "topic": "診所預約改期分流",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "care-gp",
+    "topic": "診所預約改期分流",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "amera",
+    "topic": "保險文件缺件預檢",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "casey",
+    "topic": "保險文件缺件預檢",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "avelian-health",
+    "topic": "保險文件缺件預檢",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "florin",
+    "topic": "保險文件缺件預檢",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "acolite",
+    "topic": "保險文件缺件預檢",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "hedge",
+    "topic": "保險文件缺件預檢",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "basepilot",
+    "topic": "保險文件缺件預檢",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "harper",
+    "topic": "保險文件缺件預檢",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "valgo",
+    "topic": "保險文件缺件預檢",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "inventoryquant",
+    "topic": "保險文件缺件預檢",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "panta",
+    "topic": "保險文件缺件預檢",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "rote",
+    "topic": "保險文件缺件預檢",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "risklytics",
+    "topic": "保險文件缺件預檢",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "capy",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "freebuff",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "alex",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "compyle",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "sourcebot",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "opencrawl",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "nodus-compute",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "agent-relay",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "graphide",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "codestory",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "sweep",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "mentlio",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "prized",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "cubic",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "armature",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "relace",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "sensorsurf",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "double-coding-copilot",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "centauri-ai",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "blacksmith",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "nuanced",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "weave-3",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "woz",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "devfast",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "carrot-labs",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "tesser",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  },
+  {
+    "slug": "lucebox",
+    "topic": "程式碼審查摘要",
+    "kind": "keyword_match"
+  }
+]

@@ -7,7 +7,7 @@ from collections import Counter
 from opportunities import CONFIG, rank
 from research import DATA, ROOT, read, records, roster
 
-COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities"]
+COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph"]
 
 
 def directory():
@@ -53,6 +53,13 @@ def search(query):
 
 def run(a):
     cmd = a.command
+    if cmd == "graph":
+        key = a.args[0]
+        links = read(DATA / "relationships.json")
+        names = {r["topic"] for r in links if r["slug"] == key and "topic" in r}
+        return [dict(view=name, **r) for name in ("problems", "personas", "workflows", "solutions",
+                "competitors", "opportunities", "relationships") for r in read(DATA / (name + ".json"))
+                if r.get("slug") == key or r.get("topic") in names or r.get("topic") == key]
     if cmd == "status":
         return [read(DATA / "agent-index.json")]
     if cmd == "search":
@@ -75,7 +82,7 @@ def main():
     p.add_argument("--offset", type=int, default=0)
     p.add_argument("--fields", help="comma-separated keys")
     a = p.parse_args()
-    if len(a.args) != {"search": 1, "company": 1, "compare": 2}.get(a.command, 0):
+    if len(a.args) != {"graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
         p.error("wrong number of arguments")
     if not 1 <= a.limit <= 100 or a.offset < 0:
         p.error("limit must be 1..100 and offset nonnegative")

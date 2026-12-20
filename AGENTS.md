@@ -17,3 +17,5 @@ Refresh after edits with `python tools/opportunities.py --build reports`, then `
 ## Unified JSON interface
 
 Use `python tools/yc.py status`, `search "customer support"`, `company plyxl`, `compare plyxl operon`, `trends --year 2026` or `opportunities --market taiwan --solo` after the same script prefix. Use --fields slug,company --limit 5 --offset 0 for short company pages. Search covers named batches with supplements and partial Chinese annotations. Market and solo double respective weights. Compare returns aligned source records. Trends cover sampled classifications only.
+
+Use `python tools/yc.py graph atlia` or a topic title to join [hypotheses](data/problems.json), proposed personas, workflows, prototype ideas and [company edges](data/relationships.json). Keyword matches are candidate comparisons only. Model and buyer edges are inferences, unknown means insufficient evidence.

@@ -8,6 +8,9 @@ from research import DATA, ROOT, read, records, roster
 
 
 def outputs():
+    from graph import views
+    for name, rows in views().items():
+        yield DATA / (name + ".json"), json.dumps(rows, ensure_ascii=False, indent=2) + "\n"
     catalog = read(DATA / "catalog/index.json")
     reviewed = read(ROOT / "sources/yc/W27/manifest.json")
     rows = list(records())

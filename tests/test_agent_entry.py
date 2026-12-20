@@ -26,3 +26,8 @@ class Entry(unittest.TestCase):
         self.assertEqual(len(self.query("opportunities", "--solo", "--top", "1")["items"]), 1)
         for row in self.query("trends", "--year", "2026")["items"]:
             self.assertEqual(row["assessed"], sum(row["roles"].values()))
+
+    def test_graph(self):
+        rows = self.query("graph", "atlia")["items"]
+        self.assertTrue(any(r.get("hypothesis") for r in rows))
+        self.assertTrue(any("atlia" in r.get("unverified_candidates", []) for r in rows))

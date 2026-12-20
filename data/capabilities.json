@@ -101,7 +101,7 @@
       "OFFSET]",
       "[--fields",
       "FIELDS]",
-      "{status,search,company,compare,trends,opportunities}",
+      "{status,search,company,compare,trends,opportunities,graph}",
       "[args",
       "...]"
     ],
