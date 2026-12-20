@@ -1,0 +1,5662 @@
+{
+  "as_of": "2026-12-20",
+  "directory": "https://yc-oss.github.io/api/companies/all.json",
+  "method": "Limited review of public company pages, linked plans and selected indexed search results. YC-OSS provides domain discovery and secondary company tags. No inference from missing pages. Absent revenue_model means insufficient evidence. Customer present only for the 184 reassessments. All classifications are editorial inferences.",
+  "items": [
+    {
+      "slug": "freestyle-ai",
+      "pages": [
+        "https://freestyle.ai/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "crouton",
+      "pages": [
+        "https://usecrouton.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "hybrd",
+      "pages": [
+        "https://www.hybrd.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sphinx",
+      "pages": [
+        "https://sphinxhq.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "reticular",
+      "pages": [
+        "https://reticular.com",
+        "https://reticular.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "sales",
+      "pricing_source": "https://reticular.com/pricing",
+      "pricing_note": "檢測套件一次結帳，可分期",
+      "customer": "consumer",
+      "customer_note": "檢測套件一次結帳，可分期",
+      "customer_source": "https://reticular.com/pricing"
+    },
+    {
+      "slug": "abundant",
+      "pages": [
+        "https://www.abundant.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "gait",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "cekura-ai",
+      "pages": [
+        "https://www.cekura.ai/",
+        "https://www.cekura.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://www.cekura.ai/pricing",
+      "pricing_note": "語音測試按分鐘"
+    },
+    {
+      "slug": "durate",
+      "pages": [
+        "https://www.durate.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "afternoon-co",
+      "pages": [
+        "https://www.afternoon.co/",
+        "https://www.afternoon.co/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.afternoon.co/pricing",
+      "pricing_note": "按企業規模列月費"
+    },
+    {
+      "slug": "fixa",
+      "pages": [
+        "https://fixa.dev/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "smooth",
+      "pages": [
+        "https://www.smooth.sh/",
+        "https://www.smooth.sh/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://www.smooth.sh/pricing",
+      "pricing_note": "月費搭配瀏覽步數價格",
+      "customer": "business",
+      "customer_note": "企業及成長方案",
+      "customer_source": "https://www.smooth.sh/pricing"
+    },
+    {
+      "slug": "capy",
+      "pages": [
+        "https://capy.ai",
+        "https://capy.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://capy.ai/pricing",
+      "pricing_note": "首週後月費"
+    },
+    {
+      "slug": "sunset",
+      "pages": [
+        "https://www.hellosunset.com/",
+        "https://www.hellosunset.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://www.hellosunset.com/pricing",
+      "pricing_note": "家庭按遺產收費，專業版另有月費",
+      "customer": "mixed",
+      "customer_note": "家庭按遺產收費，專業版另有月費",
+      "customer_source": "https://www.hellosunset.com/pricing"
+    },
+    {
+      "slug": "relvy-ai",
+      "pages": [
+        "https://www.relvy.ai"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "索引標籤 B2B，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "careforce",
+      "pages": [
+        "https://careforce.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "archilabs",
+      "pages": [
+        "https://archilabs.ai",
+        "https://archilabs.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://archilabs.ai/pricing",
+      "pricing_note": "桌面版月費含點數"
+    },
+    {
+      "slug": "humanlayer",
+      "pages": [
+        "https://www.humanlayer.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.humanlayer.com/",
+      "pricing_note": "團隊版按席月費",
+      "customer": "business",
+      "customer_note": "團隊版按席月費",
+      "customer_source": "https://www.humanlayer.com/"
+    },
+    {
+      "slug": "apolink",
+      "pages": [
+        "https://apolink.space"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "freebuff",
+      "pages": [
+        "https://freebuff.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "beglaubigtde",
+      "pages": [
+        "https://beglaubigt.de/en-us"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "metreecs",
+      "pages": [
+        "https://www.metreecs.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sandra-ai",
+      "pages": [
+        "https://www.sandra-ai.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "vortexify",
+      "pages": [
+        "https://www.vortexify.ai",
+        "https://www.vortexify.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.vortexify.ai/pricing",
+      "pricing_note": "工作區月費"
+    },
+    {
+      "slug": "vaya",
+      "pages": [
+        "https://flyvaya.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "candle",
+      "pages": [
+        "https://www.trycandle.app/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "tiny",
+      "pages": [
+        "https://andtiny.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "archil",
+      "pages": [
+        "https://archil.com",
+        "https://archil.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://archil.com/pricing",
+      "pricing_note": "各方案月最低費"
+    },
+    {
+      "slug": "endstack",
+      "pages": [
+        "https://www.endstack.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "innate",
+      "pages": [
+        "https://www.innate.bot/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "riveter",
+      "pages": [
+        "https://www.riveterhq.com/",
+        "https://www.riveterhq.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://www.riveterhq.com/pricing",
+      "pricing_note": "團隊按動作購買點數",
+      "customer": "business",
+      "customer_note": "團隊按動作購買點數",
+      "customer_source": "https://www.riveterhq.com/pricing"
+    },
+    {
+      "slug": "diffusion-studio",
+      "pages": [
+        "https://diffusion.studio/",
+        "https://diffusion.studio/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://diffusion.studio/pricing",
+      "pricing_note": "剪輯方案含每月點數",
+      "customer": "mixed",
+      "customer_note": "個人創作與團隊協作",
+      "customer_source": "https://diffusion.studio/"
+    },
+    {
+      "slug": "moonset-health",
+      "pages": [
+        "https://www.moonsethealth.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "alex",
+      "pages": [
+        "https://www.alexcodes.app/",
+        "https://www.alexcodes.app/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://www.alexcodes.app/pricing",
+      "pricing_note": "個人與團隊月費，可加購點數",
+      "customer": "mixed",
+      "customer_note": "個人與團隊月費，可加購點數",
+      "customer_source": "https://www.alexcodes.app/pricing"
+    },
+    {
+      "slug": "mixy",
+      "pages": [
+        "https://usemixy.com"
+      ],
+      "status": "limited_review",
+      "customer": "consumer",
+      "customer_note": "索引標籤 Consumer，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "absurd",
+      "pages": [
+        "https://absurd.com",
+        "https://absurd.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://absurd.com/pricing",
+      "pricing_note": "個人月繳方案"
+    },
+    {
+      "slug": "compyle",
+      "pages": [
+        "https://www.compyleenvironmental.com/",
+        "https://www.compyleenvironmental.com/pricing"
+      ],
+      "status": "identity_conflict",
+      "customer": "unknown"
+    },
+    {
+      "slug": "uplane",
+      "pages": [
+        "https://uplane.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "answerthis",
+      "pages": [
+        "https://answerthis.io/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://answerthis.io/our-pricing",
+      "pricing_note": "公開月繳研究方案",
+      "customer": "mixed",
+      "customer_note": "研究者方案與機構採購",
+      "customer_source": "https://answerthis.io/"
+    },
+    {
+      "slug": "goldbridge",
+      "pages": [
+        "https://www.trygoldbridge.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sorce",
+      "pages": [
+        "https://www.sorce.jobs/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "rovr",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "alder",
+      "pages": [
+        "https://meetalder.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "denki",
+      "pages": [
+        "https://denki.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "exonic",
+      "pages": [
+        "https://www.exonic.ai/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "layers",
+      "pages": [
+        "https://www.layers.bio/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "caddy",
+      "pages": [
+        "https://caddy.app/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "clerked",
+      "pages": [
+        "https://clerked.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "openroll",
+      "pages": [
+        "https://www.openroll.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "nessie",
+      "pages": [
+        "https://nessielabs.com/",
+        "https://nessielabs.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://nessielabs.com/pricing",
+      "pricing_note": "按年結算月費",
+      "customer": "business",
+      "customer_note": "索引標籤 Enterprise Software，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "selfin",
+      "pages": [
+        "https://selfin.app"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "amera",
+      "pages": [
+        "https://www.amerahealthsolutions.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "specific-labs",
+      "pages": [
+        "https://withspecific.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "helonic",
+      "pages": [
+        "https://helonic.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sourcebot",
+      "pages": [
+        "https://www.sourcebot.dev/",
+        "https://www.sourcebot.dev/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.sourcebot.dev/pricing",
+      "pricing_note": "按使用者月費"
+    },
+    {
+      "slug": "brickanta",
+      "pages": [
+        "https://www.brickanta.com",
+        "https://www.brickanta.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.brickanta.com/pricing",
+      "pricing_note": "每人月費"
+    },
+    {
+      "slug": "brickwise",
+      "pages": [
+        "https://www.brickwiseai.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "minro",
+      "pages": [
+        "https://minro.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sava-trust-company",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "casey",
+      "pages": [
+        "https://caseyinsure.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "aleph-lab",
+      "pages": [
+        "https://alephlab.ai/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://alephlab.ai/onboarding/trial",
+      "pricing_note": "家長試用後月費",
+      "customer": "consumer",
+      "customer_note": "家長試用後月費",
+      "customer_source": "https://alephlab.ai/onboarding/trial"
+    },
+    {
+      "slug": "dome",
+      "pages": [
+        "https://domeapi.io"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "zalos",
+      "pages": [
+        "https://www.zalos.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "lightberry",
+      "pages": [
+        "https://lightberry.com"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "與機器人製造商合作",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "lakonia",
+      "pages": [],
+      "status": "no_site"
+    },
+    {
+      "slug": "crunched",
+      "pages": [
+        "https://www.usecrunched.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "scoop",
+      "pages": [
+        "https://scooplabs.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "mayflower",
+      "pages": [
+        "https://mayflowervisa.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "antimattr",
+      "pages": [
+        "https://www.antimattr.one/project-mnemosyne"
+      ],
+      "status": "limited_review",
+      "customer": "consumer",
+      "customer_note": "索引標籤 Consumer，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "axiomat",
+      "pages": [
+        "https://www.axiomat.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "opencrawl",
+      "pages": [
+        "https://getopencrawl.com"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://getopencrawl.com",
+      "pricing_note": "團隊按月配額",
+      "customer": "business",
+      "customer_note": "團隊按月配額",
+      "customer_source": "https://getopencrawl.com"
+    },
+    {
+      "slug": "routant",
+      "pages": [
+        "https://routant.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "rystic",
+      "pages": [
+        "https://www.rystic.ai/",
+        "https://www.rystic.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.rystic.ai/pricing",
+      "pricing_note": "按席月費"
+    },
+    {
+      "slug": "tilo",
+      "pages": [
+        "https://tilo.so"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "composal",
+      "pages": [
+        "https://composal.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "confetti",
+      "pages": [
+        "https://confetti.build",
+        "https://confetti.build/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://confetti.build/pricing",
+      "pricing_note": "月費點數",
+      "customer": "business",
+      "customer_note": "提供企業級方案，個人付費未確認",
+      "customer_source": "https://confetti.build/pricing"
+    },
+    {
+      "slug": "databuddy",
+      "pages": [
+        "https://www.databuddy.cc",
+        "https://www.databuddy.cc/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://www.databuddy.cc/pricing",
+      "pricing_note": "月費加超額事件費",
+      "customer": "business",
+      "customer_note": "索引標籤 B2B，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "faraday",
+      "pages": [
+        "https://faradaycompute.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "halmos-labs",
+      "pages": [
+        "https://halmoslabs.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "reason",
+      "pages": [
+        "https://reason.bot",
+        "https://reason.bot/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://reason.bot/pricing",
+      "pricing_note": "月費配點數",
+      "customer": "business",
+      "customer_note": "索引標籤 Enterprise Software，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "sona8",
+      "pages": [
+        "https://sona8.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sutrix",
+      "pages": [
+        "https://www.sutrix.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "verno",
+      "pages": [
+        "https://www.verno-ai.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "vexo",
+      "pages": [
+        "https://www.vexoai.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "sales",
+      "pricing_source": "https://www.vexoai.com/",
+      "pricing_note": "手環單件預購價"
+    },
+    {
+      "slug": "volaren",
+      "pages": [
+        "https://volaren.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "adalat-ai",
+      "pages": [
+        "https://www.adalat.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "aikido-technologies",
+      "pages": [
+        "https://www.aikidotechnologies.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "anywhere",
+      "pages": [
+        "https://anywhere.fenn.chat"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "aviern",
+      "pages": [
+        "https://www.aviern.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "avout",
+      "pages": [
+        "https://avoutcapital.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "axonnic",
+      "pages": [
+        "https://www.axonnic.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "evident-machines",
+      "pages": [
+        "https://evidentmachines.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "lyon",
+      "pages": [
+        "https://lyon.so"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "metalcraft",
+      "pages": [
+        "https://metalcraft.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "nodus-compute",
+      "pages": [
+        "https://www.nodus-compute.ai/",
+        "https://www.nodus-compute.ai/pricing/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://www.nodus-compute.ai/pricing/",
+      "pricing_note": "運算按小時計價"
+    },
+    {
+      "slug": "outworld-labs",
+      "pages": [
+        "https://outworldlabs.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "resin-technologies",
+      "pages": [
+        "https://resintechnologies.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "runtime-si",
+      "pages": [
+        "https://runtime.si/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "shepherd-robotics",
+      "pages": [
+        "https://shepherdrobotics.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "stasis",
+      "pages": [
+        "https://www.wearstasis.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://www.wearstasis.com/terms",
+      "pricing_note": "眼鏡購買加選購月費",
+      "customer": "consumer",
+      "customer_note": "眼鏡購買加選購月費",
+      "customer_source": "https://www.wearstasis.com/terms"
+    },
+    {
+      "slug": "telamont",
+      "pages": [
+        "https://www.telamont.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "the-agentic-data-co",
+      "pages": [
+        "https://theagenticdatacompany.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "agent-relay",
+      "pages": [
+        "https://agentrelay.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ample-computer",
+      "pages": [
+        "https://ample.computer/",
+        "https://ample.computer/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://ample.computer/pricing",
+      "pricing_note": "公司與團隊月費",
+      "customer": "business",
+      "customer_note": "公司與團隊月費",
+      "customer_source": "https://ample.computer/pricing"
+    },
+    {
+      "slug": "graphide",
+      "pages": [
+        "https://graphide.com",
+        "https://graphide.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://graphide.com/pricing",
+      "pricing_note": "按運算分鐘或固定月費"
+    },
+    {
+      "slug": "letter-dev",
+      "pages": [
+        "https://letter.dev",
+        "https://letter.dev/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://letter.dev",
+      "pricing_note": "團隊按人按年結算",
+      "customer": "business",
+      "customer_note": "團隊按人按年結算",
+      "customer_source": "https://letter.dev"
+    },
+    {
+      "slug": "papaya",
+      "pages": [
+        "https://papaya.fyi/",
+        "https://papaya.fyi/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://papaya.fyi/pricing",
+      "pricing_note": "企業月費"
+    },
+    {
+      "slug": "plek-ai",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "versine",
+      "pages": [
+        "https://versine.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "altair-health",
+      "pages": [
+        "https://altair-health.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "ascenix",
+      "pages": [
+        "https://www.ascenix.co/"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "養老院營運軟體",
+      "customer_source": "https://www.ascenix.co/"
+    },
+    {
+      "slug": "championeffect",
+      "pages": [
+        "https://championeffect.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "elimentary",
+      "pages": [
+        "https://www.elimentary.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "frontrunner",
+      "pages": [
+        "https://usefr.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "habu",
+      "pages": [
+        "https://www.buildhabu.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "nxtcure-labs",
+      "pages": [
+        "https://nxtcure.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "primordiant",
+      "pages": [
+        "https://www.primordiant.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "quivly-ai",
+      "pages": [
+        "https://www.quivly.ai/",
+        "https://www.quivly.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.quivly.ai/pricing",
+      "pricing_note": "代理團隊按月收費"
+    },
+    {
+      "slug": "sentient-os",
+      "pages": [
+        "https://sentient-os.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "trepo",
+      "pages": [
+        "https://hellotrepo.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://hellotrepo.com/",
+      "pricing_note": "會員按月續訂"
+    },
+    {
+      "slug": "vouchwealth",
+      "pages": [
+        "https://www.vouchwealth.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "voyager",
+      "pages": [
+        "https://voyager.so",
+        "https://voyager.so/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://voyager.so/pricing",
+      "pricing_note": "月費",
+      "customer": "mixed",
+      "customer_note": "個人、團隊與企業方案",
+      "customer_source": "https://voyager.so/pricing"
+    },
+    {
+      "slug": "bayworks",
+      "pages": [
+        "https://bayworks.app"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "canos",
+      "pages": [
+        "https://www.canos.ai"
+      ],
+      "status": "limited_review",
+      "revenue_model": "sales",
+      "pricing_source": "https://www.canos.ai",
+      "pricing_note": "飼主購買檢測套件",
+      "customer": "consumer",
+      "customer_note": "飼主購買檢測套件",
+      "customer_source": "https://www.canos.ai"
+    },
+    {
+      "slug": "dreamscale-labs",
+      "pages": [
+        "https://www.dreamscalelabs.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://www.dreamscalelabs.com/",
+      "pricing_note": "訓練按GPU小時"
+    },
+    {
+      "slug": "epsilab-com",
+      "pages": [
+        "https://epsilab.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "kairox-systems",
+      "pages": [
+        "https://www.kairoxsys.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "nines",
+      "pages": [
+        "https://ninesrobotics.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "nitroduck",
+      "pages": [
+        "https://nitroduck.tech/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "odin-robotics",
+      "pages": [
+        "https://odin-robotics.com"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://odin-robotics.com",
+      "pricing_note": "導入費加每台機器人月費"
+    },
+    {
+      "slug": "oro-ai",
+      "pages": [
+        "https://oroagents.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ratlog",
+      "pages": [
+        "https://ratlog.space/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "spine",
+      "pages": [
+        "https://www.joinspine.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "taanai",
+      "pages": [
+        "https://taan.ai/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://taan.ai/",
+      "pricing_note": "團隊音樂月費",
+      "customer": "business",
+      "customer_note": "創意團隊",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "trylatent",
+      "pages": [
+        "https://runlatent.ai/",
+        "https://runlatent.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://runlatent.ai/pricing",
+      "pricing_note": "按月提供評分配額"
+    },
+    {
+      "slug": "uxduck",
+      "pages": [
+        "https://uxduck.com",
+        "https://uxduck.com/pricing"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "raven",
+      "pages": [
+        "https://startraven.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "landeed",
+      "pages": [
+        "https://www.landeed.com/"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "企業全國部署",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "argovox",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "entvin",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "overwatch",
+      "pages": [
+        "https://www.overwatchdata.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "clearline",
+      "pages": [
+        "https://www.useclearline.com/",
+        "https://www.useclearline.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "other",
+      "pricing_source": "https://www.useclearline.com/pricing",
+      "pricing_note": "按據點報價另有設定費，週期未明"
+    },
+    {
+      "slug": "sanifu",
+      "pages": [
+        "https://sanifu.ai"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "索引標籤 B2B，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "pulppo",
+      "pages": [
+        "https://pulppo.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "penguin-ai",
+      "pages": [
+        "https://penguinai.app"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "bridgecard",
+      "pages": [
+        "https://bridgecard.cards"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "coris",
+      "pages": [
+        "https://www.coris.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "silkchart",
+      "pages": [
+        "https://www.silkchart.com",
+        "https://www.silkchart.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.silkchart.com/pricing",
+      "pricing_note": "按年結算"
+    },
+    {
+      "slug": "typewise",
+      "pages": [
+        "https://www.typewise.app/",
+        "https://www.typewise.app/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.typewise.app/pricing",
+      "pricing_note": "月費或年費"
+    },
+    {
+      "slug": "elessar",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "unknown"
+    },
+    {
+      "slug": "cashboard",
+      "pages": [
+        "https://cashboard.co/",
+        "https://cashboard.co/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://cashboard.co/pricing",
+      "pricing_note": "公司月費加席次月費"
+    },
+    {
+      "slug": "maya-labs",
+      "pages": [
+        "https://mayalabs.io"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "索引標籤 B2B，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "makeasite",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "consumer",
+      "customer_note": "索引標籤 Consumer，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "voltic",
+      "pages": [
+        "https://www.volticshipping.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "craze",
+      "pages": [
+        "https://www.craze.ai/",
+        "https://www.craze.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.craze.ai/pricing",
+      "pricing_note": "創作月費附點數",
+      "customer": "unknown"
+    },
+    {
+      "slug": "terraferma",
+      "pages": [
+        "https://www.terraferma.ai"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "manatee",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "cambio-2",
+      "pages": [
+        "https://www.cambio.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "oneleet",
+      "pages": [
+        "https://www.oneleet.com/",
+        "https://www.oneleet.com/pricing"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "foodcourt",
+      "pages": [
+        "https://www.getfoodcourt.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "anchor",
+      "pages": [
+        "https://getanchor.co/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "kemnet",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "business",
+      "customer_note": "索引標籤 B2B，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "alma",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "krave-mart",
+      "pages": [
+        "https://www.kravemart.com"
+      ],
+      "status": "limited_review",
+      "revenue_model": "sales",
+      "pricing_source": "https://www.kravemart.com",
+      "pricing_note": "雜貨購物車結帳"
+    },
+    {
+      "slug": "biggerpicture",
+      "pages": [
+        "https://biggerpicture.co"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "signatur-biosciences",
+      "pages": [
+        "https://www.signatur.bio/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "magic-2",
+      "pages": [
+        "https://www.joinmagic.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ping",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "paragon-ai",
+      "pages": [
+        "https://sales.paragon.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ballerine",
+      "pages": [
+        "https://ballerine.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "harnessrouter",
+      "pages": [
+        "https://harnessrouter.ai/",
+        "https://harnessrouter.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://harnessrouter.ai/pricing",
+      "pricing_note": "月費級距"
+    },
+    {
+      "slug": "syntheticfi",
+      "pages": [
+        "https://www.syntheticfi.com/"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "財務顧問通路",
+      "customer_source": "https://www.syntheticfi.com/"
+    },
+    {
+      "slug": "baserun",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "business",
+      "customer_note": "索引標籤 B2B，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "apoxy",
+      "pages": [
+        "https://apoxy.dev",
+        "https://apoxy.dev/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://apoxy.dev/pricing",
+      "pricing_note": "月費加超額用量"
+    },
+    {
+      "slug": "twenty",
+      "pages": [
+        "https://twenty.com",
+        "https://twenty.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://twenty.com/pricing",
+      "pricing_note": "按人月費"
+    },
+    {
+      "slug": "fragment",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "watto-ai",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "unknown"
+    },
+    {
+      "slug": "cargo",
+      "pages": [
+        "https://www.getcargo.ai/",
+        "https://www.getcargo.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://www.getcargo.ai/pricing",
+      "pricing_note": "按用量"
+    },
+    {
+      "slug": "empirical-health",
+      "pages": [
+        "https://www.empirical.health/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "services",
+      "pricing_source": "https://www.empirical.health/",
+      "pricing_note": "消費者單次檢測費",
+      "customer": "consumer",
+      "customer_note": "消費者單次檢測費",
+      "customer_source": "https://www.empirical.health/"
+    },
+    {
+      "slug": "glade",
+      "pages": [
+        "https://www.gladekit.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.gladekit.com/",
+      "pricing_note": "個人遊戲開發者及團隊月費",
+      "customer": "mixed",
+      "customer_note": "個人遊戲開發者及團隊月費",
+      "customer_source": "https://www.gladekit.com/"
+    },
+    {
+      "slug": "catamaran",
+      "pages": [
+        "https://www.catxre.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "healthtech-1",
+      "pages": [
+        "https://www.healthtech1.uk/bookable",
+        "https://www.healthtech1.uk/pricing"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "codestory",
+      "pages": [
+        "https://aide.dev"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "line-build",
+      "pages": [
+        "https://www.line.build/",
+        "https://www.line.build/pricing"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "deasy-labs",
+      "pages": [
+        "https://www.deasylabs.com/"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "企業資料治理",
+      "customer_source": "https://www.deasylabs.com/"
+    },
+    {
+      "slug": "sizeless",
+      "pages": [
+        "https://sizeless.co/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "flint-2",
+      "pages": [
+        "https://flintk12.com/",
+        "https://flintk12.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://flintk12.com/pricing",
+      "pricing_note": "依人數月繳或年繳"
+    },
+    {
+      "slug": "sweep",
+      "pages": [],
+      "status": "search_only",
+      "revenue_model": "mixed",
+      "pricing_source": "https://sweep.dev/pricing",
+      "pricing_note": "月費搭配額外點數",
+      "customer": "unknown"
+    },
+    {
+      "slug": "foundation-2",
+      "pages": [
+        "https://buildwithfoundation.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "zelos-cloud",
+      "pages": [
+        "https://zeloscloud.io"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "automorphic",
+      "pages": [
+        "https://automorphic.ai/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "spine-ai",
+      "pages": [
+        "https://www.getspine.ai",
+        "https://www.getspine.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.getspine.ai/pricing",
+      "pricing_note": "入門版年繳或月繳",
+      "customer": "business",
+      "customer_note": "組織有獨立報價選項",
+      "customer_source": "https://www.getspine.ai/pricing"
+    },
+    {
+      "slug": "capi-money",
+      "pages": [
+        "https://capimoney.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "arcimus",
+      "pages": [
+        "https://www.arcimus.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "clearest-health",
+      "pages": [
+        "https://clearesthealth.com/",
+        "https://clearesthealth.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "transaction",
+      "pricing_source": "https://clearesthealth.com/pricing",
+      "pricing_note": "按追回金額比例計費"
+    },
+    {
+      "slug": "trainy",
+      "pages": [
+        "https://www.trainy.ai",
+        "https://www.trainy.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://www.trainy.ai/pricing",
+      "pricing_note": "按席月費，另有平台加節點費"
+    },
+    {
+      "slug": "solve-intelligence",
+      "pages": [
+        "https://www.solveintelligence.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "atla",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "unhaze",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "proprise",
+      "pages": [
+        "https://www.proprise.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "proof-of-human",
+      "pages": [
+        "https://poh.org"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "bretton-ai",
+      "pages": [
+        "https://www.bretton.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "tempo-2",
+      "pages": [
+        "https://www.tempo.new"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "索引標籤 B2B，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "serra",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "augment-inc",
+      "pages": [
+        "https://augmentinc.co"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "baseline-ai",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "pathpilot",
+      "pages": [
+        "https://www.getpathpilot.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ember-robotics",
+      "pages": [
+        "https://www.emberrobotics.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "dodo",
+      "pages": [
+        "https://dodo.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ares-industries",
+      "pages": [
+        "https://www.aresindustries.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "polymet",
+      "pages": [],
+      "status": "search_only",
+      "revenue_model": "subscription",
+      "pricing_source": "https://polymet.ai/for/startups",
+      "pricing_note": "新創方案月費",
+      "customer": "business",
+      "customer_note": "新創方案月費",
+      "customer_source": "https://polymet.ai/for/startups"
+    },
+    {
+      "slug": "mdhub",
+      "pages": [
+        "https://www.mdhub.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "mica-ai",
+      "pages": [
+        "https://www.usemica.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "draft-the-record",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "pipeshift",
+      "pages": [
+        "https://pipeshift.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "zoa-research",
+      "pages": [
+        "https://zoaresearch.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "conductor-quantum",
+      "pages": [
+        "https://www.conductorquantum.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "silurian",
+      "pages": [
+        "https://silurian.ai/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "comfy-deploy",
+      "pages": [
+        "https://www.comfydeploy.com/"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "團隊雲端部署",
+      "customer_source": "https://www.comfydeploy.com/"
+    },
+    {
+      "slug": "ontra-mobility",
+      "pages": [
+        "https://www.ontramobility.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "hexclave",
+      "pages": [
+        "https://www.hexclave.com/",
+        "https://www.hexclave.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.hexclave.com/pricing",
+      "pricing_note": "新創月費方案"
+    },
+    {
+      "slug": "outerport",
+      "pages": [
+        "https://www.outerport.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "coval",
+      "pages": [
+        "https://www.coval.ai/",
+        "https://www.coval.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.coval.ai/pricing",
+      "pricing_note": "模擬測試月費"
+    },
+    {
+      "slug": "unbound",
+      "pages": [
+        "https://www.getunbound.ai/",
+        "https://www.getunbound.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.getunbound.ai/pricing",
+      "pricing_note": "按席月費",
+      "customer": "business",
+      "customer_note": "企業授權及按席定價",
+      "customer_source": "https://www.getunbound.ai/pricing"
+    },
+    {
+      "slug": "pinnacle",
+      "pages": [
+        "https://pinnacle.sh/",
+        "https://pinnacle.sh/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://pinnacle.sh/pricing",
+      "pricing_note": "按訊息"
+    },
+    {
+      "slug": "finosu",
+      "pages": [
+        "https://www.finosu.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "autarc",
+      "pages": [
+        "https://www.autarc.energy/global",
+        "https://www.autarc.energy/global/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://www.autarc.energy/global/pricing",
+      "pricing_note": "月費加點數儲值"
+    },
+    {
+      "slug": "proxis",
+      "pages": [
+        "https://www.proxis.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "blaze-2",
+      "pages": [
+        "https://blaze.money",
+        "https://blaze.money/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://blaze.money/pricing",
+      "pricing_note": "企業月費或年費"
+    },
+    {
+      "slug": "cartage",
+      "pages": [
+        "https://cartage.ai"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://cartage.ai",
+      "pricing_note": "依貨量訂定固定月費"
+    },
+    {
+      "slug": "sagecare",
+      "pages": [
+        "https://www.sagecare.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "cheers",
+      "pages": [
+        "https://www.cheers.tech",
+        "https://www.cheers.tech/plans"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.cheers.tech/plans",
+      "pricing_note": "品牌按月收費",
+      "customer": "business",
+      "customer_note": "品牌按月收費",
+      "customer_source": "https://www.cheers.tech/plans"
+    },
+    {
+      "slug": "vera-health",
+      "pages": [
+        "https://www.verahealth.ai/home"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "haystackeditor",
+      "pages": [
+        "https://haystack.sh/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "propaya",
+      "pages": [
+        "https://www.propaya.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "synnax",
+      "pages": [
+        "https://www.synnaxlabs.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "runlocal-ai",
+      "pages": [
+        "https://www.runlocal.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "remade",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "consumer",
+      "customer_note": "索引標籤 Consumer，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "channel3",
+      "pages": [
+        "https://channel3.ai/",
+        "https://channel3.ai/docs/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://channel3.ai/docs/pricing",
+      "pricing_note": "超過免費額度按點"
+    },
+    {
+      "slug": "interfere",
+      "pages": [
+        "https://interfere.com",
+        "https://interfere.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://interfere.com/pricing",
+      "pricing_note": "團隊月費"
+    },
+    {
+      "slug": "doe",
+      "pages": [
+        "https://doe.so/"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "團隊營運",
+      "customer_source": "https://doe.so/"
+    },
+    {
+      "slug": "astor",
+      "pages": [
+        "https://www.astor.app/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.astor.app/",
+      "pricing_note": "按月或年繳"
+    },
+    {
+      "slug": "clodo",
+      "pages": [
+        "https://clodo.ai"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://clodo.ai/demo",
+      "pricing_note": "企業月繳或年繳，另有按量API",
+      "secondary": "https://docs.clodo.ai/guides/credits-and-pricing"
+    },
+    {
+      "slug": "agentmail",
+      "pages": [
+        "https://www.agentmail.to/",
+        "https://www.agentmail.to/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.agentmail.to/pricing",
+      "pricing_note": "開發者月費"
+    },
+    {
+      "slug": "contextfort",
+      "pages": [
+        "https://contextfort.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "stormy",
+      "pages": [
+        "https://stormy.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "cocreate",
+      "pages": [
+        "https://www.cocreate.so/"
+      ],
+      "status": "limited_review",
+      "customer": "consumer",
+      "customer_note": "索引標籤 Consumer，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "riverbank",
+      "pages": [
+        "https://www.riverbank.sh/"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "索引標籤 Enterprise Software，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "pally",
+      "pages": [
+        "https://pally.com",
+        "https://pally.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://pally.com/pricing",
+      "pricing_note": "邀請制月費或年費"
+    },
+    {
+      "slug": "dedalus-labs",
+      "pages": [
+        "https://www.dedaluslabs.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "pleom",
+      "pages": [
+        "https://pleom.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sotto",
+      "pages": [
+        "https://sottoring.com"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://sottoring.com",
+      "pricing_note": "硬體進階功能月費"
+    },
+    {
+      "slug": "modelence",
+      "pages": [
+        "https://modelence.com",
+        "https://modelence.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://modelence.com/pricing",
+      "pricing_note": "月費加超量費"
+    },
+    {
+      "slug": "nuntius",
+      "pages": [
+        "https://www.nuntius.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "tesora",
+      "pages": [
+        "https://tesora.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "trace-so",
+      "pages": [
+        "https://www.trace.so/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "topological",
+      "pages": [
+        "https://www.topological.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ambral",
+      "pages": [
+        "https://measuredintelligence.ai/",
+        "https://measuredintelligence.ai/pricing"
+      ],
+      "status": "identity_conflict"
+    },
+    {
+      "slug": "novaflow",
+      "pages": [
+        "https://www.novaflow.ai",
+        "https://www.novaflow.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.novaflow.ai/pricing",
+      "pricing_note": "進階工作量月費"
+    },
+    {
+      "slug": "pingo",
+      "pages": [
+        "https://pingo.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "acrely",
+      "pages": [
+        "https://www.lupitor.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "avelian-health",
+      "pages": [
+        "https://avelianhealth.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "outrove",
+      "pages": [
+        "https://www.asksapien.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "costream",
+      "pages": [
+        "https://www.costream.ai"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "nautilus",
+      "pages": [
+        "https://www.nautilus.co/",
+        "https://www.nautilus.co/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.nautilus.co/pricing",
+      "pricing_note": "按據點月費"
+    },
+    {
+      "slug": "datafruit",
+      "pages": [
+        "https://www.datafruit.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "kernel",
+      "pages": [
+        "https://www.kernel.sh",
+        "https://www.kernel.sh/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://www.kernel.sh/pricing",
+      "pricing_note": "月費另計用量",
+      "customer": "business",
+      "customer_note": "企業服務及公司客戶案例",
+      "customer_source": "https://www.kernel.sh"
+    },
+    {
+      "slug": "minimal-ai",
+      "pages": [
+        "https://gominimal.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "realroots",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "f4-industries",
+      "pages": [
+        "https://f4.dev/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "albacore-inc",
+      "pages": [
+        "https://www.albacore.inc"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "shor",
+      "pages": [
+        "https://shorpay.com"
+      ],
+      "status": "limited_review",
+      "revenue_model": "transaction",
+      "pricing_source": "https://shorpay.com",
+      "pricing_note": "外匯換匯價差比例"
+    },
+    {
+      "slug": "erinys",
+      "pages": [
+        "https://erinys.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "derya",
+      "pages": [
+        "https://www.derya.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "screenpipe",
+      "pages": [
+        "https://screenpipe.com"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://screenpipe.com/onboarding",
+      "pricing_note": "個人與企業月費"
+    },
+    {
+      "slug": "shiraz-ai",
+      "pages": [
+        "https://shiraz.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "parasma",
+      "pages": [
+        "https://parasma.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "magma",
+      "pages": [
+        "https://magmahq.ai"
+      ],
+      "status": "limited_review",
+      "revenue_model": "licensing",
+      "pricing_source": "https://magmahq.ai",
+      "pricing_note": "資料授權分潤"
+    },
+    {
+      "slug": "prescience-inc",
+      "pages": [
+        "https://www.getprescience.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "olam-labs",
+      "pages": [
+        "https://olamlabs.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "evergrove",
+      "pages": [
+        "https://www.evergrovelabs.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "peer",
+      "pages": [
+        "https://peerfreight.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "wondertx",
+      "pages": [
+        "https://wondertx.ai/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "riften",
+      "pages": [
+        "https://riften.ai"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "osmaura",
+      "pages": [
+        "https://osmaura.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "atlia",
+      "pages": [
+        "https://www.atlia.com"
+      ],
+      "status": "limited_review",
+      "revenue_model": "transaction",
+      "pricing_source": "https://www.atlia.com",
+      "pricing_note": "代管按比例抽成"
+    },
+    {
+      "slug": "neuromorphic",
+      "pages": [
+        "https://www.neuromorphic.vision/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "duet-machines",
+      "pages": [
+        "https://duetmachines.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "florin",
+      "pages": [
+        "https://florin.inc"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "小企業商用車保險",
+      "customer_source": "https://florin.inc"
+    },
+    {
+      "slug": "os3",
+      "pages": [
+        "https://os3robotics.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://os3robotics.com/",
+      "pricing_note": "機器人單次購買或月租",
+      "customer": "business",
+      "customer_note": "索引標籤 B2B，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "rapidfolio",
+      "pages": [
+        "https://rapidfolio.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "lamb-labs",
+      "pages": [
+        "https://lamb-labs.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ethos-space-resources",
+      "pages": [
+        "https://ethos-space.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "skymerse",
+      "pages": [
+        "https://www.skymerse.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "atlas-discovery",
+      "pages": [
+        "https://atlasdiscovery.bio"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "hop-aero",
+      "pages": [
+        "https://hopaero.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "audun",
+      "pages": [
+        "https://audun.co"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "shielded",
+      "pages": [
+        "https://www.shielded.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "isengard-industries-inc",
+      "pages": [
+        "https://isengardindustries.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "levocred-ai",
+      "pages": [
+        "https://www.levocred.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "joinmarble",
+      "pages": [
+        "https://joinmarble.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "synapse-semiconductor",
+      "pages": [
+        "https://www.synapsesemi.org/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "tovenai",
+      "pages": [
+        "https://toven.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "codag",
+      "pages": [
+        "https://codag.ai/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://codag.ai/",
+      "pricing_note": "按點數"
+    },
+    {
+      "slug": "hilstart",
+      "pages": [
+        "https://www.hilstart.io/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "axelrod",
+      "pages": [
+        "https://axelrodlabs.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "alloovium",
+      "pages": [
+        "https://alloovium.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ultrasonium",
+      "pages": [
+        "https://ultrasonium.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "orikata-bio-pbc",
+      "pages": [
+        "https://orikata.ai"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "索引標籤 Enterprise Software，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "radley",
+      "pages": [
+        "https://radley.health/"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "醫院與影像中心",
+      "customer_source": "https://radley.health/"
+    },
+    {
+      "slug": "pango",
+      "pages": [
+        "https://pango.ai/",
+        "https://pango.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://pango.ai/resources/pango-pricing-explained",
+      "pricing_note": "按訂單量定價"
+    },
+    {
+      "slug": "mentlio",
+      "pages": [
+        "https://www.mentlio.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "callbook-ai",
+      "pages": [
+        "https://www.callbook.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "assemble",
+      "pages": [
+        "https://www.assemble.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "openvector",
+      "pages": [
+        "https://openvector.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "zomma",
+      "pages": [
+        "https://zommalabs.com",
+        "https://zommalabs.com/pricing"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "standard-machines",
+      "pages": [
+        "https://standardmachines.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "coarena",
+      "pages": [
+        "https://coarena.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ronanrx-inc",
+      "pages": [
+        "https://ronanrx.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://ronanrx.com/",
+      "pricing_note": "處方方案每月列價",
+      "customer": "consumer",
+      "customer_note": "處方方案每月列價",
+      "customer_source": "https://ronanrx.com/"
+    },
+    {
+      "slug": "impact-drones",
+      "pages": [
+        "https://www.impact-drones.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "omanta",
+      "pages": [
+        "https://omanta.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "trident",
+      "pages": [
+        "https://trident.security"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "6thsense",
+      "pages": [
+        "https://6thsense.dev"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "prized",
+      "pages": [
+        "https://prized.dev",
+        "https://prized.dev/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://prized.dev/pricing",
+      "pricing_note": "開發機按時數計費",
+      "customer": "mixed",
+      "customer_note": "個人開發機及團隊合約",
+      "customer_source": "https://prized.dev"
+    },
+    {
+      "slug": "enact",
+      "pages": [
+        "https://enact.company"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "palette-2",
+      "pages": [
+        "https://palettelabs.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://palettelabs.com/",
+      "pricing_note": "個人按點，另提供組織方案",
+      "customer": "mixed",
+      "customer_note": "個人按點，另提供組織方案",
+      "customer_source": "https://palettelabs.com/"
+    },
+    {
+      "slug": "talentpluto",
+      "pages": [
+        "https://talentpluto.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "vernius-systems-inc",
+      "pages": [
+        "https://www.vernius.systems"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "zaplar",
+      "pages": [
+        "https://zaplar.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "aktoria-robotics",
+      "pages": [
+        "https://aktoria.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "tarebio",
+      "pages": [
+        "https://tarebio.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "lumeria",
+      "pages": [
+        "https://lumeria.com"
+      ],
+      "status": "limited_review",
+      "customer": "consumer",
+      "customer_note": "家用皮膚追蹤",
+      "customer_source": "https://lumeria.com"
+    },
+    {
+      "slug": "neuron-industries",
+      "pages": [
+        "https://neuronindustries.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "greypoint-industries",
+      "pages": [
+        "https://www.greypointindustries.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "dipole-labs",
+      "pages": [
+        "https://dipole.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "wondering",
+      "pages": [
+        "https://wondering.app"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://wondering.app/compare/brilliant",
+      "pricing_note": "學習者月繳或年繳",
+      "customer": "consumer",
+      "customer_note": "學習者月繳或年繳",
+      "customer_source": "https://wondering.app/compare/brilliant"
+    },
+    {
+      "slug": "hyperprobe",
+      "pages": [
+        "https://www.hyperprobe.co/",
+        "https://www.hyperprobe.co/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.hyperprobe.co/pricing",
+      "pricing_note": "按服務月費"
+    },
+    {
+      "slug": "datoric",
+      "pages": [
+        "https://www.datoric.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "tokenless",
+      "pages": [
+        "https://usetokenless.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "petrarch",
+      "pages": [
+        "https://petrarch.co/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "cubic",
+      "pages": [
+        "https://www.cubic.dev/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.cubic.dev/",
+      "pricing_note": "按開發者年繳"
+    },
+    {
+      "slug": "oncactus",
+      "pages": [
+        "https://oncactus.com",
+        "https://oncactus.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://oncactus.com/pricing",
+      "pricing_note": "月費方案"
+    },
+    {
+      "slug": "scalar-field",
+      "pages": [
+        "https://scalarfield.io/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "opusense-ai",
+      "pages": [
+        "https://www.opusense.com/",
+        "https://www.opusense.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.opusense.com/pricing",
+      "pricing_note": "按使用者月費"
+    },
+    {
+      "slug": "theta",
+      "pages": [
+        "https://thetasoftware.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "auctor",
+      "pages": [
+        "https://www.getauctor.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "refresh",
+      "pages": [
+        "https://www.refresh.dev"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "zeon-systems",
+      "pages": [
+        "https://www.zeonsystems.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "foundation-industries",
+      "pages": [
+        "https://www.foundation-industries.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "freesolo",
+      "pages": [
+        "https://freesolo.co"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "vesence",
+      "pages": [
+        "https://www.vesence.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "youlearn",
+      "pages": [
+        "https://www.youlearn.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "rimba",
+      "pages": [
+        "https://www.rimba.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "aravolta",
+      "pages": [
+        "https://www.aravolta.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "vassar-robotics",
+      "pages": [
+        "https://vassarrobotics.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "starsling",
+      "pages": [
+        "https://starsling.dev",
+        "https://starsling.dev/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://starsling.dev/pricing",
+      "pricing_note": "按運算分鐘"
+    },
+    {
+      "slug": "mlop",
+      "pages": [
+        "https://mlop.ai",
+        "https://mlop.ai/pricing"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "進階方案面向企業",
+      "customer_source": "https://mlop.ai"
+    },
+    {
+      "slug": "sureform",
+      "pages": [
+        "https://www.sureformhq.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "willow",
+      "pages": [
+        "https://willowvoice.com/",
+        "https://willowvoice.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://willowvoice.com/pricing",
+      "pricing_note": "按人月費",
+      "customer": "mixed",
+      "customer_note": "個人及團隊語音輸入",
+      "customer_source": "https://willowvoice.com/"
+    },
+    {
+      "slug": "alkali",
+      "pages": [
+        "https://www.alkali.engineering/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "acolite",
+      "pages": [
+        "https://acolite.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "leeroo",
+      "pages": [
+        "https://leeroo.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "kashikoi",
+      "pages": [
+        "https://www.getkashikoi.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sim",
+      "pages": [
+        "https://www.sim.ai/",
+        "https://www.sim.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.sim.ai/pricing",
+      "pricing_note": "每人月費按年結算"
+    },
+    {
+      "slug": "bramante",
+      "pages": [
+        "https://bramantebio.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "atum-works",
+      "pages": [
+        "https://atum.works/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "jeevy-fabrication",
+      "pages": [
+        "https://www.jeevyfabrication.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "hemut",
+      "pages": [
+        "https://hemut.com/",
+        "https://hemut.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://hemut.com/pricing",
+      "pricing_note": "企業月費"
+    },
+    {
+      "slug": "wavedash",
+      "pages": [
+        "https://wavedash.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "mesmer",
+      "pages": [
+        "https://mesmer.co"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sygaldry-technologies",
+      "pages": [
+        "https://sygaldry.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "nomi",
+      "pages": [
+        "https://www.nomi.so",
+        "https://www.nomi.so/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.nomi.so/pricing",
+      "pricing_note": "席位按年繳"
+    },
+    {
+      "slug": "lapel",
+      "pages": [
+        "https://lapel.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "mbodi-ai",
+      "pages": [
+        "https://www.mbodi.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "surtr-defense-systems",
+      "pages": [
+        "https://surtrdefense.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "biostack-platforms",
+      "pages": [
+        "https://www.getbiostack.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "aquashield",
+      "pages": [
+        "https://aquashieldai.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ontora",
+      "pages": [
+        "https://ontora.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "pairio",
+      "pages": [
+        "https://pairio.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sherpa",
+      "pages": [
+        "https://www.withsherpa.ai/",
+        "https://www.withsherpa.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.withsherpa.ai/pricing",
+      "pricing_note": "月繳或年繳"
+    },
+    {
+      "slug": "armature",
+      "pages": [
+        "https://armature.tech",
+        "https://armature.tech/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://armature.tech/pricing",
+      "pricing_note": "月費加額外點數費"
+    },
+    {
+      "slug": "gbrain",
+      "pages": [
+        "https://gbrain.io",
+        "https://gbrain.io/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://gbrain.io/pricing",
+      "pricing_note": "團隊每月方案"
+    },
+    {
+      "slug": "synphony",
+      "pages": [
+        "https://www.synphony.co/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "wakeshift",
+      "pages": [
+        "https://wakeshift.ai",
+        "https://wakeshift.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://wakeshift.ai/pricing",
+      "pricing_note": "基本月費加送達量費",
+      "customer": "business",
+      "customer_note": "團隊企業功能",
+      "customer_source": "https://wakeshift.ai"
+    },
+    {
+      "slug": "clara-2",
+      "pages": [
+        "https://askclara.com",
+        "https://askclara.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://askclara.com/pricing",
+      "pricing_note": "個人醫療會員月費",
+      "customer": "consumer",
+      "customer_note": "個人醫療會員月費",
+      "customer_source": "https://askclara.com/pricing"
+    },
+    {
+      "slug": "instabox",
+      "pages": [
+        "https://instabox.sh/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://instabox.sh/",
+      "pricing_note": "月費加用量"
+    },
+    {
+      "slug": "korso",
+      "pages": [
+        "https://korsoai.com/",
+        "https://korsoai.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://korsoai.com/pricing",
+      "pricing_note": "月費或年費"
+    },
+    {
+      "slug": "adialante",
+      "pages": [
+        "https://adialante.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://adialante.com/",
+      "pricing_note": "診所按完成掃描件數",
+      "customer": "business",
+      "customer_note": "診所按完成掃描件數",
+      "customer_source": "https://adialante.com/"
+    },
+    {
+      "slug": "superlog",
+      "pages": [
+        "https://superlog.sh/",
+        "https://superlog.sh/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://superlog.sh/pricing",
+      "pricing_note": "單人及團隊月費另加超額發現費",
+      "customer": "mixed",
+      "customer_note": "單人及團隊月費另加超額發現費",
+      "customer_source": "https://superlog.sh/pricing"
+    },
+    {
+      "slug": "flowscope",
+      "pages": [
+        "https://www.flowscope.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "twolabs",
+      "pages": [
+        "https://twolabs.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "abinitio-bio",
+      "pages": [
+        "https://www.abinitio-bio.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "juno-chat",
+      "pages": [
+        "https://junocompanion.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://junocompanion.com/",
+      "pricing_note": "個人健康助理進階訂閱",
+      "customer": "consumer",
+      "customer_note": "個人健康助理進階訂閱",
+      "customer_source": "https://junocompanion.com/"
+    },
+    {
+      "slug": "madrone",
+      "pages": [
+        "https://www.madrone.cool/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "akkari",
+      "pages": [
+        "https://akkari.io/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "arlo-industries",
+      "pages": [
+        "https://arlo1.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "gojiberry-ai",
+      "pages": [
+        "https://gojiberry.ai/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://gojiberry.ai/",
+      "pricing_note": "月繳或年繳"
+    },
+    {
+      "slug": "astraea",
+      "pages": [
+        "https://www.tryastraea.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "tolmo",
+      "pages": [
+        "https://tolmo.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "memoir",
+      "pages": [
+        "https://www.memoirmeet.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "deep-interactions",
+      "pages": [
+        "https://www.deepinteractions.ai/"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "團隊AI建置",
+      "customer_source": "https://www.deepinteractions.ai/"
+    },
+    {
+      "slug": "miso-labs",
+      "pages": [
+        "https://www.misolabs.ai/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "standard-signal",
+      "pages": [
+        "https://standardsignal.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "userlens",
+      "pages": [
+        "https://userlens.io",
+        "https://userlens.io/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://userlens.io/pricing",
+      "pricing_note": "入門月費"
+    },
+    {
+      "slug": "thomas",
+      "pages": [
+        "https://madebythomas.ai"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "vespin",
+      "pages": [
+        "https://vespin.dev/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "savant",
+      "pages": [
+        "https://heysavant.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "uno-wallet",
+      "pages": [
+        "https://myunowallet.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "rainbrand",
+      "pages": [
+        "https://www.rainbrand.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "saudara-ai",
+      "pages": [
+        "https://saudara.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "dayjob",
+      "pages": [
+        "https://www.dayjob.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "elbic",
+      "pages": [
+        "https://elbic.com/",
+        "https://elbic.com/pricing/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://elbic.com/pricing/",
+      "pricing_note": "按生成音訊分鐘",
+      "customer": "business",
+      "customer_note": "企業語音部署",
+      "customer_source": "https://elbic.com/"
+    },
+    {
+      "slug": "youart",
+      "pages": [
+        "https://youart.ai",
+        "https://youart.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://youart.ai/pricing",
+      "pricing_note": "業餘創作者年繳",
+      "customer": "mixed",
+      "customer_note": "業餘創作者與團隊工作區",
+      "customer_source": "https://youart.ai/pricing"
+    },
+    {
+      "slug": "tenet-industries",
+      "pages": [
+        "https://tenetindustries.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "drafted",
+      "pages": [
+        "https://www.drafted.ai/",
+        "https://www.drafted.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.drafted.ai/pricing",
+      "pricing_note": "每月生成配額"
+    },
+    {
+      "slug": "arden",
+      "pages": [
+        "https://ardentech.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "hevn-inc",
+      "pages": [
+        "https://gethevn.com",
+        "https://gethevn.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://gethevn.com/pricing",
+      "pricing_note": "企業月費"
+    },
+    {
+      "slug": "autostep",
+      "pages": [
+        "https://autostep.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "lattice-health",
+      "pages": [
+        "https://www.latticehealthai.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "govguard",
+      "pages": [
+        "https://www.govguard.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "amboras",
+      "pages": [
+        "https://www.amboras.com/",
+        "https://www.amboras.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.amboras.com/pricing",
+      "pricing_note": "月費"
+    },
+    {
+      "slug": "dispatch",
+      "pages": [
+        "https://dispatch.space/"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "企業太空物流",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "replicas",
+      "pages": [
+        "https://replicas.dev",
+        "https://replicas.dev/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://replicas.dev/pricing",
+      "pricing_note": "團隊月費加超額運算分鐘",
+      "customer": "business",
+      "customer_note": "團隊月費加超額運算分鐘",
+      "customer_source": "https://replicas.dev/pricing"
+    },
+    {
+      "slug": "minicor",
+      "pages": [
+        "https://minicor.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "asendia-ai",
+      "pages": [
+        "https://asendia.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "reasonblocks",
+      "pages": [
+        "https://tryjet.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "walter",
+      "pages": [
+        "https://www.walter.one"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "aice",
+      "pages": [
+        "https://aicepower.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "hub-labs",
+      "pages": [
+        "https://hub.xyz"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "paper-star",
+      "pages": [
+        "https://echoecho.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "trellistech",
+      "pages": [
+        "https://www.trellistech.com/",
+        "https://www.trellistech.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.trellistech.com/pricing",
+      "pricing_note": "按房源分級月費"
+    },
+    {
+      "slug": "memory-store",
+      "pages": [
+        "https://mem.store/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://mem.store/",
+      "pricing_note": "按團隊人數月費"
+    },
+    {
+      "slug": "allowance",
+      "pages": [
+        "https://useallowance.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "regbase",
+      "pages": [
+        "https://regbase.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "masterpiece",
+      "pages": [
+        "https://www.masterpiecelabs.xyz/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "hedge",
+      "pages": [
+        "https://www.hedgespecialty.com/"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "批發保險經紀服務",
+      "customer_source": "https://www.hedgespecialty.com/"
+    },
+    {
+      "slug": "runtime",
+      "pages": [
+        "https://www.runtm.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "kelai",
+      "pages": [
+        "https://kelai.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "kuli",
+      "pages": [
+        "https://kuli.one"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "shotwellai",
+      "pages": [
+        "https://shotwell.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "elyra",
+      "pages": [
+        "https://www.elyrasystems.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "humwork",
+      "pages": [
+        "https://humwork.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "national-finance-olympiad",
+      "pages": [
+        "https://nationalfinanceolympiad.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "skylink",
+      "pages": [
+        "https://www.tryskylink.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ponyrun",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "yhangry",
+      "pages": [
+        "https://yhangry.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "spinach-ai",
+      "pages": [
+        "https://www.spinach.ai/",
+        "https://www.spinach.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.spinach.ai/pricing",
+      "pricing_note": "按人月費"
+    },
+    {
+      "slug": "fleek",
+      "pages": [
+        "https://www.joinfleek.com/home"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sekilo",
+      "pages": [
+        "https://sekilo.com/en/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "reviving-mind",
+      "pages": [],
+      "status": "search_only",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.revivingmind.com/terms-of-service",
+      "pricing_note": "個人團體課月費",
+      "customer": "consumer",
+      "customer_note": "個人團體課月費",
+      "customer_source": "https://www.revivingmind.com/terms-of-service"
+    },
+    {
+      "slug": "hyperbeam",
+      "pages": [
+        "https://hyperbeam.com"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://hyperbeam.com",
+      "pricing_note": "超過免費分鐘按用量",
+      "customer": "business",
+      "customer_note": "嵌入第三方應用的虛擬電腦API",
+      "customer_source": "https://hyperbeam.com"
+    },
+    {
+      "slug": "quan",
+      "pages": [
+        "https://www.jointruetribe.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "brown-foods",
+      "pages": [
+        "https://www.unrealmilk.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "fuell",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "ravion",
+      "pages": [
+        "https://www.ravion.com",
+        "https://www.ravion.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.ravion.com/pricing",
+      "pricing_note": "按模組月費",
+      "customer": "business",
+      "customer_note": "團隊模組管理",
+      "customer_source": "https://www.ravion.com/pricing"
+    },
+    {
+      "slug": "loops",
+      "pages": [
+        "https://loops.so",
+        "https://loops.so/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://loops.so/pricing",
+      "pricing_note": "成長版月費"
+    },
+    {
+      "slug": "winter",
+      "pages": [],
+      "status": "no_site"
+    },
+    {
+      "slug": "korrai",
+      "pages": [
+        "https://www.korrai.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "govdash",
+      "pages": [
+        "https://www.govdash.com/",
+        "https://www.govdash.com/pricing"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "subscriptionflow",
+      "pages": [
+        "https://www.subscriptionflow.com",
+        "https://www.subscriptionflow.com/pricing/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ploomber",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "unknown"
+    },
+    {
+      "slug": "material-depot",
+      "pages": [
+        "https://materialdepot.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "complif",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "unsaddl",
+      "pages": [
+        "https://www.unsaddl.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "engage-bio",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "unknown"
+    },
+    {
+      "slug": "vessel",
+      "pages": [
+        "https://www.vessel.dev/",
+        "https://www.vessel.dev/pricing"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "spadeworks",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "actipulse-neuroscience",
+      "pages": [
+        "https://www.actipulseneuroscience.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "origami-therapeutics-inc",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "unknown"
+    },
+    {
+      "slug": "syrona-health",
+      "pages": [
+        "https://syronahealth.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "digi",
+      "pages": [
+        "https://digitech.la/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "andi",
+      "pages": [
+        "https://AndiAI.com"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://AndiAI.com",
+      "pricing_note": "個人及團隊方案，團隊月費",
+      "customer": "mixed",
+      "customer_note": "個人及團隊方案，團隊月費",
+      "customer_source": "https://AndiAI.com"
+    },
+    {
+      "slug": "smarthelio",
+      "pages": [
+        "https://smarthelio.com/",
+        "https://smarthelio.com/pricing/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://smarthelio.com/pricing/",
+      "pricing_note": "依偵測量"
+    },
+    {
+      "slug": "gimo",
+      "pages": [
+        "https://gimo.vn/en/"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "企業員工福利",
+      "customer_source": "https://gimo.vn/en/"
+    },
+    {
+      "slug": "glep",
+      "pages": [
+        "https://glep.com",
+        "https://glep.com/pricing"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "cashmere",
+      "pages": [
+        "https://www.cashmere.finance/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "floworks",
+      "pages": [
+        "https://www.floworks.ai/",
+        "https://www.floworks.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.floworks.ai/pricing",
+      "pricing_note": "月費"
+    },
+    {
+      "slug": "mogara",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "fastgen",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "business",
+      "customer_note": "索引標籤 B2B，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "designbase",
+      "pages": [
+        "https://designbase.com/"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "產品團隊工作區",
+      "customer_source": "https://designbase.com/"
+    },
+    {
+      "slug": "relace",
+      "pages": [
+        "https://relace.ai",
+        "https://relace.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://relace.ai/pricing",
+      "pricing_note": "按模型詞元"
+    },
+    {
+      "slug": "struct",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "numeral",
+      "pages": [
+        "https://www.numeral.com/",
+        "https://www.numeral.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "services",
+      "pricing_source": "https://www.numeral.com/pricing",
+      "pricing_note": "按報稅件數另收設定費"
+    },
+    {
+      "slug": "kyber",
+      "pages": [
+        "https://www.askkyber.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "texel-ai",
+      "pages": [
+        "https://texel.ai"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://texel.ai",
+      "pricing_note": "按用量"
+    },
+    {
+      "slug": "coldreach",
+      "pages": [
+        "https://coldreach.ai/",
+        "https://coldreach.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://coldreach.ai/pricing",
+      "pricing_note": "月費有合約期"
+    },
+    {
+      "slug": "sensorsurf",
+      "pages": [],
+      "status": "no_site",
+      "customer": "unknown"
+    },
+    {
+      "slug": "cardinal",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "fluid-markets",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "unknown"
+    },
+    {
+      "slug": "diffuse-bio",
+      "pages": [
+        "https://diffuse.bio"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "sanvivo",
+      "pages": [
+        "https://www.sanvivo.eu"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "langfuse",
+      "pages": [
+        "https://langfuse.com",
+        "https://langfuse.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://langfuse.com/pricing",
+      "pricing_note": "團隊月費含配額，超量加收",
+      "customer": "business",
+      "customer_note": "團隊月費含配額，超量加收",
+      "customer_source": "https://langfuse.com/pricing"
+    },
+    {
+      "slug": "berry",
+      "pages": [
+        "https://berryai.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "metal",
+      "pages": [
+        "https://www.metal.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "tableflow",
+      "pages": [
+        "https://tableflow.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "arroyo",
+      "pages": [
+        "https://www.arroyo.dev"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://www.ycombinator.com/companies/arroyo",
+      "pricing_note": "公司介紹明載純用量"
+    },
+    {
+      "slug": "cobblestone",
+      "pages": [
+        "https://getcobblestone.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "codeparrot-ai",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "unknown"
+    },
+    {
+      "slug": "rubber-ducky-labs",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "double-coding-copilot",
+      "pages": [
+        "https://docs.double.bot/introduction",
+        "https://docs.double.bot/pricing"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "索引標籤 Enterprise，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "avoca",
+      "pages": [
+        "https://www.avoca.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "speccheck",
+      "pages": [
+        "https://www.speccheckrx.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "helicone",
+      "pages": [
+        "https://www.helicone.ai/",
+        "https://www.helicone.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.helicone.ai/pricing",
+      "pricing_note": "公司團隊月費",
+      "customer": "business",
+      "customer_note": "公司團隊月費",
+      "customer_source": "https://www.helicone.ai/pricing"
+    },
+    {
+      "slug": "finta",
+      "pages": [
+        "https://www.finta.com/",
+        "https://www.finta.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.finta.com/pricing",
+      "pricing_note": "創辦人記帳方案月費",
+      "customer": "business",
+      "customer_note": "創辦人記帳方案月費",
+      "customer_source": "https://www.finta.com/pricing"
+    },
+    {
+      "slug": "stackai",
+      "pages": [
+        "https://www.stackai.com",
+        "https://www.stackai.com/pricing"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "pier",
+      "pages": [
+        "https://www.pier-finance.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sage-ai",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "business",
+      "customer_note": "索引標籤 B2B，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "traceloop",
+      "pages": [
+        "https://www.traceloop.com",
+        "https://www.traceloop.com/pricing"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "企業方案",
+      "customer_source": "https://www.traceloop.com/pricing"
+    },
+    {
+      "slug": "honeydew",
+      "pages": [
+        "https://honeydew.ai",
+        "https://honeydew.ai/pricing/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://honeydew.ai/pricing/",
+      "pricing_note": "平台月費"
+    },
+    {
+      "slug": "dataglade",
+      "pages": [
+        "https://dataglade.com"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "避險基金與財富管理機構",
+      "customer_source": "https://dataglade.com"
+    },
+    {
+      "slug": "shiboleth",
+      "pages": [
+        "https://shiboleth.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "draftaid",
+      "pages": [
+        "https://draftaid.io/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "offdeal",
+      "pages": [
+        "https://offdeal.io"
+      ],
+      "status": "limited_review",
+      "revenue_model": "transaction",
+      "pricing_source": "https://offdeal.io",
+      "pricing_note": "成交後抽成"
+    },
+    {
+      "slug": "tower",
+      "pages": [
+        "https://www.withtower.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "eris-biotech",
+      "pages": [
+        "https://www.erisbio.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "centauri-ai",
+      "pages": [
+        "https://centauri-ai.tech"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "cleva",
+      "pages": [
+        "https://www.getcleva.com",
+        "https://www.getcleva.com/pricing"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sync-2",
+      "pages": [
+        "https://sync.so/",
+        "https://sync.so/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://sync.so/pricing",
+      "pricing_note": "按使用量搭配選購訂閱",
+      "customer": "mixed",
+      "customer_note": "業餘創作者和企業升級方案",
+      "customer_source": "https://sync.so/pricing"
+    },
+    {
+      "slug": "forge-rewards",
+      "pages": [
+        "https://www.joinforge.app/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "governgpt",
+      "pages": [
+        "https://www.governgpt.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "drymerge",
+      "pages": [
+        "https://drymerge.com/",
+        "https://drymerge.com/pricing"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "manifold-freight",
+      "pages": [
+        "https://www.getmanifold.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "reprompt",
+      "pages": [
+        "https://repromptai.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "guide-labs",
+      "pages": [
+        "https://guidelabs.ai/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "lemonslice",
+      "pages": [
+        "https://lemonslice.com/",
+        "https://lemonslice.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://lemonslice.com/pricing",
+      "pricing_note": "創作者月費"
+    },
+    {
+      "slug": "lumona",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "consumer",
+      "customer_note": "索引標籤 Consumer，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "feldy",
+      "pages": [
+        "https://feldy.ai"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "工地估價團隊",
+      "customer_source": "https://feldy.ai"
+    },
+    {
+      "slug": "salvy",
+      "pages": [
+        "https://salvy.com.br/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://salvy.com.br/",
+      "pricing_note": "電信月費"
+    },
+    {
+      "slug": "scritch",
+      "pages": [
+        "https://www.scritchai.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "relari",
+      "pages": [
+        "https://www.relari.ai/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "celest",
+      "pages": [],
+      "status": "no_site",
+      "customer": "business",
+      "customer_note": "索引標籤 B2B，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "nanocorp",
+      "pages": [
+        "https://www.nanocorp.so/",
+        "https://www.nanocorp.so/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.nanocorp.so/pricing",
+      "pricing_note": "創辦人月費",
+      "customer": "business",
+      "customer_note": "按公司經營的創辦人方案",
+      "customer_source": "https://www.nanocorp.so/pricing"
+    },
+    {
+      "slug": "the-vibe-company",
+      "pages": [
+        "https://www.thevibecompany.co/en"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "blacksmith",
+      "pages": [
+        "https://www.blacksmith.sh/",
+        "https://www.blacksmith.sh/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://www.blacksmith.sh/pricing",
+      "pricing_note": "按運算分鐘及儲存量"
+    },
+    {
+      "slug": "artisan",
+      "pages": [
+        "https://www.artisan.co/",
+        "https://www.artisan.co/pricing"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "tekton-dynamics",
+      "pages": [
+        "https://tekton-dynamics.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "basepilot",
+      "pages": [
+        "https://www.basepilot.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "legora",
+      "pages": [
+        "https://legora.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "engines",
+      "pages": [
+        "https://www.engines.dev/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "andy-ai",
+      "pages": [
+        "https://with-andy.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "nuanced",
+      "pages": [
+        "https://www.nuanced.dev/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "ryse",
+      "pages": [
+        "https://www.rysemarket.com/",
+        "https://www.rysemarket.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "transaction",
+      "pricing_source": "https://www.rysemarket.com/pricing",
+      "pricing_note": "按預支款收費",
+      "customer": "business",
+      "customer_note": "索引標籤 B2B，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "elodin",
+      "pages": [
+        "https://www.elodin.systems/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "downlink",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "unknown"
+    },
+    {
+      "slug": "proception-inc",
+      "pages": [
+        "https://www.proception.ai/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "finbar",
+      "pages": [
+        "https://finbar.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "weave-3",
+      "pages": [
+        "https://weaveos.com",
+        "https://weaveos.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://weaveos.com/pricing",
+      "pricing_note": "個人開發者月費"
+    },
+    {
+      "slug": "alice-tech",
+      "pages": [
+        "https://alice.tech/",
+        "https://alice.tech/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://alice.tech/pricing",
+      "pricing_note": "按年繳"
+    },
+    {
+      "slug": "trava",
+      "pages": [
+        "https://www.usetrava.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "rocketable",
+      "pages": [
+        "https://www.rocketable.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "candor",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "subtrace",
+      "pages": [
+        "https://subtrace.dev"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://subtrace.dev/pricing",
+      "pricing_note": "企業可按年訂閱",
+      "customer": "business",
+      "customer_note": "企業可按年訂閱",
+      "customer_source": "https://subtrace.dev/pricing"
+    },
+    {
+      "slug": "revise-robotics",
+      "pages": [
+        "https://www.reviserobotics.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "exin-therapeutics",
+      "pages": [
+        "https://www.exintherapeutics.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "confident-ai",
+      "pages": [
+        "https://www.confident-ai.com/",
+        "https://www.confident-ai.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://www.confident-ai.com/pricing",
+      "pricing_note": "月費加超額評估費"
+    },
+    {
+      "slug": "vocality-health",
+      "pages": [
+        "https://www.vocalityhealth.com"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "醫療機構語音服務",
+      "customer_source": "https://www.vocalityhealth.com"
+    },
+    {
+      "slug": "openintake",
+      "pages": [
+        "https://www.openintake.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "infinite",
+      "pages": [
+        "https://infinite.net",
+        "https://infinite.net/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "transaction",
+      "pricing_source": "https://infinite.net/pricing",
+      "pricing_note": "交易比例費"
+    },
+    {
+      "slug": "spott",
+      "pages": [
+        "https://spott.io",
+        "https://spott.io/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://spott.io/pricing",
+      "pricing_note": "每人月費按年繳"
+    },
+    {
+      "slug": "misprint",
+      "pages": [],
+      "status": "search_only",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.misprint.com/subscription",
+      "pricing_note": "會員按年繳"
+    },
+    {
+      "slug": "oki",
+      "pages": [
+        "https://okihome.ai"
+      ],
+      "status": "limited_review",
+      "revenue_model": "sales",
+      "pricing_source": "https://okihome.ai/",
+      "pricing_note": "家用設備單次售價"
+    },
+    {
+      "slug": "zeroentropy",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "unknown"
+    },
+    {
+      "slug": "enhanced-radar",
+      "pages": [
+        "https://enhancedradar.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "fuse-ai",
+      "pages": [
+        "https://fuseai.com/",
+        "https://fuseai.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://fuseai.com/pricing",
+      "pricing_note": "月費"
+    },
+    {
+      "slug": "tensorpool",
+      "pages": [
+        "https://tensorpool.dev"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "woz",
+      "pages": [
+        "https://www.wozcode.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.wozcode.com/",
+      "pricing_note": "個人與團隊按週訂閱",
+      "customer": "mixed",
+      "customer_note": "個人與團隊按週訂閱",
+      "customer_source": "https://www.wozcode.com/"
+    },
+    {
+      "slug": "dexto",
+      "pages": [
+        "https://www.dexto.ai/",
+        "https://www.dexto.ai/pricing/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.dexto.ai/pricing/",
+      "pricing_note": "月繳"
+    },
+    {
+      "slug": "rebolt",
+      "pages": [
+        "https://www.rebolt.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "amby-health",
+      "pages": [
+        "https://www.tryamby.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "verbiflow",
+      "pages": [
+        "https://verbiflow.com",
+        "https://verbiflow.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://verbiflow.com/pricing",
+      "pricing_note": "按月點數配額"
+    },
+    {
+      "slug": "carecycle",
+      "pages": [
+        "https://carecycle.ai/",
+        "https://carecycle.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://carecycle.ai/pricing",
+      "pricing_note": "按有效保單計算月費"
+    },
+    {
+      "slug": "artifact-2",
+      "pages": [
+        "https://www.artifact.engineer/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "harper",
+      "pages": [
+        "https://www.harperinsure.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "cedar",
+      "pages": [
+        "https://mail.cedarcopilot.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "archon",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "agentin-ai",
+      "pages": [
+        "https://www.agentin.ai"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "cuckoo-labs",
+      "pages": [
+        "https://www.cuckoo.so/",
+        "https://www.cuckoo.so/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.cuckoo.so/pricing",
+      "pricing_note": "按使用者月費"
+    },
+    {
+      "slug": "bild-ai",
+      "pages": [
+        "https://d8.bild.ai/division-8"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "kyten-technologies",
+      "pages": [],
+      "status": "unavailable"
+    },
+    {
+      "slug": "grade",
+      "pages": [
+        "https://usegrade.com",
+        "https://usegrade.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "transaction",
+      "pricing_source": "https://usegrade.com/pricing",
+      "pricing_note": "按撥款抽成"
+    },
+    {
+      "slug": "wideframe",
+      "pages": [
+        "https://try.wideframe.com/",
+        "https://try.wideframe.com/pricing/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://try.wideframe.com/pricing/",
+      "pricing_note": "試用後月費"
+    },
+    {
+      "slug": "one-robot",
+      "pages": [
+        "https://www.onerobot.io/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "devfast",
+      "pages": [
+        "https://whiteboard.build/",
+        "https://whiteboard.build/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://whiteboard.build/",
+      "pricing_note": "預告每人月費",
+      "customer": "business",
+      "customer_note": "五人以上團隊",
+      "customer_source": "https://whiteboard.build/"
+    },
+    {
+      "slug": "pocket",
+      "pages": [
+        "https://heypocket.com/pages/now"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://heypocket.com/pages/now",
+      "pricing_note": "個人硬體購買與進階月費",
+      "customer": "consumer",
+      "customer_note": "個人硬體購買與進階月費",
+      "customer_source": "https://heypocket.com/pages/now"
+    },
+    {
+      "slug": "avoice",
+      "pages": [
+        "https://www.avoice.co/",
+        "https://www.avoice.co/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.avoice.co/pricing",
+      "pricing_note": "先按月再按季收費"
+    },
+    {
+      "slug": "fern-bot",
+      "pages": [
+        "https://www.fern.bot/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "compresr",
+      "pages": [
+        "https://compresr.ai",
+        "https://compresr.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://compresr.ai/machine",
+      "pricing_note": "每百萬詞元計費"
+    },
+    {
+      "slug": "autositu",
+      "pages": [
+        "https://autositu.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "remy-ai",
+      "pages": [
+        "https://www.tryremy.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sparkles",
+      "pages": [],
+      "status": "no_site"
+    },
+    {
+      "slug": "milliray",
+      "pages": [
+        "https://www.milliray.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "fullseam",
+      "pages": [
+        "https://fullseam.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "q2q",
+      "pages": [
+        "https://www.tryq2q.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "origami-robotics",
+      "pages": [
+        "https://www.origami-robotics.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "terranox-ai",
+      "pages": [
+        "https://terranox.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "talking-computers",
+      "pages": [
+        "https://talkingcomputers.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "lucent",
+      "pages": [
+        "https://lucent.beauty/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "arc-prize-foundation",
+      "pages": [
+        "https://arcprize.org/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "mango-medical-inc",
+      "pages": [
+        "https://mangomedical.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "skillsync",
+      "pages": [
+        "https://skillsync.com",
+        "https://skillsync.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "transaction",
+      "pricing_source": "https://skillsync.com/pricing",
+      "pricing_note": "技能售出抽成",
+      "customer": "business",
+      "customer_note": "索引標籤 Enterprise Software，結合原產品摘要推估",
+      "customer_source": "yc-oss"
+    },
+    {
+      "slug": "ossus",
+      "pages": [
+        "https://www.ossus.com"
+      ],
+      "status": "limited_review",
+      "customer": "government",
+      "customer_note": "公共圖書館管理系統",
+      "customer_source": "https://www.ossus.com"
+    },
+    {
+      "slug": "10x-science",
+      "pages": [
+        "https://10xscience.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "stilta",
+      "pages": [
+        "https://stilta.com"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://stilta.com",
+      "pricing_note": "固定年費"
+    },
+    {
+      "slug": "daivin",
+      "pages": [
+        "https://www.daivin.tech/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "copperlane",
+      "pages": [
+        "https://www.copperlane.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "cumulus-labs",
+      "pages": [
+        "https://cumuluslabs.io",
+        "https://cumuluslabs.io/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://cumuluslabs.io/pricing",
+      "pricing_note": "按GPU小時"
+    },
+    {
+      "slug": "caretta",
+      "pages": [
+        "https://www.caretta.so",
+        "https://www.caretta.so/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.caretta.so/pricing",
+      "pricing_note": "按席月費"
+    },
+    {
+      "slug": "velum-labs",
+      "pages": [
+        "https://velum-labs.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ditto-biosciences",
+      "pages": [
+        "https://www.dittobio.com/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "remix-3",
+      "pages": [
+        "https://remix.is/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "octapulse",
+      "pages": [
+        "https://www.tryoctapulse.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "rev1",
+      "pages": [
+        "https://rev1.so"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "企業工程製圖",
+      "customer_source": "https://rev1.so"
+    },
+    {
+      "slug": "polymorph",
+      "pages": [
+        "https://usepolymorph.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "palus-finance",
+      "pages": [
+        "https://www.palus.finance/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "fenrock-ai",
+      "pages": [
+        "https://www.fenrock.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "valgo",
+      "pages": [
+        "https://valgo.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "button-computer",
+      "pages": [
+        "https://buttoncomputer.com"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://buttoncomputer.com",
+      "pricing_note": "個人裝置預購與進階月費",
+      "customer": "consumer",
+      "customer_note": "個人裝置預購與進階月費",
+      "customer_source": "https://buttoncomputer.com"
+    },
+    {
+      "slug": "end-close",
+      "pages": [
+        "https://www.endclose.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "alt-x",
+      "pages": [
+        "https://www.alt-x.co/"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "inventoryquant",
+      "pages": [
+        "https://www.inventoryquant.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "servo7",
+      "pages": [
+        "https://servo7.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "luel",
+      "pages": [
+        "https://www.luel.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "moritz",
+      "pages": [
+        "https://www.moritzlegal.com/",
+        "https://www.moritzlegal.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "services",
+      "pricing_source": "https://www.moritzlegal.com/pricing",
+      "pricing_note": "法律服務固定費",
+      "customer": "business",
+      "customer_note": "公司法律事務",
+      "customer_source": "https://www.moritzlegal.com/"
+    },
+    {
+      "slug": "byteport",
+      "pages": [
+        "https://byteport.com/",
+        "https://byteport.com/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://byteport.com/pricing",
+      "pricing_note": "傳輸方案月費",
+      "customer": "business",
+      "customer_note": "企業網路",
+      "customer_source": "https://byteport.com/"
+    },
+    {
+      "slug": "sila",
+      "pages": [
+        "https://silahq.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "crosslayer-labs",
+      "pages": [
+        "https://www.crosslayerlabs.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "brownie",
+      "pages": [
+        "https://www.incidentfox.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "sentrial",
+      "pages": [
+        "https://www.sentrial.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.sentrial.com/",
+      "pricing_note": "開發者月費"
+    },
+    {
+      "slug": "menza",
+      "pages": [
+        "https://menza.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "anchorhead",
+      "pages": [
+        "https://www.anchorhead.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "visibl-semiconductors",
+      "pages": [
+        "https://www.visiblsemi.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "mochacare",
+      "pages": [
+        "https://www.mochacare.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "panta",
+      "pages": [
+        "https://pantainsure.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "lexius",
+      "pages": [
+        "https://www.lexius.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "tensortest",
+      "pages": [
+        "https://tensortest.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "ressl-ai",
+      "pages": [
+        "https://ressl.ai"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "strand-ai",
+      "pages": [
+        "https://strandai.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "voygr",
+      "pages": [
+        "https://voygr.tech"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://voygr.tech",
+      "pricing_note": "按成功結果"
+    },
+    {
+      "slug": "cardboard",
+      "pages": [
+        "https://www.cardboard.ai/",
+        "https://www.cardboard.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://www.cardboard.ai/pricing",
+      "pricing_note": "首月後按月續費",
+      "customer": "mixed",
+      "customer_note": "個人與團隊剪輯",
+      "customer_source": "https://www.cardboard.ai/"
+    },
+    {
+      "slug": "human-archive",
+      "pages": [
+        "https://www.humanarchive.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "21st",
+      "pages": [
+        "https://21st.dev",
+        "https://21st.dev/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://21st.dev/pricing",
+      "pricing_note": "個人年繳方案",
+      "customer": "consumer",
+      "customer_note": "個人年繳方案",
+      "customer_source": "https://21st.dev/pricing"
+    },
+    {
+      "slug": "zatanna",
+      "pages": [
+        "https://www.zatanna.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "tepali",
+      "pages": [
+        "https://www.tepali.com/",
+        "https://www.tepali.com/pricing"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "carrot-labs",
+      "pages": [
+        "https://superpenguin.ai/",
+        "https://superpenguin.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://superpenguin.ai/pricing",
+      "pricing_note": "團隊月費"
+    },
+    {
+      "slug": "aemon",
+      "pages": [
+        "https://aemon.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "pirislabs",
+      "pages": [
+        "https://pirislabs.io/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "care-gp",
+      "pages": [
+        "https://www.caregp.com.au/",
+        "https://www.caregp.com.au/pricing"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "linklane",
+      "pages": [
+        "https://linklane.ai/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "rote",
+      "pages": [
+        "https://tryrote.com/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "render",
+      "pages": [
+        "https://tryrender.ai/",
+        "https://tryrender.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "subscription",
+      "pricing_source": "https://tryrender.ai/pricing",
+      "pricing_note": "月繳或年繳"
+    },
+    {
+      "slug": "before-health",
+      "pages": [
+        "https://before.co"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "colony",
+      "pages": [
+        "https://colony.tech"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "datanode",
+      "pages": [
+        "https://datanodelabs.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "fluid",
+      "pages": [
+        "https://fluid.sh/",
+        "https://fluid.sh/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://fluid.sh/pricing",
+      "pricing_note": "依GPU小時"
+    },
+    {
+      "slug": "hiro-industries",
+      "pages": [
+        "https://hiroindustries.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown"
+    },
+    {
+      "slug": "jog",
+      "pages": [
+        "https://usejog.com",
+        "https://usejog.com/docs/pricing/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "usage",
+      "pricing_source": "https://usejog.com/docs/pricing/",
+      "pricing_note": "按執行分鐘"
+    },
+    {
+      "slug": "protoflow-ai",
+      "pages": [
+        "https://www.protoflow.ai/",
+        "https://www.protoflow.ai/pricing"
+      ],
+      "status": "limited_review",
+      "revenue_model": "mixed",
+      "pricing_source": "https://www.protoflow.ai/pricing",
+      "pricing_note": "訂閱或單買點數"
+    },
+    {
+      "slug": "rook-space",
+      "pages": [],
+      "status": "no_site"
+    },
+    {
+      "slug": "lucebox",
+      "pages": [
+        "https://www.lucebox.com/"
+      ],
+      "status": "limited_review",
+      "revenue_model": "sales",
+      "pricing_source": "https://www.lucebox.com/",
+      "pricing_note": "工作站硬體訂購",
+      "customer": "business",
+      "customer_note": "企業工作站部署",
+      "customer_source": "https://www.lucebox.com/"
+    },
+    {
+      "slug": "sculpta",
+      "pages": [
+        "https://sculpta.bio/"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "phase-robotics",
+      "pages": [
+        "https://phaserobotics.cc"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "brookset",
+      "pages": [
+        "https://brookset.com"
+      ],
+      "status": "limited_review"
+    },
+    {
+      "slug": "opsis",
+      "pages": [
+        "https://opsis.app"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "customer_note": "團隊文字補全方案",
+      "customer_source": "https://opsis.app"
+    },
+    {
+      "slug": "tesser",
+      "pages": [
+        "https://tesser.sh/"
+      ],
+      "status": "limited_review",
+      "customer": "mixed",
+      "scope": "customer_followup",
+      "customer_note": "個人及團隊皆有收費方案",
+      "customer_source": "https://tesser.sh/pricing",
+      "pricing_source": "https://tesser.sh/pricing",
+      "pricing_note": "月費附額度，另按虛擬機秒數計費",
+      "revenue_model": "mixed"
+    },
+    {
+      "slug": "sisyphus-labs",
+      "pages": [
+        "https://sisyphuslabs.ai"
+      ],
+      "status": "limited_review",
+      "customer": "unknown",
+      "scope": "customer_followup"
+    },
+    {
+      "slug": "asterline",
+      "pages": [
+        "https://asterlinetrading.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown",
+      "scope": "customer_followup"
+    },
+    {
+      "slug": "infinilearn",
+      "pages": [
+        "https://infinilearn.com"
+      ],
+      "status": "limited_review",
+      "customer": "unknown",
+      "scope": "customer_followup"
+    },
+    {
+      "slug": "spita-labs",
+      "pages": [],
+      "status": "unavailable",
+      "customer": "unknown",
+      "scope": "customer_followup"
+    },
+    {
+      "slug": "risklytics",
+      "pages": [
+        "https://www.risklytics.com"
+      ],
+      "status": "limited_review",
+      "customer": "business",
+      "scope": "customer_followup",
+      "customer_note": "為機器人、軟體與硬體公司安排商業保險",
+      "customer_source": "https://www.risklytics.com"
+    }
+  ]
+}

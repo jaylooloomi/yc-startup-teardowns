@@ -13,7 +13,7 @@
     "training_supplier": false,
     "industry": "aerospace",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -29,7 +29,7 @@
     "training_supplier": false,
     "industry": "horizontal",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "transaction"
   },
   {
     "schema_version": 1,
@@ -45,7 +45,7 @@
     "training_supplier": false,
     "industry": "media",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "subscription"
   },
   {
     "schema_version": 1,
@@ -61,7 +61,7 @@
     "training_supplier": true,
     "industry": "manufacturing",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -76,8 +76,8 @@
     "borderline": true,
     "training_supplier": false,
     "industry": "software",
-    "customer": "unknown",
-    "revenue_model": null
+    "customer": "business",
+    "revenue_model": "subscription"
   },
   {
     "schema_version": 1,
@@ -92,8 +92,8 @@
     "borderline": false,
     "training_supplier": false,
     "industry": "horizontal",
-    "customer": "unknown",
-    "revenue_model": null
+    "customer": "consumer",
+    "revenue_model": "mixed"
   },
   {
     "schema_version": 1,
@@ -109,7 +109,7 @@
     "training_supplier": false,
     "industry": "construction",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "subscription"
   },
   {
     "schema_version": 1,
@@ -125,7 +125,7 @@
     "training_supplier": true,
     "industry": "manufacturing",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -141,7 +141,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "usage"
   },
   {
     "schema_version": 1,
@@ -157,7 +157,7 @@
     "training_supplier": false,
     "industry": "construction",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -173,7 +173,7 @@
     "training_supplier": false,
     "industry": "logistics",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -189,7 +189,7 @@
     "training_supplier": false,
     "industry": "construction",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -205,7 +205,7 @@
     "training_supplier": false,
     "industry": "defense",
     "customer": "unknown",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -221,7 +221,7 @@
     "training_supplier": false,
     "industry": "finance",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -237,7 +237,7 @@
     "training_supplier": false,
     "industry": "finance",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -253,7 +253,7 @@
     "training_supplier": false,
     "industry": "manufacturing",
     "customer": "unknown",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -269,7 +269,7 @@
     "training_supplier": false,
     "industry": "energy",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -285,7 +285,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -301,7 +301,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -317,7 +317,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "unknown",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -333,7 +333,7 @@
     "training_supplier": false,
     "industry": "healthcare",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -348,8 +348,8 @@
     "borderline": false,
     "training_supplier": false,
     "industry": "software",
-    "customer": "unknown",
-    "revenue_model": null
+    "customer": "business",
+    "revenue_model": "transaction"
   },
   {
     "schema_version": 1,
@@ -364,8 +364,8 @@
     "borderline": false,
     "training_supplier": false,
     "industry": "other",
-    "customer": "unknown",
-    "revenue_model": null
+    "customer": "government",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -381,7 +381,7 @@
     "training_supplier": false,
     "industry": "healthcare",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -397,7 +397,7 @@
     "training_supplier": false,
     "industry": "legal",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "subscription"
   },
   {
     "schema_version": 1,
@@ -413,7 +413,7 @@
     "training_supplier": false,
     "industry": "other",
     "customer": "unknown",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -429,7 +429,7 @@
     "training_supplier": false,
     "industry": "finance",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -445,7 +445,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "usage"
   },
   {
     "schema_version": 1,
@@ -461,7 +461,7 @@
     "training_supplier": false,
     "industry": "horizontal",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "subscription"
   },
   {
     "schema_version": 1,
@@ -477,7 +477,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -493,7 +493,7 @@
     "training_supplier": false,
     "industry": "healthcare",
     "customer": "unknown",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -509,7 +509,7 @@
     "training_supplier": false,
     "industry": "media",
     "customer": "unknown",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -525,7 +525,7 @@
     "training_supplier": false,
     "industry": "agriculture",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -540,8 +540,8 @@
     "borderline": true,
     "training_supplier": false,
     "industry": "manufacturing",
-    "customer": "unknown",
-    "revenue_model": null
+    "customer": "business",
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -557,7 +557,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -573,7 +573,7 @@
     "training_supplier": false,
     "industry": "finance",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -589,7 +589,7 @@
     "training_supplier": false,
     "industry": "finance",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -605,7 +605,7 @@
     "training_supplier": false,
     "industry": "finance",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -620,8 +620,8 @@
     "borderline": false,
     "training_supplier": false,
     "industry": "manufacturing",
-    "customer": "unknown",
-    "revenue_model": null
+    "customer": "consumer",
+    "revenue_model": "mixed"
   },
   {
     "schema_version": 1,
@@ -637,7 +637,7 @@
     "training_supplier": false,
     "industry": "finance",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -653,7 +653,7 @@
     "training_supplier": false,
     "industry": "finance",
     "customer": "unknown",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -669,7 +669,7 @@
     "training_supplier": false,
     "industry": "finance",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -685,7 +685,7 @@
     "training_supplier": false,
     "industry": "logistics",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -701,7 +701,7 @@
     "training_supplier": true,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -716,8 +716,8 @@
     "borderline": false,
     "training_supplier": false,
     "industry": "legal",
-    "customer": "unknown",
-    "revenue_model": null
+    "customer": "business",
+    "revenue_model": "services"
   },
   {
     "schema_version": 1,
@@ -732,8 +732,8 @@
     "borderline": false,
     "training_supplier": false,
     "industry": "software",
-    "customer": "unknown",
-    "revenue_model": null
+    "customer": "business",
+    "revenue_model": "subscription"
   },
   {
     "schema_version": 1,
@@ -749,7 +749,7 @@
     "training_supplier": false,
     "industry": "horizontal",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -765,7 +765,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -781,7 +781,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -797,7 +797,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "subscription"
   },
   {
     "schema_version": 1,
@@ -813,7 +813,7 @@
     "training_supplier": false,
     "industry": "commerce",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -829,7 +829,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -845,7 +845,7 @@
     "training_supplier": false,
     "industry": "manufacturing",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -861,7 +861,7 @@
     "training_supplier": false,
     "industry": "healthcare",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -877,7 +877,7 @@
     "training_supplier": false,
     "industry": "finance",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -893,7 +893,7 @@
     "training_supplier": false,
     "industry": "commerce",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -909,7 +909,7 @@
     "training_supplier": true,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -925,7 +925,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -941,7 +941,7 @@
     "training_supplier": false,
     "industry": "healthcare",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -957,7 +957,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "usage"
   },
   {
     "schema_version": 1,
@@ -972,8 +972,8 @@
     "borderline": true,
     "training_supplier": false,
     "industry": "media",
-    "customer": "unknown",
-    "revenue_model": null
+    "customer": "mixed",
+    "revenue_model": "subscription"
   },
   {
     "schema_version": 1,
@@ -989,7 +989,7 @@
     "training_supplier": false,
     "industry": "manufacturing",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -1004,8 +1004,8 @@
     "borderline": true,
     "training_supplier": false,
     "industry": "software",
-    "customer": "unknown",
-    "revenue_model": null
+    "customer": "consumer",
+    "revenue_model": "subscription"
   },
   {
     "schema_version": 1,
@@ -1021,7 +1021,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -1037,7 +1037,7 @@
     "training_supplier": false,
     "industry": "healthcare",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -1053,7 +1053,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "subscription"
   },
   {
     "schema_version": 1,
@@ -1069,7 +1069,7 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   },
   {
     "schema_version": 1,
@@ -1085,6 +1085,6 @@
     "training_supplier": false,
     "industry": "software",
     "customer": "business",
-    "revenue_model": null
+    "revenue_model": "unknown"
   }
 ]
