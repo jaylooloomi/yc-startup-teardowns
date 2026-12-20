@@ -19,3 +19,21 @@ Refresh after edits with `python tools/opportunities.py --build reports`, then `
 Use `python tools/yc.py status`, `search "customer support"`, `company plyxl`, `compare plyxl operon`, `trends --year 2026` or `opportunities --market taiwan --solo` after the same script prefix. Use --fields slug,company --limit 5 --offset 0 for short company pages. Search covers named batches with supplements and partial Chinese annotations. Market and solo double respective weights. Compare returns aligned source records. Trends cover sampled classifications only.
 
 Use `python tools/yc.py graph atlia` or a topic title to join [hypotheses](data/problems.json), proposed personas, workflows, prototype ideas and [company edges](data/relationships.json). Keyword matches are candidate comparisons only. Model and buyer edges are inferences, unknown means insufficient evidence.
+
+- [startup-discovery](skills/startup-discovery/SKILL.md) — Select startup ideas for a founder with concrete constraints.
+
+- [pain-point-mining](skills/pain-point-mining/SKILL.md) — Identify recurring pain points from sampled companies.
+
+- [competitor-analysis](skills/competitor-analysis/SKILL.md) — Compare potential competitors and substitutes.
+
+- [business-model-analysis](skills/business-model-analysis/SKILL.md) — Assess who pays and how a product charges.
+
+- [taiwan-localization](skills/taiwan-localization/SKILL.md) — Assess a workflow for Taiwan market entry.
+
+- [solo-founder-fit](skills/solo-founder-fit/SKILL.md) — Evaluate solo founder feasibility.
+
+- [opportunity-scoring](skills/opportunity-scoring/SKILL.md) — Rank opportunities and explain sensitivity to scoring assumptions.
+
+- [mvp-planning](skills/mvp-planning/SKILL.md) — Define an MVP for a selected opportunity.
+
+- [market-validation](skills/market-validation/SKILL.md) — Design a falsifiable customer validation experiment.
