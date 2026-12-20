@@ -58,3 +58,11 @@ class Delivery(unittest.TestCase):
         self.assertEqual(mid["annual_twd"]["SOM"], 600000)
         data["assumptions"][0]["capture_pct"] = 101
         self.assertRaises(ValueError, market, data)
+
+    def test_scaffold(self):
+        import subprocess
+        from delivery import scaffold
+        self.b["title"] = "<script>"
+        scaffold(self.b, self.out, "draft")
+        self.assertIn("&lt;script&gt;", (self.out / "index.html").read_text("utf8"))
+        subprocess.run([sys.executable, "-m", "unittest"], cwd=self.out, check=True, timeout=20)

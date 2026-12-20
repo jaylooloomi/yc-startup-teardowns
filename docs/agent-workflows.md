@@ -158,3 +158,7 @@ P29 同時輸出 TASKS.md。可指示 Codex「讀取架構、API 和 TASKS.md，
 ## P32 台灣旅館市場試算
 
 `python tools/decision.py --market sources/market/tw-hotels.json`。以房務交班清單為例，[行政院統計表](https://cpc.ey.gov.tw/File/C0B79F0A91F4A05C?A=C#page=1) 114 年旅館業 3,397 家，假定每家一帳戶，排除民宿。連鎖集中採購可能高估帳戶數。中間情境每月 NT$1,000，假設 40% 適用，能取得其中 5%，團隊最多服務 50 家。逐步向下取整，TAM、SAM、SOM 年化分別為 4,076.4 萬、1,629.6 萬、60 萬元。只有家數來自統計，價格與比例須訪談驗證。其他產業請複製 JSON 更換母數、年度、來源與假設。
+
+## P33 產生可執行骨架
+
+`python tools/brief.py "房務交班清單" --scaffold build/demo`，進入新目錄執行 `python -m unittest`、`python app.py`，開啟 http://127.0.0.1:8765。只提供本機單人新增、核准、撤銷、匯出，資料在 demo.sqlite。特定產業規則需依 TASKS.md 補上。請將私人草案輸出到版本庫外。

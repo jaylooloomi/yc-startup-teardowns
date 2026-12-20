@@ -139,11 +139,15 @@ if __name__ == "__main__":
     dest = parser.add_mutually_exclusive_group()
     dest.add_argument("--output", type=Path)
     dest.add_argument("--spec", type=Path)
+    dest.add_argument("--scaffold", type=Path)
     args = parser.parse_args()
     try:
         b = resolve(args)
         doc = markdown(b)
-        if args.spec:
+        if args.scaffold:
+            from delivery import scaffold
+            scaffold(b, args.scaffold, doc)
+        elif args.spec:
             from delivery import bundle
             bundle(b, args.spec, doc)
         elif args.output:

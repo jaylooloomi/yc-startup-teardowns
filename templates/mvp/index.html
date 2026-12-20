@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>案例複核</title>
+<style>body{max-width:48rem;margin:6vh auto;font:18px/1.7 system-ui;background:#f4f7f5;color:#173d35}input,button,a{padding:.6rem;margin:.4rem}li{overflow-wrap:anywhere}button{background:#135846;color:white;border:0}</style>
+<h1>PRODUCT_TITLE</h1><p>本機原型 · 僅輸入合成資料</p>
+<form><input required maxlength="80" placeholder="案例編號"><input required maxlength="4000" placeholder="待複核內容"><button>新增</button></form>
+<p role="status"></p><ul></ul><a download="approved.json" href="/export">下載已核准 JSON</a>
+<script>
+const [id,content]=document.querySelectorAll('input')
+async function refresh(method='GET',data){
+ const r=await fetch('/cases',{method,headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+ document.querySelector('[role=status]').textContent=r.ok?'':r.status===409?'編號重複':'請檢查輸入'
+ if(!r.ok)return
+ document.querySelector('ul').replaceChildren(...(await r.json()).map(row=>{
+  const li=document.createElement('li'),btn=document.createElement('button')
+  li.textContent=row.id+' · '+row.content
+  btn.textContent=row.approved_at?'撤銷':'核准'
+  btn.onclick=()=>refresh('PATCH',{id:row.id,approve:!row.approved_at})
+  li.append(btn)
+  return li
+ }))
+}
+document.querySelector('form').onsubmit=e=>{e.preventDefault();refresh('POST',{id:id.value,content:content.value})}
+refresh()
+</script></html>

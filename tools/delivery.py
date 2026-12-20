@@ -60,3 +60,17 @@ def bundle(b, path, doc):
                       "前置項目 " + (", ".join(t["depends_on"]) or "無"),
                       "    " + payload.replace("\u2028", " ").replace("\u2029", " ")])
     (path / "TASKS.md").write_text("\n\n".join(cards) + "\n", encoding="utf8")
+
+
+def scaffold(b, path, doc):
+    import html
+    from pathlib import Path
+    bundle(b, path, doc)
+    templates = Path(__file__).resolve().parents[1] / "templates/mvp"
+    for name in ("app.py", "test_app.py", "index.html"):
+        body = (templates / name).read_text("utf8")
+        (path / name).write_text(body.replace("PRODUCT_TITLE", html.escape(b["title"])), encoding="utf8")
+    (path / ".gitignore").write_text("*.sqlite*\n__pycache__/\n", encoding="utf8")
+    (path / "README.md").write_text("Run python -m unittest then python app.py. "
+                                    "Open http://127.0.0.1:8765 with synthetic data only. "
+                                    "See TASKS.md for remaining domain work.\n", encoding="utf8")
