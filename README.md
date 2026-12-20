@@ -69,3 +69,5 @@ See [LICENSE](LICENSE). Author: jaylooloomi · Repo: https://github.com/jayloolo
 [Demand coverage, private shortlists and product briefs](docs/agent-workflows.md) · [PRD](reports/prd-example.md)
 
 [From idea to prototype and validation (P28–P34)](docs/agent-workflows.md#p28-本機-ai-直接生成-prd) · python tools/brief.py --help · python tools/decision.py --help
+
+[Generate a venture plan](docs/agent-workflows.md#p37-整合企劃書) · [Example](reports/venture-example.md) · python tools/venture.py --help

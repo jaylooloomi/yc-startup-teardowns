@@ -102,3 +102,14 @@ class Delivery(unittest.TestCase):
         p["finance"]["new_accounts"] = 5
         self.assertTrue(business(self.b, p)["scenarios"][0]["break_even_note"])
         self.assertRaises(ValueError, business, self.b, dict(p, preferred_model="sales"))
+
+    def test_plan(self):
+        from venture import ROOT, competition, business, plan, read
+        profile = read(ROOT / "docs/founder-example.json")
+        result = dict(competition=competition(self.b), business=business(self.b, profile))
+        self.assertIn("市場母數未知", plan(self.b, result, profile, None))
+        doc = plan(self.b, result, profile, read(ROOT / "sources/market/tw-hotels.json"))
+        self.assertIn("尚缺 2 戶", doc)
+        self.assertIn("單戶貢獻非正", doc)
+        self.assertIn("T6", doc)
+        self.assertEqual(doc, (ROOT / "reports/venture-example.md").read_text("utf8"))

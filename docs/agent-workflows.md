@@ -184,3 +184,11 @@ lte 表示不高於，gte 表示不低於。safe 為人工查核護欄的結果�
 ## P36 月訂閱與損益
 
 `python tools/venture.py "房務交班清單" --profile docs/founder-example.json`。複製範例調整月費、目標月收入、固定成本、變動成本、獲客支出、新增帳戶與月流失率（基點）。損益兩平戶數為固定成本除以每戶月費扣除變動成本、流失率乘獲客單價後的餘額，再向上取整。月結餘按達成目標收入所需戶數試算。未知或無法打平會附原因。
+
+## P37 整合企劃書
+
+```sh
+python tools/venture.py "房務交班清單" --market sources/market/tw-hotels.json --profile docs/founder-example.json --plan build/plan.md
+```
+
+[範例企劃書](../reports/venture-example.md) 整合競品、報價測試、市場情境、同價打平缺口、MVP、PRD 與來源。省略 --profile 使用公開範例假設。省略 --market 會標記市場未知，其他產業請提供相符的 P32 檔案。輸出只建立新檔。私人資料請輸出到版本庫外。

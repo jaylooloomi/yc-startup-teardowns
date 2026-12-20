@@ -59,3 +59,7 @@
 ## P25–P27
 
 [討論證據、個人清單及 PRD](agent-workflows.md) 已整合。所有 100 題有公開討論，含間接案例。個人資料只留本機。
+
+## P28–P37
+
+[操作指南](agent-workflows.md) 涵蓋本機 AI 轉 PRD、規格與任務、決策矩陣、市場試算、原型及驗證回饋。P35–P37 新增競品分析、訂閱定價和[整合企劃書](../reports/venture-example.md)。
