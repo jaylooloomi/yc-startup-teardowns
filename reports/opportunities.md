@@ -1,5 +1,7 @@
 # 台灣小團隊可以先驗證什麼？
 
+[自動評分引擎](../docs/opportunities.md) · [最新驗證排名](../reports/opportunity-ranking.md) · [互動調權](../reports/opportunity-ranking.html)
+
 2026-12-20 · 研究假設。資料來自[680 筆分類](../data/classifications/)與 W27 拆解。以下是編輯推論，未訪談、未收費、未執行實驗。
 
 **先做工廠訂單差異檢查。** 團隊能用虛構訂單快速檢查是否省掉重複輸入。試用者若連欄位對照都無法提供，先停下來釐清流程。暫不做整套 ERP。

@@ -31,6 +31,7 @@ jobs:
           mkdir build
           python tools/research.py report > build/cohorts.md
           python tools/commercial_report.py > build/commercial.md
+          python tools/opportunities.py --build build
           python tools/research.py dashboard --file build/dashboard.html
           case "$SCHEDULE" in
             '45 2 * * 1') period=week ;;

@@ -1,5 +1,7 @@
 # 路线图｜Roadmap
 
+[自動評分引擎](../docs/opportunities.md) · [最新驗證排名](../reports/opportunity-ranking.md) · [互動調權](../reports/opportunity-ranking.html)
+
 依据目前专案状态整理的开发方向，尚未排定时程。架构见 [architecture.md](architecture.md)。
 
 ## 现况（2026-12）
