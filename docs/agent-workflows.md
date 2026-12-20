@@ -35,11 +35,11 @@ python tools/yc.py plan docs/founder-example.json --top 10
 
 ## P11 版本追蹤
 
-`python tools/yc.py track --fields title,status,baseline,rank_gain` 查看最近一次不同快照。完整歷史由 Git 留存，日、週、月工作與推送自動產生 opportunity-changes.json。比較現有排名與第一父系中最近的不同版本，包含新增與移除、分數、公司名單、計價證據筆數及台灣方案價格條件。排名增益為舊名次減新名次。權重或版本不同時不計差值。baseline_local 為 false 表示舊版沒有本地資料。沒有可比歷史時 baseline 為 null。只追蹤專案已更新的公開資料，沒有自動抓取市場報價。
+`python tools/yc.py track --fields title,status,baseline,rank_gain` 查看最近一次不同快照。完整歷史由 Git 留存，可在本機執行 `python tools/tracker.py > opportunity-changes.json`。比較現有排名與第一父系中最近的不同版本，包含新增與移除、分數、公司名單、計價證據筆數及台灣方案價格條件。排名增益為舊名次減新名次。權重或版本不同時不計差值。baseline_local 為 false 表示舊版沒有本地資料。沒有可比歷史時 baseline 為 null。只追蹤專案已更新的公開資料，沒有自動抓取市場報價。
 
 ## P12 研究任務評測
 
-`python tools/benchmark.py --mcp` 以相同十題各自呼叫 CLI 與 MCP，核對 6 項公司資料及 4 項台灣方案資料，包含 unknown 與 null。省略 --mcp 只跑 CLI。輸出每個欄位正確題數、三欄全對的通過率、未通過題號和原因。日常 CI 會將結果存入 research-quality.json。這是固定快照的檢索正確性，無法代表所有研究的正確率。
+`python tools/benchmark.py --mcp` 以相同十題各自呼叫 CLI 與 MCP，核對 6 項公司資料及 4 項台灣方案資料，包含 unknown 與 null。省略 --mcp 只跑 CLI。輸出每個欄位正確題數、三欄全對的通過率、未通過題號和原因。這是固定快照的檢索正確性，無法代表所有研究的正確率。
 
 跨 Agent 比較請分別在隔離環境提供 `python tools/benchmark.py --tasks` 的題目及查詢工具，不提供答案檔。要求按 kind 及 query 找到記錄，回答 field 的值、原始來源與 as_of。每個 Agent 交回一份 UTF-8 JSON，以下為單題格式。
 
@@ -55,4 +55,4 @@ python tools/yc.py plan docs/founder-example.json --top 10
 
 例如「我會 Python，認識會計師，預算五萬元，四週內可以驗證哪些需求？請先比較三個現有題目，再延伸兩個新假設，列出第一位訪談對象、公開依據與放棄條件。」
 
-用 `python tools/yc.py evidence resend` 或 MCP get_evidence 查核 [計費證據](../reports/coverage.md)。更新後依序執行 `python tools/opportunities.py --build reports`、`python tools/agent_index.py`、`python tools/studio.py`。CI 會檢查網站同步並附上 index.html。
+用 `python tools/yc.py evidence resend` 或 MCP get_evidence 查核 [計費證據](../reports/coverage.md)。更新後依序執行 `python tools/opportunities.py --build reports`、`python tools/agent_index.py`、`python tools/studio.py`。可用 `python tools/studio.py --check` 在本機檢查網站同步。

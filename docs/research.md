@@ -36,9 +36,9 @@ python tools/research.py compare --file review.csv
 
 匯出到全新檔案，只交付 CSV 與判斷規則給另一位評審。review 欄填 infrastructure、application、other 或 unknown。雙方使用相同樣本與證據日期，無法復原的頁面記錄差異。比對時使用和匯出時一致的篩選與資料版本。缺漏、重複或額外樣本都會中止。矩陣列為原判，欄為複核。每批一致率至少 85% 且基礎設施分歧率不超過 5% 才達門檻。輸出不會修改原判。測試中的模擬答案不代表複核結果。
 
-## 自動報告
+## 本機報告
 
-[GitHub Actions](../.github/workflows/research.yml) 在 main 推送、PR、手動觸發及排程時執行檢查。台北時間每日 10:30 彙整當日、週一 10:45 彙整前七天、每月一日 11:00 彙整上個月。下載 research artifact 取得批次統計、最新 HTML 及雷達摘要，保留 30 天。工作流只有讀取權，不自動改寫資料。
+日報、週報及月報均由本機指令按需產生。
 
 ```sh
 python tools/radar_digest.py --period day
