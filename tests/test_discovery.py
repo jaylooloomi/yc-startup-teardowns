@@ -47,3 +47,47 @@ class Discovery(unittest.TestCase):
         self.assertEqual(set(concepts), {t["title"] for t in read("opportunity-rules.json")["topics"]})
         self.assertEqual({c["sector"] for c in concepts.values()}, set(read("transfer-sectors.json")))
         self.assertEqual({c["pattern"] for c in concepts.values()}, set(read("idea-patterns.json")))
+
+    def test_public_signals(self):
+        from datetime import date
+        rows = query("demand", "*", "--limit", "100")
+        self.assertEqual(len(rows), 100)
+        archive = json.loads((ROOT / "sources/demand/discussions.json").read_text(encoding="utf8"))
+        self.assertEqual(sum(r["total_threads"] for r in rows), len(archive["items"]))
+        self.assertTrue(any(r["evidence"] == "unknown" for r in rows))
+        for row in rows:
+            self.assertEqual(row["total_threads"], len({s["url"] for s in row["signals"]}))
+            for signal in row["signals"]:
+                self.assertLessEqual(date.fromisoformat(signal["date"]), date.fromisoformat(row["as_of"]))
+        self.assertEqual(query("demand", "客服工單分流")[0]["direct_threads"], 2)
+        self.assertEqual(query("demand", "房務交班清單")[0]["evidence"], "indirect")
+
+    def test_duplicates(self):
+        rows = query("dedup", "住客特殊需求・收件預檢|住客特殊需求 收件預檢|客訴|zzzzqqqq")
+        self.assertEqual([i["status"] for i in rows], ["existing", "duplicate", "review", "unmatched"])
+        self.assertEqual(query("dedup", "客訴|客人抱怨")[1]["related_inputs"], ["客訴"])
+        pairs = query("dedup", "*", "--limit", "100")
+        self.assertTrue(pairs)
+        for p in pairs:
+            self.assertNotEqual(p["left"], p["right"])
+            self.assertEqual(p["left"].split("・")[1], p["right"].split("・")[1])
+            self.assertTrue(p["reasons"])
+
+    def test_review(self):
+        row = query("review", "客服工單分流")[0]
+        self.assertGreater(row["direct_alternatives"], 0)
+        self.assertTrue(row["overlap"])
+        self.assertTrue(all(r["test"] and r["reject_if"] for r in row["risks"]))
+        self.assertEqual(query("review", "住客特殊需求・新人演練")[0]["title"], "房務交班清單")
+        self.assertEqual(query("review", "zzzzqqqq"), [])
+
+    def test_negative_scenario(self):
+        import tempfile
+        profile = json.loads((ROOT / "docs/founder-example.json").read_text())
+        profile["price_twd"] = 1
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "negative.json"
+            path.write_text(json.dumps(profile))
+            case = query("plan", str(path), "--top", "1")[0]["countercase"]
+            self.assertEqual(case["status"], "pause_economics")
+            self.assertEqual(case["risks"][-1]["key"], "economics")

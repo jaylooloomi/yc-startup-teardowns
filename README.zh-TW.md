@@ -59,3 +59,5 @@ MIT 授權：可自由使用、修改與商用，只要附上作者與來源連�
 [P9–P12 · Finance, founder fit, change tracking and evaluation](docs/agent-workflows.md) · [Example profile](docs/founder-personalized.json)
 
 [搜尋痛點、延伸 500 個提案、跨 24 個領域移植工作方式](docs/agent-workflows.md) · `python tools/yc.py ideas "hotel handover" --top 5`
+
+[公開討論、點子去重與反證測試](reports/demand.md) · `python tools/yc.py review "客服工單分流"`

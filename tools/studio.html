@@ -69,11 +69,19 @@ function draw(r){
  const surplus=contribution===null?null:accounts*contribution-num('fixed_monthly_twd');
  const results={'目標戶數':accounts,'損平戶數':contribution>0?Math.ceil(num('fixed_monthly_twd')/contribution):null,'單戶獲客成本':cac,'單戶毛利 LTV':churn?gross/churn:null,'達標月餘額':surplus,'含開發費回收月數':surplus>0&&cac!=null?Math.ceil((r.assumed_cash_twd+accounts*cac)/surplus):null};
  const offers=r.local_competition.candidates;
- const prompt=`我想在台灣單人創業，預算 NT$${num('budget')}，開發期 ${num('weeks')} 週，月費假設 NT$${price}，目標月營收 NT$${num('target_mrr_twd')}。技能 ${$('skill').value||'未填'}，認識 ${$('contacts').value||'未填'}，興趣 ${$('interests').value||'未填'}，產業 ${$('industry').value||'未填'}。請從「${r.title}」的痛點「${r.hypothesis}」延伸 5 個不同的創業點子。參考 ${r.references.slice(0,3).map(x=>x.yc).join('、')} 和 ${offers.map(o=>o.name+' '+o.source).join('、')}。逐題區分證據、推論、未知，列出目標付費者、現行替代方案、最小原型、如何接觸首位客戶及七天內的放棄門檻。最後挑一題說明理由。`;
+ const prompt=`我想在台灣單人創業，預算 NT$${num('budget')}，開發期 ${num('weeks')} 週，月費假設 NT$${price}，目標月營收 NT$${num('target_mrr_twd')}。技能 ${$('skill').value||'未填'}，認識 ${$('contacts').value||'未填'}，興趣 ${$('interests').value||'未填'}，產業 ${$('industry').value||'未填'}。請從「${r.title}」的痛點「${r.hypothesis}」延伸 5 個不同的創業點子。參考 ${r.references.slice(0,3).map(x=>x.yc).join('、')} 和 ${offers.map(o=>o.name+' '+o.source).join('、')}。逐題區分證據、推論、未知，列出目標付費者、現行替代方案、最小原型、如何接觸首位客戶及七天內的放棄門檻。請檢查功能重疊與失敗原因，最後挑一題說明理由。可參照公開討論：${r.countercase.demand.signals.map(s=>s.url).join("、")||"尚未收錄"}。`;
  const link=(url,label)=>/^https:\/\//.test(url)?`<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(label)} ↗</a>`:esc(label);
  return `<div class="banner"><small>驗證優先分 ／ 100</small><div class="row"><h2>${esc(r.title)}</h2><b class="score">${r.score}</b></div>
  <p>${esc(r.hypothesis)}</p><small>${esc(r.user)}　·　預估 ${r.estimated_person_days} 人日　·　開發現金 NT$ ${fmt(r.assumed_cash_twd)}</small></div>
  <section><h3>先驗證一個工作流程</h3><p>${esc(r.proposed_mvp)}。對照方式為${esc(r.baseline)}。</p><p class="hint">${esc(r.acquisition)}。${esc(r.success)}。</p><small>${esc(r.stop)}</small></section>
+ <details open id="signals"><summary>公開需求訊號 · ${r.countercase.demand.total_threads} 串討論</summary>
+ <p><small>直接相關 ${r.countercase.demand.direct_threads} 串。使用者地區及購買意願未確認。</small></p>
+ ${r.countercase.demand.signals.map(s=>`<p>${link(s.url,s.forum)}　${s.date} · ${({direct:'直接相關',adjacent:'相鄰情境',alternative:'已有替代方案'})[s.kind]}<br>${esc(s.summary)}</p>`).join('')||'尚未收錄相關討論，需求仍待訪談確認。'}</details>
+ <details id="counter"><summary>先找出可能失敗的原因</summary>
+ <p class="hint" id="economics">${surplus===null?'成本資料不足，請補上獲客資料。':surplus<=0?'目標營收下每月餘額未轉正，先暫停開發並重估成本。':'示例情境有正餘額，仍需確認實際成交。'}</p>
+ <h3>相似題目</h3><p>${r.countercase.overlap.map(esc).join('、')||'未達重疊門檻，仍需人工複核。'}</p>
+ ${r.countercase.risks.filter(x=>x.key!=='economics').map(x=>`<p><b>${esc(x.concern)}</b><br>${esc(x.test)}<br><small>${esc(x.reject_if)}</small></p>`).join('')}
+ <small>測試尚未執行。未達樣本數時不下結論。</small></details>
  <section><h3>從這個痛點延伸 5 個提案</h3>
  ${r.ideas.map(i=>`<details><summary>${esc(i.title)}</summary><p>${esc(i.mvp)}</p><small>${esc(i.test)} ${esc(i.stop)}</small></details>`).join('')}
  </section>

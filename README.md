@@ -61,3 +61,5 @@ See [LICENSE](LICENSE). Author: jaylooloomi · Repo: https://github.com/jayloolo
 [P9–P12 · Finance, founder fit, change tracking and evaluation](docs/agent-workflows.md) · [Example profile](docs/founder-personalized.json)
 
 [Search pain points, generate ideas and adapt workflows across 24 sectors](docs/agent-workflows.md) · `python tools/yc.py ideas "hotel handover" --top 5`
+
+[Demand evidence and rejection tests](reports/demand.md) · `python tools/yc.py review "客服工單分流"`

@@ -64,6 +64,9 @@
       "semantic",
       "ideas",
       "transfer",
+      "demand",
+      "dedup",
+      "review",
       "evidence"
     ],
     "input": "CLI arguments",
