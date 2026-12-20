@@ -41,6 +41,7 @@ class Expansion(unittest.TestCase):
         doc = (ROOT / "docs/index.html").read_text(encoding="utf8")
         rows = json.loads(doc.split("const {rows,profile}=")[1].split(";\n")[0])["rows"]
         self.assertEqual(len(rows), 100)
+        self.assertEqual(len({idea["title"] for r in rows for idea in r["ideas"]}), 500)
         self.assertTrue(all(r["local_competition"]["candidates"] for r in rows))
         raw = subprocess.check_output([sys.executable, "tools/yc.py", "evidence", "resend"], cwd=ROOT)
         self.assertIn("https://resend.com/pricing", json.loads(raw)["items"][0]["pages"])

@@ -29,3 +29,21 @@ class Discovery(unittest.TestCase):
             self.assertEqual(i["status"], "proposed")
             self.assertTrue(i["examples"] and i["alternatives"] and i["stop"])
         self.assertFalse(query("ideas", "zzzzqqqq"))
+
+    def test_transfer(self):
+        items = query("transfer", "房務交班清單", "診所")
+        self.assertTrue(items)
+        for item in items:
+            self.assertEqual(item["source_sector"], "旅宿")
+            self.assertEqual(item["target_sector"], "醫療")
+            self.assertTrue(item["source_examples"] and item["target_examples"])
+            self.assertIn("合成", item["constraint"])
+
+    def test_concept_coverage(self):
+        data = ROOT / "data"
+        def read(name):
+            return json.loads((data / name).read_text(encoding="utf8"))
+        concepts = read("concepts.json")
+        self.assertEqual(set(concepts), {t["title"] for t in read("opportunity-rules.json")["topics"]})
+        self.assertEqual({c["sector"] for c in concepts.values()}, set(read("transfer-sectors.json")))
+        self.assertEqual({c["pattern"] for c in concepts.values()}, set(read("idea-patterns.json")))

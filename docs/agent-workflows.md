@@ -56,3 +56,19 @@ python tools/yc.py plan docs/founder-example.json --top 10
 例如「我會 Python，認識會計師，預算五萬元，四週內可以驗證哪些需求？請先比較三個現有題目，再延伸兩個新假設，列出第一位訪談對象、公開依據與放棄條件。」
 
 用 `python tools/yc.py evidence resend` 或 MCP get_evidence 查核 [計費證據](../reports/coverage.md)。更新後依序執行 `python tools/opportunities.py --build reports`、`python tools/agent_index.py`、`python tools/studio.py`。可用 `python tools/studio.py --check` 在本機檢查網站同步。
+
+## P16–P18 從痛點找新題目
+
+下載 [創業選題室](index.html) 後直接開啟，搜尋「客人抱怨」，展開提案或選另一個產業。選擇目標後，複製提問會帶入移植方向。網站以題目、角色、同義詞與公司 slug 篩選，仍按創業條件排序。CLI 和 MCP 依查詢相關度排序。
+
+```sh
+python tools/yc.py semantic "客人抱怨沒人處理" --fields title,pain,matched,examples
+python tools/yc.py ideas "飯店換班" --top 5
+python tools/yc.py transfer "房務交班清單" "診所" --fields title,mvp,constraint,test
+```
+
+- semantic / semantic_search：以[雙語概念表](../data/concepts.json)將口語詞連回 100 個主題。中文雙字、英文單字按文件頻率加權，另加完整詞組、公司名及題名分數。不呼叫模型，對詞表外的比喻、否定及長句未必準確。examples 最多三筆，僅限已連到題目的公司。查其他公司請用 search。relevance 為相對相關度，priority 是原始研究優先分。
+- ideas / generate_ideas：依[工作方式](../data/idea-patterns.json)和五種介入時機組合提案。輸入完整題名可得該題五個版本。模糊查詢最多取五個接近的題目。測試是提案，未證實新穎性、需求或付費。使用者和預算決策人可能不同。
+- transfer / transfer_pattern：採用首個搜尋結果的工作方式，搭配[24 個目標領域](../data/transfer-sectors.json)之一。排除同領域和已有相同工作方式的題目，若沒有合適組合則回傳空陣列。請檢查兩邊的公司和替代方案，確認承辦人、識別碼和責任界線可對應。兩端案例是靈感來源，沒有聲稱這些公司已經實作移植方案。
+
+維護時以題名連回 opportunity-rules.json。變更概念表後執行 `python tools/studio.py`、`python tools/agent_index.py` 及本機測試。可用 `python -m unittest discover -s tests -p test_discovery.py` 單獨檢查。MCP 的三個新工具 limit 預設 5，最多 20 筆。

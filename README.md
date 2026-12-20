@@ -59,3 +59,5 @@ See [LICENSE](LICENSE). Author: jaylooloomi · Repo: https://github.com/jayloolo
 [Founder scenarios and CLI examples](docs/agent-workflows.md) — `python tools/yc.py plan docs/founder-example.json --top 10`
 
 [P9–P12 · Finance, founder fit, change tracking and evaluation](docs/agent-workflows.md) · [Example profile](docs/founder-personalized.json)
+
+[Search pain points, generate ideas and adapt workflows across 24 sectors](docs/agent-workflows.md) · `python tools/yc.py ideas "hotel handover" --top 5`

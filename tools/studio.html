@@ -29,7 +29,7 @@ section{margin:20px 0}.stats div{border-radius:10px;padding:13px;background:#f2f
 <small>基本偏好為 B2B 訂閱制。技能與客群等每項占 7.5%，未填保留原分。可用頓號分隔多個詞。</small></details>
 <details><summary>02　財務假設　<small>月費、目標營收、成本與流失率</small></summary><div class="fields" id="money"></div></details></form>
 <div id="error" role="alert"></div>
-<div class="grid"><aside class="card"><div class="row"><h3>機會排名</h3><small id="count" aria-live="polite"></small></div><input type="search" id="q" aria-label="搜尋題目" placeholder="搜尋題目、角色或痛點"><div id="list"></div></aside><div class="card" id="detail"></div></div>
+<div class="grid"><aside class="card"><div class="row"><h3>機會排名</h3><small id="count" aria-live="polite"></small></div><input type="search" id="q" aria-label="搜尋題目" placeholder="試試：帳對不起來、客人抱怨"><div id="list"></div></aside><div class="card" id="detail"></div></div>
 <footer><small>2026-12-20 資料快照 · 排名代表驗證優先序。財務數字為假設，未含稅及未列成本。未確認的計費及市場需求請另外查核。此頁不傳送個人資料。</small></footer></main>
 <script>
 const {rows,profile}=/*PUBLIC*/;
@@ -55,7 +55,7 @@ function update(){
  const valid=$('settings').checkValidity();
  $('error').textContent=valid?'':'請檢查預算、週數或財務欄位，金額使用整數，流失基點介於 0 與 10,000。';
  const q=$('q').value.trim().toLowerCase();
- active=valid?rows.filter(r=>r.assumed_cash_twd<=num('budget')&&r.estimated_person_days<=5*num('weeks')&&[r.title,r.user,r.hypothesis].join(' ').toLowerCase().includes(q)).map(match).sort((a,b)=>b.score-a.score||(a.title<b.title?-1:1)):[];
+ active=valid?rows.filter(r=>r.assumed_cash_twd<=num('budget')&&r.estimated_person_days<=5*num('weeks')&&([r.title,r.user,r.hypothesis].join(' ').toLowerCase().includes(q)||r.concept.terms.some(t=>q.includes(t))||r.references.some(x=>x.slug===q))).map(match).sort((a,b)=>b.score-a.score||(a.title<b.title?-1:1)):[];
  $('count').textContent=active.length+' / '+rows.length;
  if(!active.some(r=>r.title===selected))selected=active[0]?.title;
  $('list').innerHTML=active.map((r,i)=>`<button data-i="${i}" class="${r.title===selected?'current':''}" aria-pressed="${r.title===selected}"><small>${String(i+1).padStart(2,'0')}</small><span>${esc(r.title)}<small>${esc(r.user)} · ${r.estimated_person_days} 人日</small></span><strong>${r.score}</strong></button>`).join('');
@@ -74,6 +74,11 @@ function draw(r){
  return `<div class="banner"><small>驗證優先分 ／ 100</small><div class="row"><h2>${esc(r.title)}</h2><b class="score">${r.score}</b></div>
  <p>${esc(r.hypothesis)}</p><small>${esc(r.user)}　·　預估 ${r.estimated_person_days} 人日　·　開發現金 NT$ ${fmt(r.assumed_cash_twd)}</small></div>
  <section><h3>先驗證一個工作流程</h3><p>${esc(r.proposed_mvp)}。對照方式為${esc(r.baseline)}。</p><p class="hint">${esc(r.acquisition)}。${esc(r.success)}。</p><small>${esc(r.stop)}</small></section>
+ <section><h3>從這個痛點延伸 5 個提案</h3>
+ ${r.ideas.map(i=>`<details><summary>${esc(i.title)}</summary><p>${esc(i.mvp)}</p><small>${esc(i.test)} ${esc(i.stop)}</small></details>`).join('')}
+ </section>
+ <section><label>將「${esc(r.concept.pattern)}」移植到另一個產業<select id="transfer"><option value="">選擇目標產業</option>${[...new Set(rows.filter(t=>t.concept.sector!==r.concept.sector&&t.concept.pattern!==r.concept.pattern).map(t=>t.concept.sector))].map(s=>`<option>${esc(s)}</option>`).join('')}</select></label>
+ <div id="adapted"></div></section>
  <div class="row"><h3>用 Agent 延伸 5 個點子</h3><button id="copy" class="primary">複製提問</button></div><textarea aria-label="可編輯的 Agent 提問" id="prompt">${esc(prompt)}</textarea>
  <section><h3>每月財務試算 · NT$</h3><div class="stats">${Object.entries(results).map(([k,v])=>`<div><small>${k}</small><b>${fmt(v)}</b></div>`).join('')}</div>
  <small>假設立即達標並持續補回流失客戶。— 代表缺資料或無法回收。展開上方財務假設調整。</small></section>
@@ -82,6 +87,17 @@ function draw(r){
  <details open><summary>台灣案例與可比較工具 · ${offers.length}</summary>${offers.map(o=>`<p>${link(o.source,o.name)} · ${({direct:'功能重疊',adjacent:'相鄰工具',substitute:'替代流程'})[o.relation]} ${o.scope==='localized_reference'?'／國際工具參考':''}<br>${esc(o.feature)}<br><small>${o.price_twd?'NT$ '+fmt(o.price_twd)+' '+esc(o.terms):'價格未查證'}</small></p>`).join('')}</details>
  <details><summary>YC 候選案例 · ${r.references.length} 家，${r.priced} 家有計價依據</summary>${r.references.map(x=>`<p>${link(x.yc,x.slug)} · ${esc(x.inferred_model||'unknown')} ${x.commercial_pages.map(u=>link(u,'來源')).join(' ')}</p>`).join('')}</details>`;
 }
+$('detail').onchange=e=>{
+ if(e.target.id!=='transfer')return;
+ const src=active.find(t=>t.title===selected),[action,output,stop]=src.concept.operation;
+ const targets=rows.filter(r=>r.concept.sector===e.target.value&&r.concept.pattern!==src.concept.pattern);
+ $('adapted').innerHTML=targets.map(t=>`<details><summary>${esc(t.concept.subject+'・'+output)}</summary>
+ <p>用${esc(t.concept.constraints.key)}辨識案件。${esc(action)}，交由${esc(t.user)}複核。</p>
+ <p>${esc(t.concept.constraints.guard)}。若${esc(stop)}，立即停止。</p>
+ <small>以 10 筆合成資料測試，3 人中至少 2 人省時 25% 且正確率不降。參考案例：${t.references.slice(0,3).map(x=>`<a href="${esc(x.yc)}" target="_blank" rel="noopener">${esc(x.slug)}</a>`).join('、')}</small></details>`).join('');
+ const box=$('prompt');box.value=box.defaultValue+(targets.length?' 這次請將來源流程的「'+src.concept.pattern+'」移植到'+e.target.value+'，逐題列出不能照搬的規則。':'');
+ $('copy').textContent='複製提問';
+};
 $('list').onclick=e=>{const b=e.target.closest('button');if(b){selected=active[b.dataset.i].title;update();if(innerWidth<781)$('detail').scrollIntoView()}};
 $('detail').onclick=async e=>{if(e.target.id!=='copy')return;const box=$('prompt');try{await navigator.clipboard.writeText(box.value);e.target.textContent='已複製'}catch{box.select();e.target.textContent=document.execCommand('copy')?'已複製':'已選取，請手動複製'}};
 function refresh(){selected='';$('list').scrollTop=0;update()}

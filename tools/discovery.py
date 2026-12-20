@@ -113,3 +113,42 @@ def generate(query):
                 seen.add(item["title"])
                 results.append(item)
     return results
+
+
+@lru_cache(maxsize=1)
+def sectors():
+    return read(DATA / "transfer-sectors.json")
+
+
+def transfer(source, target):
+    """Move a mechanism into a different sector and preserve both sets of references."""
+    seeds = retrieve(source)
+    if not seeds:
+        return []
+    sectors_found = [name for name, cfg in sectors().items()
+                     if normalize(target) in {normalize(x) for x in [name, *cfg["aliases"]]}]
+    if not sectors_found:
+        raise ValueError("Target sector: " + "、".join(sectors()))
+    sector = sectors_found[0]
+    src = seeds[0]
+    if sector == src["sector"]:
+        raise ValueError("請選擇不同於來源的目標產業")
+    cfg = sectors()[sector]
+    action, output, stop = read(DATA / "idea-patterns.json")[src["pattern"]]
+    results = []
+    for row, _, _, refs in catalog()[0]:
+        if row["sector"] != sector or row["pattern"] == src["pattern"]:
+            continue
+        title = row["subject"] + "・" + output
+        results.append(dict(title=title, status="proposed", source_topic=src["title"],
+                            source_sector=src["sector"], target_sector=sector, target_topic=row["title"],
+                            user=row["user"], hypothesis=row["pain"], mechanism=src["pattern"],
+                            mvp=f"將{src['subject']}換成{row['subject']}，用{cfg['key']}辨識案件。{action}，交由{row['user']}複核。",
+                            constraint=cfg["guard"], risk="若目標流程缺少穩定識別碼或負責人，先放棄自動化。",
+                            test=f"7 天內邀請 3 位{row['user']}交替用現行方式及{output}處理各 10 筆合成案例。至少 2 人省時 25% 且正確率不降。",
+                            stop=f"出現「{stop}」立即停測。資料不足則不判定。",
+                            source_examples=src["examples"], target_examples=[
+                                dict(slug=c["slug"], url=c["source"]) for c in refs[:3]],
+                            alternatives=[o["source"] for o in offers() if row["title"] in o["topics"]],
+                            as_of=row["as_of"]))
+    return results

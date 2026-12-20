@@ -57,3 +57,5 @@ MIT 授權：可自由使用、修改與商用，只要附上作者與來源連�
 [Founder scenarios and CLI examples](docs/agent-workflows.md) — `python tools/yc.py plan docs/founder-example.json --top 10`
 
 [P9–P12 · Finance, founder fit, change tracking and evaluation](docs/agent-workflows.md) · [Example profile](docs/founder-personalized.json)
+
+[搜尋痛點、延伸 500 個提案、跨 24 個領域移植工作方式](docs/agent-workflows.md) · `python tools/yc.py ideas "hotel handover" --top 5`

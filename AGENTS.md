@@ -53,3 +53,5 @@ See [P9–P12](docs/agent-workflows.md) for finance, personal ranking, tracking 
 ## Brainstorming
 
 For ideation start with [startup discovery](skills/startup-discovery/SKILL.md). Run `python tools/yc.py plan docs/founder-example.json --top 5 --fields title,hypothesis,user,priority`. Ask for constraints only if needed. Compare against local alternatives, check `python tools/yc.py evidence resend` for billing provenance, and distinguish ranked topics from new ideas. Return a target buyer, first interview and rejection criterion for each idea. [Idea studio](docs/index.html) generates a prompt locally. Regenerate it last with `python tools/studio.py`.
+
+Use [offline ideation](docs/agent-workflows.md) for brainstorming. Start with `python tools/yc.py semantic "hotel handover"`, then `python tools/yc.py ideas "房務交班清單"` or `python tools/yc.py transfer "房務交班清單" "診所"`. Cite both source and target examples. Distinguish proposed adaptations from company claims. MCP exposes semantic_search, generate_ideas and transfer_pattern.
