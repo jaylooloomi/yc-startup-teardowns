@@ -56,7 +56,8 @@
       "trends",
       "opportunities",
       "graph",
-      "plan"
+      "plan",
+      "coverage"
     ],
     "input": "CLI arguments",
     "output": "JSON by default",

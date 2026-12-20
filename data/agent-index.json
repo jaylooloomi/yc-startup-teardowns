@@ -12,6 +12,12 @@
     "2026-12-20",
     "W27 manifest only"
   ],
+  "coverage": [
+    "data/coverage-2022-26.json",
+    3189,
+    "2026-12-20",
+    "2022–26 sample plus machine inference"
+  ],
   "sample": [
     "data/classifications",
     680,

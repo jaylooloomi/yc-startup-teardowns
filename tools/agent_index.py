@@ -20,6 +20,7 @@ def outputs():
         "schema_version": 1,
         "catalog": ["data/catalog/index.json", catalog["total"], catalog["as_of"], "historical listings"],
         "reviewed": ["sources/yc/W27/manifest.json", len(reviewed["sources"]), reviewed["as_of"], "W27 manifest only"],
+        "coverage": ["data/coverage-2022-26.json", len(read(DATA / "coverage-2022-26.json")), "2026-12-20", "2022–26 sample plus machine inference"],
         "sample": ["data/classifications", len(rows), max(r["as_of"] for r in rows), "inferred company labels"],
         "topics": ["reports/opportunity-ranking.json", len(ranking["topics"]), ranking["as_of"], "research priorities"],
         "teardowns": ["data/index.json", len(read(DATA / "index.json")), None, "authored analyses"],

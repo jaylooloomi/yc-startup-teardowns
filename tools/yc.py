@@ -4,14 +4,15 @@ import json
 import sys
 from collections import Counter
 
+from coverage_yc import expanded
 from opportunities import CONFIG, rank
 from research import DATA, read, records, roster
 
-COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan"]
+COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage"]
 
 
 def directory():
-    sample = {(r["batch"], r["slug"]): r for r in records()}
+    sample = {(r["batch"], r["slug"]): r for r in expanded()}
     for b in read(DATA / "catalog/index.json")["batches"]:
         batch = b["batch"]
         for slug, row in roster(batch).items():
@@ -54,6 +55,8 @@ def search(query):
 
 def run(a):
     cmd = a.command
+    if cmd == "coverage":
+        return read(DATA / "coverage-2022-26.json")
     if cmd == "graph":
         key = a.args[0]
         links = read(DATA / "relationships.json")
