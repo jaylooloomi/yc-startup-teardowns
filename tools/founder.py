@@ -2,8 +2,9 @@
 import math
 
 from graph import NEEDS
-from research import ROOT, read, records
-from yc import topics
+from research import ROOT, read
+from coverage_yc import expanded as records
+from yc import competitors, topics
 
 BUYERS = {"B2B": "business", "B2C": "consumer", "B2G": "government", "mixed": "mixed"}
 
@@ -17,7 +18,7 @@ def plans(profile):
         raise ValueError("expected Taiwan and B2B/B2C/B2G/mixed")
     buyer = BUYERS[profile["preferred_customer"]]
     model = profile.get("preferred_model")
-    if model not in {r["revenue_model"] for r in rows.values()} - {"unknown"}:
+    if model not in {r["revenue_model"] for r in rows.values()} - {"unknown", None}:
         raise ValueError("unknown preferred_model")
     archive = read(ROOT / "sources/commercial/2026-12-20.json")
     evidence = {r["slug"]: r["pages"] for r in archive["items"]}
@@ -26,7 +27,7 @@ def plans(profile):
     result = []
     for t in topics(True, profile["team_size"] == 1):
         title = t["title"]
-        user, need = NEEDS.get(title, ("unknown", "unknown"))
+        user, need = NEEDS.get(title, (t.get("user"), t.get("problem")))
         days = 5 + 3 * (5 - t["ease"]) + 2 * (5 - t["solo"])
         cash = 3000 + days * 1000
         if days > 5 * profile["development_weeks"] * profile["team_size"] or cash > profile["budget_twd"]:
@@ -37,10 +38,12 @@ def plans(profile):
         references = [dict(slug=r["slug"], yc=r["source_url"], as_of=r["as_of"],
                            inferred_buyer=r["customer"], inferred_model=r["revenue_model"],
                            commercial_pages=evidence.get(r["slug"], [])) for r in peers]
+        local = competitors(title)
         result.append(dict(title=title, priority=priority, base_score=t["score"], weights=t["weights"],
                            matched_signals=fit, signals_possible=2 * len(peers), priced=t["priced"],
                            hypothesis=need, user=user, references=references,
-                           local_competition=dict(status="unknown", substitute=t["baseline"],
+                           local_competition=dict(status="candidates" if local else "unknown",
+                                                  candidates=local, substitute=t["baseline"],
                                                   check=f"向{user}查核兩個現用台灣工具的月費、繁中支援及切換成本"),
                            proposed_mvp=t["task"], baseline=t["baseline"],
                            implementation="離線 Python 原型，合成輸入，人工確認後匯出 CSV，不接正式系統",

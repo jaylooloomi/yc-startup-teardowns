@@ -4,14 +4,15 @@ import json
 import sys
 from collections import Counter
 
+from coverage_yc import expanded
 from opportunities import CONFIG, rank
 from research import DATA, read, records, roster
 
-COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan"]
+COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage", "taiwan"]
 
 
 def directory():
-    sample = {(r["batch"], r["slug"]): r for r in records()}
+    sample = {(r["batch"], r["slug"]): r for r in expanded()}
     for b in read(DATA / "catalog/index.json")["batches"]:
         batch = b["batch"]
         for slug, row in roster(batch).items():
@@ -26,13 +27,19 @@ def company(slug):
     return hits[0]
 
 
+def competitors(query=""):
+    archive = read(DATA.parent / "sources/taiwan/2026-12-20.json")
+    return [dict(row, as_of=archive["as_of"]) for row in archive["items"]
+            if any(query.casefold() in v.casefold() for v in [row["name"], *row["topics"]])]
+
+
 def topics(taiwan=False, solo=False):
     config = read(CONFIG)
     if taiwan:
         config["weights"]["taiwan"] *= 2
     if solo:
         config["weights"]["solo"] *= 2
-    return [dict(t, weights=config["weights"]) for t in rank(records(), config)["topics"]]
+    return [dict(t, weights=config["weights"]) for t in rank(expanded(), config)["topics"]]
 
 
 def trends(year):
@@ -54,6 +61,10 @@ def search(query):
 
 def run(a):
     cmd = a.command
+    if cmd == "taiwan":
+        return competitors(a.args[0])
+    if cmd == "coverage":
+        return read(DATA / "coverage-2022-26.json")
     if cmd == "graph":
         key = a.args[0]
         links = read(DATA / "relationships.json")
@@ -87,7 +98,7 @@ def main():
     p.add_argument("--offset", type=int, default=0)
     p.add_argument("--fields", help="comma-separated keys")
     a = p.parse_args()
-    if len(a.args) != {"plan": 1, "graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
+    if len(a.args) != {"taiwan": 1, "plan": 1, "graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
         p.error("wrong number of arguments")
     if not 1 <= a.limit <= 100 or a.offset < 0:
         p.error("limit must be 1..100 and offset nonnegative")

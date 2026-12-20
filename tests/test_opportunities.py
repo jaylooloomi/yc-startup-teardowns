@@ -32,7 +32,9 @@ class OpportunityTests(unittest.TestCase):
         self.assertEqual(len(self.rows), len(r["companies"]))
         self.assertNotIn("aviern", members)
         self.assertEqual([o.space(n) for n in (2, 3, 6, 11, 21)], [5, 4, 3, 2, 1])
-        self.assertEqual(r["topics"][0]["score"], 85)
+        self.assertEqual(len(r["topics"]), 100)
+        self.assertEqual(len(self.rows), 3223)
+        self.assertTrue(all(t["members"] for t in r["topics"]))
         self.config["weights"] = dict.fromkeys(o.KEYS, 0)
         self.config["weights"]["taiwan"] = 100
         custom = o.rank(self.rows, self.config)

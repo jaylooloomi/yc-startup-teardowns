@@ -6,11 +6,14 @@ from pathlib import Path
 from statistics import mean
 
 if __package__:
-    from .research import ROOT, read, records
+    from .research import ROOT, read
+    from .coverage_yc import expanded as records
 else:
-    from research import ROOT, read, records
+    from research import ROOT, read
+    from coverage_yc import expanded as records
 
 CONFIG = ROOT / "data/opportunity-rules.json"
+SIGNALS = read(ROOT / "sources/topic-signals.json")
 KEYS = ("ease", "payment", "space", "taiwan", "solo")
 HARD = ("機器人", "晶片", "火箭", "衛星", "無人機", "貨運飛機", "藥物", "疫苗", "基因", "硬體", "半導體")
 
@@ -43,6 +46,11 @@ def assign(row, topics):
     if any(word in text for word in HARD):
         return None, "涉及實體設備或生醫研發", 1, 1
     for t in topics:
+        if t.get("match_source"):
+            title, word = SIGNALS.get(row["slug"], (None, None))
+            if title == t["title"] and word in t["keywords"].split("|"):
+                return t, word, t["ease"], t["solo"]
+            continue
         if t["industries"] and row["industry"] not in t["industries"]:
             continue
         for word in t["keywords"].split("|"):

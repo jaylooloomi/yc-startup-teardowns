@@ -1,6 +1,6 @@
 # YC 新創拆解｜給 Agent 用的研究工具
 
-<!-- agent-stats --> catalog 6417 · reviewed 9 · sample 680 · topics 16 · teardowns 17 · W27 union 34
+<!-- agent-stats --> catalog 6417 · reviewed 9 · taiwan 16 · coverage 3189 · sample 680 · topics 100 · teardowns 17 · W27 union 34
 
 [Agent guide](llms.txt)
 

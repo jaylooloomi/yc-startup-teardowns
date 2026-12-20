@@ -3,8 +3,9 @@ from itertools import islice
 
 from mcp.server.fastmcp import FastMCP
 
-from research import DATA, ROOT, read, records
-from yc import company, search, topics, trends
+from research import DATA, ROOT, read
+from coverage_yc import expanded as records
+from yc import company, competitors, search, topics, trends
 
 app = FastMCP("YC research")
 
@@ -15,6 +16,12 @@ def search_companies(query: str, limit: int = 10, offset: int = 0) -> list[dict]
     if offset < 0 or not 1 <= limit <= 100:
         raise ValueError("invalid pagination")
     return list(islice(search(query), offset, offset + limit))
+
+
+@app.tool()
+def taiwan_competitors(query: str) -> list[dict]:
+    """Search local Taiwan product alternatives by title or name."""
+    return competitors(query)
 
 
 @app.tool()

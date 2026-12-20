@@ -1,0 +1,197 @@
+{
+  "as_of": "2026-12-20",
+  "market": "TW",
+  "items": [
+    {
+      "name": "滿房寶",
+      "topics": [
+        "房務交班清單"
+      ],
+      "feature": "房間與訂單管理",
+      "price_twd": 9900,
+      "terms": "民宿控房專家／年",
+      "source": "https://room.fullinn.tw/pms/",
+      "relation": "adjacent"
+    },
+    {
+      "name": "TRAIWAN",
+      "topics": [
+        "房務交班清單"
+      ],
+      "feature": "旅宿管理、訂房與通路整合",
+      "price_twd": 7200,
+      "terms": "通路整合 1–4 房／年",
+      "source": "https://pms.traiwan.com/price.php",
+      "relation": "adjacent"
+    },
+    {
+      "name": "戰國策 AI 客服",
+      "topics": [
+        "客服工單分流"
+      ],
+      "feature": "對話路由及客服指派",
+      "price_twd": 5000,
+      "terms": "經濟型 5 席／月繳",
+      "source": "https://livechat.com.tw/pricing/",
+      "relation": "direct"
+    },
+    {
+      "name": "Kufu 酷服",
+      "topics": [
+        "客服工單分流"
+      ],
+      "feature": "跨平台訊息收件匣",
+      "price_twd": 20000,
+      "terms": "企業版／年，頁面優惠",
+      "source": "https://kufu.io/pricing",
+      "relation": "adjacent"
+    },
+    {
+      "name": "好好台灣",
+      "topics": [
+        "招募面試排程整理",
+        "招募履歷欄位核對"
+      ],
+      "feature": "外籍人才職缺與面試進度追蹤",
+      "price_twd": 4800,
+      "terms": "標準型 10 職缺／月",
+      "source": "https://www.haohaotw.com/employer/subscription",
+      "relation": "adjacent"
+    },
+    {
+      "name": "XtracT 360 電商",
+      "topics": [
+        "電商退貨原因歸類",
+        "零售庫存預警",
+        "電商商品描述校對"
+      ],
+      "feature": "多通路商品、訂單與庫存整合",
+      "price_twd": 700,
+      "terms": "加購起價／月，含 900 筆訂單",
+      "source": "https://www.infolink.com.tw/ec-mob/",
+      "relation": "adjacent"
+    },
+    {
+      "name": "XtracT 360 會計",
+      "topics": [
+        "對帳異常清單",
+        "應付帳款重複檢查",
+        "應收逾期提醒",
+        "財務月結清單"
+      ],
+      "feature": "銀行對帳、應收應付及會計傳票",
+      "price_twd": 700,
+      "terms": "公司加購模組／月，未稅",
+      "source": "https://www.infolink.com.tw/accounting/",
+      "relation": "adjacent"
+    },
+    {
+      "name": "Asbie",
+      "topics": [
+        "商機階段整理",
+        "業務會後追蹤草稿",
+        "銷售名單去重"
+      ],
+      "feature": "商機提醒及客戶紀錄",
+      "price_twd": 245,
+      "terms": "專業版年繳折算／月",
+      "source": "https://www.asbie1.com/zh-tw/pricing",
+      "relation": "adjacent"
+    },
+    {
+      "name": "HR Daily",
+      "topics": [
+        "薪資異動核對"
+      ],
+      "feature": "出勤報表與選配薪資結算",
+      "price_twd": 35,
+      "terms": "單模組／人月",
+      "source": "https://www.hrdaily.tw/price/",
+      "relation": "adjacent"
+    },
+    {
+      "name": "Jobdone",
+      "topics": [
+        "營建圖說版本比對"
+      ],
+      "feature": "施工圖版本發布及差異辨識",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://home.jobdone.cc/features/drawing-management.html",
+      "relation": "direct"
+    },
+    {
+      "name": "InstaTMS",
+      "topics": [
+        "貨運約車衝突檢查",
+        "物流配送例外清單",
+        "供應鏈交期追蹤"
+      ],
+      "feature": "依車型與交期派車，追蹤貨態",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://experthub.asus.com/solution/detail/308",
+      "relation": "adjacent"
+    },
+    {
+      "name": "阿摩",
+      "topics": [
+        "課程錯題整理",
+        "學習教材出題"
+      ],
+      "feature": "線上題庫及測驗模式",
+      "price_twd": 140,
+      "terms": "VIP／30 天",
+      "source": "https://yamol.tw/pricing",
+      "relation": "adjacent"
+    },
+    {
+      "name": "Pensieve AI",
+      "topics": [
+        "研究報告摘要",
+        "內部知識問答引用"
+      ],
+      "feature": "解析文獻及資料庫提問",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://pensieve.staruptech.com/pricing",
+      "relation": "adjacent"
+    },
+    {
+      "name": "BiZPRO ERP",
+      "topics": [
+        "工廠訂單差異檢查",
+        "報價提案核對",
+        "採購詢價比對"
+      ],
+      "feature": "客戶報價條件、訂單與採購管理",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.bizpro.com.tw/wms_erp_pos_tms-erp.html",
+      "relation": "adjacent"
+    },
+    {
+      "name": "速可打",
+      "topics": [
+        "影音文字校對",
+        "語音逐字稿校訂"
+      ],
+      "feature": "人工聽打字幕並斷行",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://www.eztype.cc/%E9%A6%96%E9%A0%81",
+      "relation": "substitute"
+    },
+    {
+      "name": "104 職場力入職清單",
+      "topics": [
+        "員工到職清單"
+      ],
+      "feature": "依階段規劃新人報到事項",
+      "price_twd": null,
+      "terms": null,
+      "source": "https://blog.104.com.tw/employer-brand-21-1/",
+      "relation": "substitute"
+    }
+  ]
+}

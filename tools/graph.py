@@ -1,7 +1,7 @@
 """Derived views. Titles are join keys. All workflow needs are hypotheses."""
 from collections import defaultdict
 
-from research import records
+from coverage_yc import expanded as records
 from yc import topics
 
 NEEDS = {
@@ -28,14 +28,14 @@ def views():
     out = defaultdict(list)
     by_model = defaultdict(list)
     for row in records():
-        by_model[row["revenue_model"]].append(row["slug"])
+        by_model[row["revenue_model"] or "unassessed"].append(row["slug"])
         out["relationships"].append(dict(slug=row["slug"], batch=row["batch"], buyer=row["customer"],
                                          model=row["revenue_model"], source=row["source_url"], kind="inferred"))
     for model, slugs in sorted(by_model.items()):
         out["business-models"].append(dict(model=model, companies=slugs))
     for t in topics():
         key = t["title"]
-        user, need = NEEDS.get(key, ("unknown", "unknown"))
+        user, need = NEEDS.get(key, (t.get("user"), t.get("problem")))
         out["problems"].append(dict(topic=key, hypothesis=need))
         out["personas"].append(dict(topic=key, proposed_user=user))
         out["workflows"].append(dict(topic=key, baseline=t["baseline"], task=t["task"]))
