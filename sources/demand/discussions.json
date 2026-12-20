@@ -1,0 +1,125 @@
+{
+  "as_of": "2026-12-20",
+  "items": [
+    {
+      "topic": "房務交班清單",
+      "date": "2021-09-25",
+      "kind": "adjacent",
+      "summary": "櫃檯人員逐次記錄四小時內的詢問及訂房，顯示同班任務密集。未提到交班出錯。",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/TalesFromTheFrontDesk/comments/pvfl8s/make_a_log_of_everything_that_happens_on_a_shift/"
+    },
+    {
+      "topic": "對帳異常清單",
+      "date": "2025-04-04",
+      "kind": "direct",
+      "summary": "信用卡付款配對錯誤後，出現重複及長期未清帳項。",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Bookkeeping/comments/1jpqonb"
+    },
+    {
+      "topic": "客服工單分流",
+      "date": "2026-06-10",
+      "kind": "direct",
+      "summary": "支援人員抱怨工單送錯隊列，建議先查同類已結案件。",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/sysadmin/comments/1u1csui/i_implore_you_if_you_dont_know_what_ticket_a/"
+    },
+    {
+      "topic": "招募面試排程整理",
+      "date": "2025-12-29",
+      "kind": "direct",
+      "summary": "跨時區排程需反覆協調，有人以限制候選時段及簡訊往返處理。",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/recruiting/comments/1pygpqm/scheduling_interviews_across_time_zones_is/"
+    },
+    {
+      "topic": "電商退貨原因歸類",
+      "date": "2025-12-31",
+      "kind": "adjacent",
+      "summary": "商家希望在分析報表中分開換貨及退貨，未提出自動判讀原因的需求。",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/shopify/comments/1q0dsz6/returns_analytics/"
+    },
+    {
+      "topic": "客服工單分流",
+      "date": "2023-12-25",
+      "kind": "direct",
+      "summary": "電話及即時訊息進線時，接線人員要先釐清問題再分類建單。",
+      "forum": "iT 邦幫忙",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://ithelp.ithome.com.tw/questions/10214901"
+    },
+    {
+      "topic": "試算表欄位標準化",
+      "date": "2024-11-26",
+      "kind": "adjacent",
+      "summary": "使用者想標示同一識別碼下欄位值不同的資料，討論提出 Power Query 等做法。",
+      "forum": "iT 邦幫忙",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://ithelp.ithome.com.tw/questions/10216659"
+    },
+    {
+      "topic": "財務月結清單",
+      "date": "2025-11-12",
+      "kind": "alternative",
+      "summary": "討論者提到既有清單工具與試算表已可處理部分月結工作。",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/Accounting/comments/1ko7bnh/monthend_close_checklist_tool/"
+    },
+    {
+      "topic": "營建圖說版本比對",
+      "date": "2024-08-09",
+      "kind": "direct",
+      "summary": "投標方收到新版圖說卻缺少變更說明，需在短時間內找出修改處。",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/ConstructionManagers/comments/1eo5t02"
+    },
+    {
+      "topic": "員工到職清單",
+      "date": "2022-09-22",
+      "kind": "direct",
+      "summary": "IT 端需要人資先填入職表單，才能取得新人設備與帳號資訊。",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/sysadmin/comments/xlaczx"
+    },
+    {
+      "topic": "應收逾期提醒",
+      "date": "2026-10-01",
+      "kind": "direct",
+      "summary": "自由工作者表示寄出帳單後易忘記追蹤，重複催款尤其費力。",
+      "forum": "Reddit",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://www.reddit.com/r/freelancing/comments/1wuu9xa/freelancers_how_do_you_handle_unpaid_invoices_and/"
+    },
+    {
+      "topic": "權限複核清單",
+      "date": "2023-02-16",
+      "kind": "adjacent",
+      "summary": "新建使用者漏選設定，建立後難以修正。此例未涉及定期複核。",
+      "forum": "iT 邦幫忙",
+      "region": "unknown",
+      "willingness_to_pay": "unknown",
+      "url": "https://ithelp.ithome.com.tw/questions/10212071"
+    }
+  ]
+}

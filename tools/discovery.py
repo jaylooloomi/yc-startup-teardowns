@@ -152,3 +152,24 @@ def transfer(source, target):
                             alternatives=[o["source"] for o in offers() if row["title"] in o["topics"]],
                             as_of=row["as_of"]))
     return results
+
+
+@lru_cache(maxsize=1)
+def discussions():
+    return read(ROOT / "sources/demand/discussions.json")
+
+
+def demand_for(topic):
+    entries = {s["url"]: s for s in discussions()["items"] if s["topic"] == topic}
+    signals = sorted(entries.values(), key=lambda s: s["date"], reverse=True)
+    direct = sum(s["kind"] == "direct" for s in signals)
+    return dict(topic=topic, direct_threads=direct, total_threads=len(signals),
+                evidence="reported" if direct else "indirect" if signals else "unknown",
+                signals=signals, willingness_to_pay="unknown", as_of=discussions()["as_of"])
+
+
+def demand(query):
+    if query == "*":
+        return sorted([demand_for(r["title"]) for r, *_ in catalog()[0]],
+                      key=lambda r: (-r["direct_threads"], -r["total_threads"], r["topic"]))
+    return [demand_for(r["title"]) for r in retrieve(query)]

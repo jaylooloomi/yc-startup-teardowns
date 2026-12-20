@@ -47,3 +47,15 @@ class Discovery(unittest.TestCase):
         self.assertEqual(set(concepts), {t["title"] for t in read("opportunity-rules.json")["topics"]})
         self.assertEqual({c["sector"] for c in concepts.values()}, set(read("transfer-sectors.json")))
         self.assertEqual({c["pattern"] for c in concepts.values()}, set(read("idea-patterns.json")))
+
+    def test_public_signals(self):
+        from datetime import date
+        rows = query("demand", "*", "--limit", "100")
+        self.assertEqual(len(rows), 100)
+        self.assertTrue(any(r["evidence"] == "unknown" for r in rows))
+        for row in rows:
+            self.assertEqual(row["total_threads"], len({s["url"] for s in row["signals"]}))
+            for signal in row["signals"]:
+                self.assertLessEqual(date.fromisoformat(signal["date"]), date.fromisoformat(row["as_of"]))
+        self.assertEqual(query("demand", "客服工單分流")[0]["direct_threads"], 2)
+        self.assertEqual(query("demand", "房務交班清單")[0]["evidence"], "indirect")

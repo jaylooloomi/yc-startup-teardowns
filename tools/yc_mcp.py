@@ -113,5 +113,14 @@ def transfer_pattern(source: str, target: str, limit: int = 5) -> list[dict]:
     return transfer(source, target)[:limit]
 
 
+@app.tool()
+def market_signals(query: str, limit: int = 5) -> list[dict]:
+    """Return dated public threads and distinguish direct reports from adjacent evidence."""
+    from discovery import demand
+    if not 1 <= limit <= 20:
+        raise ValueError("limit must be 1..20")
+    return demand(query)[:limit]
+
+
 if __name__ == "__main__":
     app.run(transport="stdio")
