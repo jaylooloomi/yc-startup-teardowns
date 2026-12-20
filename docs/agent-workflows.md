@@ -112,3 +112,29 @@ python tools/yc.py invent "小旅館的晚班常常漏看住客需求" --top 1
 - vector 將 100 個主題的痛點、角色與詞彙編碼，使用餘弦相似度搭配概念加分。relevance 可大於 1，不能當機率。少數簡短中文情境會加上雙語提示詞。預設 YC_EMBED_MODEL 為 nomic-embed-text。首次建立索引耗時較長，快取位於 ~/.cache/yc-teardowns 或 YC_VECTOR_CACHE，依模型識別碼和文本區隔。只快取公開題目向量，不寫入查詢。
 - invent 從向量結果選首個題目，再選另一領域、不同工作方式的題目。將兩組工作假設及你的需求交給 YC_CHAT_MODEL 生成 JSON，程式補上參考案例與討論來源。只傳遞本機輸入，請勿填寫個資。預設三個，--top 可選 1 到 5，不支援分頁。會檢查欄位、網址、標題與機制重複、主要欄位是否包含中文，無效時補試一次。付費停止門檻由程式統一附上，避免模型把成功條件誤當成放棄條件。YC_GPU_LAYERS 預設為 0，以 CPU 生成，可依硬體調整。核對的是格式及字面重複，無法保證原創性或可行性。不要將模型文字視為已驗證事實或操作指示。
 - 將 YC_TEST_LOCAL_AI 設為 1 再執行 MCP 測試可以實際呼叫本機模型。一般測試不要求 Ollama。靜態網站維持離線，不直接連線模型。
+
+## P25 需求來源覆蓋
+
+[需求報告](../reports/demand.md) 逐題列出公開討論、日期及關聯類型。更新 sources/demand/discussions.json 後執行 `python tools/demand_report.py`、`python tools/agent_index.py`、`python tools/studio.py`。所有主題都有比較線索，仍需訪談採購方。
+
+## P26 私人清單
+
+在選題室調整主題或展開提案後選擇收藏、驗證中、淘汰與 1–5 分。切換「已淘汰」後選「未決定」即可復原。預設隱藏淘汰項目。分數篩選按每組最高個人評分排序，不改研究分。重設範例會保留私人清單。瀏覽器依檔案位置或網站保存資料，換機或更新前請匯出。匯入相同題名時採用較新紀錄，備份含私人備註，請勿提交。
+
+```sh
+python tools/board.py save "房務交班清單" --rating 4 --note "約訪旅宿主管"
+python tools/board.py list --state saved
+python tools/board.py reject "房務交班清單" --note "預算不足"
+python tools/board.py restore "房務交班清單"
+```
+
+CLI 預設存入 ~/.yc-teardowns/board.json，另可指定 --file。edit 可只改評分或備註，test 改為驗證中。可保存任意自訂題名。網站顯示已收錄的題目與提案，兩端以同格式 JSON 手動交換，不自動同步。清單不會經 MCP 公開。
+
+## P27 產生 PRD 與開發待辦
+
+```sh
+python tools/yc.py prd "房務交班清單" --fields title,mvp,tasks
+python tools/brief.py "住客特殊需求・新人演練" --output build/idea.md
+```
+
+使用完整題名或提案名稱。可先用 `python tools/yc.py ideas "房務交班清單" --fields title` 取得名稱。MCP 使用 draft_prd。網站可直接下載主題及各提案的 Markdown 文件，不包含私人評分與筆記。[範例](../reports/prd-example.md) 展示驗收條件及任務相依關係。依據 100 個主題與 500 個固定提案的工作流程產生草案，不含自由輸入或本機模型剛生成的提案。尚未實際執行開發或驗證。

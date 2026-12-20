@@ -30,6 +30,12 @@
     "2026-12-20",
     "inferred company labels"
   ],
+  "demand": [
+    "sources/demand/discussions.json",
+    101,
+    "2026-12-20",
+    "discussion links, including adjacent evidence"
+  ],
   "topics": [
     "reports/opportunity-ranking.json",
     100,

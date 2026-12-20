@@ -70,6 +70,7 @@
       "daily",
       "vector",
       "invent",
+      "prd",
       "evidence"
     ],
     "input": "CLI arguments",
@@ -102,6 +103,27 @@
     "output": "Markdown",
     "arguments": [
       "--date",
+      "--help",
+      "--output"
+    ]
+  },
+  "tools/board.py": {
+    "commands": [],
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--file",
+      "--help",
+      "--note",
+      "--rating",
+      "--state"
+    ]
+  },
+  "tools/brief.py": {
+    "commands": [],
+    "input": "CLI arguments",
+    "output": "Markdown",
+    "arguments": [
       "--help",
       "--output"
     ]

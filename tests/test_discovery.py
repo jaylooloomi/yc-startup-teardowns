@@ -54,7 +54,8 @@ class Discovery(unittest.TestCase):
         self.assertEqual(len(rows), 100)
         archive = json.loads((ROOT / "sources/demand/discussions.json").read_text(encoding="utf8"))
         self.assertEqual(sum(r["total_threads"] for r in rows), len(archive["items"]))
-        self.assertTrue(any(r["evidence"] == "unknown" for r in rows))
+        self.assertTrue(all(r["total_threads"] >= 1 for r in rows))
+        self.assertTrue(all(r["willingness_to_pay"] == "unknown" for r in rows))
         for row in rows:
             self.assertEqual(row["total_threads"], len({s["url"] for s in row["signals"]}))
             for signal in row["signals"]:
@@ -91,3 +92,16 @@ class Discovery(unittest.TestCase):
             case = query("plan", str(path), "--top", "1")[0]["countercase"]
             self.assertEqual(case["status"], "pause_economics")
             self.assertEqual(case["risks"][-1]["key"], "economics")
+
+    def test_brief(self):
+        topic = query("prd", "房務交班清單")[0]
+        idea = query("prd", "住客特殊需求・新人演練")[0]
+        self.assertEqual(idea["seed"], topic["title"])
+        self.assertNotEqual(idea["mvp"], topic["mvp"])
+        self.assertIn("新人", idea["test"])
+        for r in [topic, idea]:
+            self.assertEqual(r["status"], "proposed")
+            self.assertTrue(r["discussions"] and r["alternatives"] and r["examples"])
+            for pos, task in enumerate(r["tasks"]):
+                self.assertEqual(task["depends_on"], [f"T{pos}"] if pos else [])
+                self.assertTrue(task["acceptance"])

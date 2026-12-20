@@ -163,5 +163,12 @@ def invent_ideas(query: str, limit: int = 3) -> list[dict]:
     return invent(query, limit)
 
 
+@app.tool()
+def draft_prd(title: str) -> dict:
+    """Draft MVP scope, sources and ordered tasks for a catalog topic or idea title."""
+    from brief import brief
+    return brief(title)
+
+
 if __name__ == "__main__":
     app.run(transport="stdio")

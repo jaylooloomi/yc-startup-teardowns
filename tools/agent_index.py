@@ -23,17 +23,18 @@ def outputs():
         "taiwan": ["sources/taiwan/2026-12-20.json", len(read(ROOT / "sources/taiwan/2026-12-20.json")["items"]), "2026-12-20", "Taiwan offers and substitutes"],
         "coverage": ["data/coverage-2022-26.json", len(read(DATA / "coverage-2022-26.json")), "2026-12-20", "2022–26 sample plus machine inference"],
         "sample": ["data/classifications", len(rows), max(r["as_of"] for r in rows), "inferred company labels"],
+        "demand": ["sources/demand/discussions.json", len(read(ROOT / "sources/demand/discussions.json")["items"]), "2026-12-20", "discussion links, including adjacent evidence"],
         "topics": ["reports/opportunity-ranking.json", len(ranking["topics"]), ranking["as_of"], "research priorities"],
         "teardowns": ["data/index.json", len(read(DATA / "index.json")), None, "authored analyses"],
     }
     commands = {}
-    for name in ("find_source", "research", "opportunities", "yc", "benchmark", "daily"):
+    for name in ("find_source", "research", "opportunities", "yc", "benchmark", "daily", "board", "brief"):
         path = f"tools/{name}.py"
         if (ROOT / path).exists():
             help_text = subprocess.check_output([sys.executable, path, "--help"], cwd=ROOT,
                                                 encoding="utf8")
             commands[path] = dict(commands=COMMANDS if name == "yc" else (
-                "query report dashboard sample blind compare".split() if name == "research" else []), input="CLI arguments", output="Markdown" if name == "daily" else "JSON by default" if name != "research"
+                "query report dashboard sample blind compare".split() if name == "research" else []), input="CLI arguments", output="Markdown" if name in ("daily", "brief") else "JSON by default" if name != "research"
                                   else "query JSON, report Markdown, dashboard HTML, review CSV",
                                   arguments=sorted(set(re.findall(r"--[a-z][a-z-]*", help_text))))
     for name, obj in (("agent-index", index), ("capabilities", commands)):

@@ -8,7 +8,7 @@ from coverage_yc import expanded
 from opportunities import CONFIG, rank
 from research import DATA, read, records, roster
 
-COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage", "taiwan", "finance", "track", "semantic", "ideas", "transfer", "demand", "dedup", "review", "daily", "vector", "invent", "evidence"]
+COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage", "taiwan", "finance", "track", "semantic", "ideas", "transfer", "demand", "dedup", "review", "daily", "vector", "invent", "prd", "evidence"]
 
 
 def directory():
@@ -99,6 +99,9 @@ def run(a):
     if cmd == "invent":
         from local_ai import invent
         return invent(a.args[0], a.limit)
+    if cmd == "prd":
+        from brief import brief
+        return [brief(a.args[0])]
     if cmd == "evidence":
         from coverage_yc import commercial
         return [r for r in commercial() if r["slug"] == a.args[0]]
@@ -143,7 +146,7 @@ def main():
         p.error("invent accepts --top 1..5 without --offset")
     if a.command == 'daily' and not a.args:
         a.args = ['today']
-    if len(a.args) != {"semantic": 1, "ideas": 1, "transfer": 2, "demand": 1, "dedup": 1, "review": 1, "daily": 1, "vector": 1, "invent": 1, "evidence": 1, "finance": 1, "taiwan": 1, "plan": 1, "graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
+    if len(a.args) != {"semantic": 1, "ideas": 1, "transfer": 2, "demand": 1, "dedup": 1, "review": 1, "daily": 1, "vector": 1, "invent": 1, "prd": 1, "evidence": 1, "finance": 1, "taiwan": 1, "plan": 1, "graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
         p.error("wrong number of arguments")
     if not 1 <= a.limit <= 100 or a.offset < 0:
         p.error("limit must be 1..100 and offset nonnegative")
