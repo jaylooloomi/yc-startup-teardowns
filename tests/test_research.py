@@ -55,6 +55,15 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(10, stats["matrix"]["infrastructure"]["other"])
         self.assertEqual(28, len(stats["differences"]))
 
+    def test_published_tables(self):
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            r.report(self.rows)
+        self.assertEqual(output.getvalue(), (r.ROOT / "reports/cohorts.md").read_text(encoding="utf8"))
+        template = (r.ROOT / "tools/dashboard.html").read_text(encoding="utf8")
+        page = (r.ROOT / "reports/dashboard.html").read_text(encoding="utf8")
+        self.assertEqual(template.replace("/*DATA*/", r.json.dumps(self.rows).replace("<", r"\u003c")), page)
+
     def test_radar_dates(self):
         d = date(2026, 12, 20)
         self.assertEqual([d], list(radar.days_since(d, d)))
@@ -67,4 +76,3 @@ class ResearchTests(unittest.TestCase):
         with patch.object(radar, "snapshot", side_effect=[{key: "old"}, {key: "new"}]), contextlib.redirect_stdout(text):
             radar.digest(d, d, "a", "b")
         self.assertIn("old → new", text.getvalue())
-
