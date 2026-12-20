@@ -1,5 +1,17 @@
 {
   "tools/find_source.py": {
+    "usage": [
+      "find_source.py",
+      "[-h]",
+      "[--batch",
+      "BATCH]",
+      "[--catalog]",
+      "[--list-batches]",
+      "[--classified]",
+      "[--role",
+      "{application,infrastructure,other,unknown,unassessed}]",
+      "[query]"
+    ],
     "input": "CLI arguments",
     "output": "JSON by default",
     "arguments": [
@@ -12,6 +24,29 @@
     ]
   },
   "tools/research.py": {
+    "usage": [
+      "research.py",
+      "[-h]",
+      "[--file",
+      "FILE]",
+      "[--batch",
+      "BATCH]",
+      "[--industry",
+      "INDUSTRY]",
+      "[--customer",
+      "CUSTOMER]",
+      "[--revenue-model",
+      "REVENUE_MODEL]",
+      "[--agent-role",
+      "AGENT_ROLE]",
+      "[--borderline",
+      "BORDERLINE]",
+      "[--training-supplier",
+      "TRAINING_SUPPLIER]",
+      "[--year",
+      "YEAR]",
+      "{query,report,dashboard,sample,blind,compare}"
+    ],
     "input": "CLI arguments",
     "output": "query JSON, report Markdown, dashboard HTML, review CSV",
     "arguments": [
@@ -28,6 +63,20 @@
     ]
   },
   "tools/opportunities.py": {
+    "usage": [
+      "opportunities.py",
+      "[-h]",
+      "[--config",
+      "CONFIG]",
+      "[--weights",
+      "ease",
+      "payment",
+      "space",
+      "taiwan",
+      "solo]",
+      "[--build",
+      "BUILD]"
+    ],
     "input": "CLI arguments",
     "output": "JSON by default",
     "arguments": [
@@ -35,6 +84,38 @@
       "--config",
       "--help",
       "--weights"
+    ]
+  },
+  "tools/yc.py": {
+    "usage": [
+      "yc.py",
+      "[-h]",
+      "[--market",
+      "{taiwan}]",
+      "[--solo]",
+      "[--year",
+      "YEAR]",
+      "[--limit",
+      "LIMIT]",
+      "[--offset",
+      "OFFSET]",
+      "[--fields",
+      "FIELDS]",
+      "{status,search,company,compare,trends,opportunities}",
+      "[args",
+      "...]"
+    ],
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--fields",
+      "--help",
+      "--limit",
+      "--market",
+      "--offset",
+      "--solo",
+      "--top",
+      "--year"
     ]
   }
 }

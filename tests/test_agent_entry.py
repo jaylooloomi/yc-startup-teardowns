@@ -16,3 +16,13 @@ class Entry(unittest.TestCase):
         for args in ("--list-batches", "--batch W27 --catalog"):
             result = subprocess.check_output([sys.executable, "tools/find_source.py", *args.split()], cwd=ROOT)
             self.assertTrue(json.loads(result))
+
+    def query(self, *args):
+        return json.loads(subprocess.check_output([sys.executable, "tools/yc.py", *args], cwd=ROOT))
+
+    def test_queries(self):
+        self.assertEqual(self.query("compare", "plyxl", "operon")["total"], 2)
+        self.assertGreater(self.query("search", "customer support")["total"], 0)
+        self.assertEqual(len(self.query("opportunities", "--solo", "--top", "1")["items"]), 1)
+        for row in self.query("trends", "--year", "2026")["items"]:
+            self.assertEqual(row["assessed"], sum(row["roles"].values()))

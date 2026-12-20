@@ -1,0 +1,96 @@
+"""Offline YC queries. Trends describe selected classifications only."""
+import argparse
+import json
+import sys
+from collections import Counter
+
+from opportunities import CONFIG, rank
+from research import DATA, ROOT, read, records, roster
+
+COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities"]
+
+
+def directory():
+    sample = {(r["batch"], r["slug"]): r for r in records()}
+    for b in read(DATA / "catalog/index.json")["batches"]:
+        batch = b["batch"]
+        for slug, row in roster(batch).items():
+            yield sample.get((batch, slug)) or dict(batch=batch, slug=slug, company=row["company"],
+                                                      source_url=row["source_url"], evidence_kind="listing")
+
+
+def company(slug):
+    hits = [r for r in directory() if r["slug"] == slug]
+    if len(hits) != 1:
+        raise ValueError(f"{slug}: {len(hits)} matches, inspect search results")
+    return hits[0]
+
+
+def topics(taiwan=False, solo=False):
+    config = read(CONFIG)
+    if taiwan:
+        config["weights"]["taiwan"] *= 2
+    if solo:
+        config["weights"]["solo"] *= 2
+    return [dict(t, weights=config["weights"]) for t in rank(records(), config)["topics"]]
+
+
+def trends(year):
+    sample = list(records())
+    for batch in sorted({r["batch"] for r in sample}):
+        if year and int(batch[-2:]) + 2000 != year:
+            continue
+        rows = [r for r in sample if r["batch"] == batch]
+        yield dict(batch=batch, assessed=len(rows), as_of=max(r["as_of"] for r in rows),
+                   roles=Counter(r["agent_role"] for r in rows), borderline=sum(r["borderline"] for r in rows))
+
+
+def search(query):
+    for r in directory():
+        if {"customer support": "客服"}.get(query.casefold(), query.casefold()) in " ".join(str(v) for v in r.values()).casefold():
+            yield r
+
+
+def run(a):
+    cmd = a.command
+    if cmd == "status":
+        return [read(DATA / "agent-index.json")]
+    if cmd == "search":
+        return list(search(a.args[0]))
+    if cmd in ("company", "compare"):
+        return [company(s) for s in a.args]
+    if cmd == "trends":
+        return list(trends(a.year))
+    return topics(bool(a.market), a.solo)
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("command", choices=COMMANDS)
+    p.add_argument("args", nargs="*", help="search text, company slug or two comparison slugs")
+    p.add_argument("--market", choices=["taiwan"], help="double Taiwan weight")
+    p.add_argument("--solo", action="store_true", help="double solo weight")
+    p.add_argument("--year", type=int)
+    p.add_argument("--limit", "--top", type=int, default=10)
+    p.add_argument("--offset", type=int, default=0)
+    p.add_argument("--fields", help="comma-separated keys")
+    a = p.parse_args()
+    if len(a.args) != {"search": 1, "company": 1, "compare": 2}.get(a.command, 0):
+        p.error("wrong number of arguments")
+    if not 1 <= a.limit <= 100 or a.offset < 0:
+        p.error("limit must be 1..100 and offset nonnegative")
+    if (a.year is not None and a.command != "trends") or ((a.market or a.solo) and a.command != "opportunities"):
+        p.error("year applies to trends, market and solo to opportunities")
+    rows = run(a)
+    page = rows[a.offset:a.offset + a.limit]
+    if a.fields:
+        page = [{k: r.get(k) for k in a.fields.split(",")} for r in page]
+    print(json.dumps(dict(total=len(rows), offset=a.offset, items=page), ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf8")
+    try:
+        main()
+    except ValueError as exc:
+        sys.exit(str(exc))

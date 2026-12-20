@@ -13,3 +13,7 @@ Use this repository to discover official YC source links, identify transferable 
 
 Read [dataset counts](data/agent-index.json) and [command inventory](data/capabilities.json) first. Index tuples are path, count, latest evidence date or null, scope. Historical, supplemented, curated and sampled counts differ. Use [classification definitions](docs/company-classification.md) before filtering. For blind review and cohort analysis follow [research tools](docs/research.md). For ranking follow [scoring](docs/opportunities.md). Pricing signals do not establish sales.
 Refresh after edits with `python tools/opportunities.py --build reports`, then `python tools/agent_index.py`. Run `python tools/check_consistency.py` and `python -m unittest discover -s tests` before publishing.
+
+## Unified JSON interface
+
+Use `python tools/yc.py status`, `search "customer support"`, `company plyxl`, `compare plyxl operon`, `trends --year 2026` or `opportunities --market taiwan --solo` after the same script prefix. Use --fields slug,company --limit 5 --offset 0 for short company pages. Search covers named batches with supplements and partial Chinese annotations. Market and solo double respective weights. Compare returns aligned source records. Trends cover sampled classifications only.

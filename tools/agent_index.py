@@ -26,7 +26,7 @@ def outputs():
         if (ROOT / path).exists():
             help_text = subprocess.check_output([sys.executable, path, "--help"], cwd=ROOT,
                                                 encoding="utf8")
-            commands[path] = dict(input="CLI arguments", output="JSON by default" if name != "research"
+            commands[path] = dict(usage=help_text.split("usage: ")[1].split("\n\n")[0].split(), input="CLI arguments", output="JSON by default" if name != "research"
                                   else "query JSON, report Markdown, dashboard HTML, review CSV",
                                   arguments=sorted(set(re.findall(r"--[a-z][a-z-]*", help_text))))
     for name, obj in (("agent-index", index), ("capabilities", commands)):
