@@ -84,14 +84,73 @@ def markdown(b):
     return "\n".join(lines) + "\n"
 
 
+def from_idea(row):
+    import re
+    from local_ai import FIELDS
+    if not isinstance(row, dict) or any(
+            not isinstance(row.get(k), str) or not row[k].strip() or len(row[k]) > 1500
+            or re.search(r"[\x00-\x1f<>]|https?://", row[k], re.I) for k in FIELDS):
+        raise ValueError("Invalid idea fields")
+    refs = row.get("references")
+    if not isinstance(refs, list) or len(refs) != 2 or any(
+            not isinstance(r, dict) or not isinstance(r.get("topic"), str) for r in refs):
+        raise ValueError("Expected two catalog references")
+    b, other = [brief(r["topic"]) for r in refs]
+    for k in ("examples", "alternatives", "discussions"):
+        b[k].extend(r for r in other[k] if r not in b[k])
+    b.update(seed=b["seed"] + "、" + other["seed"], title=row["title"], buyer=row["buyer"],
+             user="待訪談確認，可能與採購人不同", hypothesis=row["problem"],
+             baseline="待訪談記錄現行流程與耗時", mvp=row["mechanism"] + "。差異假設為" + row["difference"],
+             input="匿名案例編號與內容", output="人工核准的結果", constraint="只用合成資料演示",
+             interview="請採購人描述最近一次遇到此問題及實際支出。", test=row["experiment"],
+             stop="七天內向 5 位決策者展示原型與報價，零人願付費試點則暫停。未滿 5 人保留未定。",
+             evidence_kind="inferred")
+    for t, work in zip(b["tasks"], ["準備匿名案例", "驗證輸入", "實作核心流程", "顯示結果",
+                                    "複核與匯出", "記錄試點意願"]):
+        t["work"] = work
+    b["tasks"][2]["acceptance"] = b["mvp"] + "。輸出能回溯輸入。"
+    b["tasks"][3]["acceptance"] = "可撤銷核准。"
+    b["tasks"][4]["acceptance"] = "只匯出已確認的匿名結果。"
+    b["tasks"][5]["acceptance"] = b["stop"]
+    return b
+
+
+def resolve(args):
+    import json
+    if args.prompt is not None:
+        from local_ai import invent
+        return from_idea(invent(args.prompt, 1)[0])
+    if args.idea:
+        obj = json.loads(args.idea.read_text("utf-8-sig"))
+        rows = obj.get("items", [obj]) if isinstance(obj, dict) else obj
+        if not isinstance(rows, list) or not 1 <= args.index <= len(rows):
+            raise ValueError("Invalid idea index")
+        return from_idea(rows[args.index-1])
+    return brief(args.title)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("title")
-    parser.add_argument("--output", type=Path)
+    src = parser.add_mutually_exclusive_group(required=True)
+    src.add_argument("title", nargs="?")
+    src.add_argument("--prompt")
+    src.add_argument("--idea", type=Path)
+    parser.add_argument("--index", type=int, default=1)
+    dest = parser.add_mutually_exclusive_group()
+    dest.add_argument("--output", type=Path)
+    dest.add_argument("--spec", type=Path)
+    dest.add_argument("--scaffold", type=Path)
     args = parser.parse_args()
     try:
-        doc = markdown(brief(args.title))
-        if args.output:
+        b = resolve(args)
+        doc = markdown(b)
+        if args.scaffold:
+            from delivery import scaffold
+            scaffold(b, args.scaffold, doc)
+        elif args.spec:
+            from delivery import bundle
+            bundle(b, args.spec, doc)
+        elif args.output:
             args.output.parent.mkdir(parents=True, exist_ok=True)
             args.output.write_text(doc, encoding="utf8")
         else:

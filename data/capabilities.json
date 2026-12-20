@@ -125,7 +125,26 @@
     "output": "Markdown",
     "arguments": [
       "--help",
-      "--output"
+      "--idea",
+      "--index",
+      "--output",
+      "--prompt",
+      "--scaffold",
+      "--spec"
+    ]
+  },
+  "tools/decision.py": {
+    "commands": [],
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--custom",
+      "--feedback",
+      "--help",
+      "--history",
+      "--market",
+      "--record",
+      "--weights"
     ]
   }
 }

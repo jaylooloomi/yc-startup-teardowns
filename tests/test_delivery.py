@@ -1,0 +1,83 @@
+import json
+import sqlite3
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import brief
+
+
+class Delivery(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.out = Path(folder.name) / "demo"
+        self.b = brief.brief("房務交班清單")
+
+    def test_saved(self):
+        row = dict.fromkeys("title buyer problem mechanism difference experiment".split(), "換班草案")
+        row["references"] = [{"topic": t, "url": "fake"} for t in list(brief.workflows())[:2]]
+        doc = brief.markdown(brief.from_idea(row))
+        self.assertIn("換班草案", doc)
+        self.assertNotIn("fake", doc)
+        row["title"] = "<script>"
+        self.assertRaises(ValueError, brief.from_idea, row)
+
+    def test_spec(self):
+        from delivery import bundle
+        bundle(self.b, self.out, "draft")
+        db = sqlite3.connect(":memory:")
+        db.executescript((self.out / "schema.sql").read_text())
+        self.assertEqual([], db.execute("SELECT * FROM approved").fetchall())
+        api = json.loads((self.out / "openapi.json").read_bytes())
+        self.assertIn("patch", api["paths"]["/cases"])
+        self.assertRaises(FileExistsError, bundle, self.b, self.out, "again")
+
+    def test_cards(self):
+        from delivery import bundle
+        bundle(self.b, self.out, "draft")
+        cards = (self.out / "TASKS.md").read_text("utf8")
+        self.assertEqual(cards.count("## [ ]"), 6)
+        self.assertIn("前置項目 T5", cards)
+
+    def test_matrix(self):
+        from decision import matrix, KEYS
+        titles = [self.b["title"], "demo"]
+        custom = {"demo": dict.fromkeys(KEYS, 1)}
+        r = matrix(titles, [1, 0, 0, 0, 0], custom)["ranking"]
+        self.assertEqual([100, 20], [x["score"] for x in r])
+        self.assertRaises(ValueError, matrix, titles, [0]*5, custom)
+
+    def test_market(self):
+        from decision import market, ROOT, read
+        data = read(ROOT / "sources/market/tw-hotels.json")
+        mid = market(data)["scenarios"][1]
+        self.assertEqual(mid["accounts"], dict(TAM=3397, SAM=1358, SOM=50))
+        self.assertEqual(mid["annual_twd"]["SOM"], 600000)
+        data["assumptions"][0]["capture_pct"] = 101
+        self.assertRaises(ValueError, market, data)
+
+    def test_scaffold(self):
+        import subprocess
+        from delivery import scaffold
+        self.b["title"] = "<script>"
+        scaffold(self.b, self.out, "draft")
+        self.assertIn("&lt;script&gt;", (self.out / "index.html").read_text("utf8"))
+        subprocess.run([sys.executable, "-m", "unittest"], cwd=self.out, check=True, timeout=20)
+
+    def test_feedback(self):
+        from trials import history, adjust, outcome
+        plan = dict(kind="plan", id="demo", title="x", hypothesis="h", baseline="b", conditions="7d",
+                    metric="minutes", guardrail="accuracy", reference="prd", direction="lte", target=4, minimum=5)
+        r = dict(kind="result", id="demo", observed=4, safe=True, n=5, evidence="synthetic")
+        self.assertRaises(ValueError, history, r, self.out)
+        self.assertEqual(history(plan, self.out)[0]["status"], "proposed")
+        self.assertRaises(ValueError, history, plan, self.out)
+        self.assertEqual(outcome(plan, dict(r, n=2)), "inconclusive")
+        self.assertEqual(outcome(plan, dict(r, safe=False)), "failed")
+        trials = history(r, self.out)
+        self.assertRaises(ValueError, history, r, self.out)
+        result = adjust(dict(ranking=[dict(title="x", score=50)]), trials)
+        self.assertEqual(result["ranking"][0]["score"], 55)

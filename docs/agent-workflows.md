@@ -138,3 +138,41 @@ python tools/brief.py "住客特殊需求・新人演練" --output build/idea.md
 ```
 
 使用完整題名或提案名稱。可先用 `python tools/yc.py ideas "房務交班清單" --fields title` 取得名稱。MCP 使用 draft_prd。網站可直接下載主題及各提案的 Markdown 文件，不包含私人評分與筆記。[範例](../reports/prd-example.md) 展示驗收條件及任務相依關係。依據 100 個主題與 500 個固定提案的工作流程產生草案，不含自由輸入或本機模型剛生成的提案。尚未實際執行開發或驗證。
+
+## P28 本機 AI 直接生成 PRD
+
+使用 `python tools/brief.py --prompt "小旅館換班" --output draft.md`。有 invent 的 UTF-8 JSON 時可改用 `--idea ideas.json --index 1` 離線重用。兩個主題的連結由本機目錄重新解析。模型文字僅作假設，請勿當作指令。
+
+## P29 產生技術規格
+
+`python tools/brief.py "房務交班清單" --spec build/spec` 在新目錄建立 PRD、架構、SQLite DDL 和 OpenAPI 3.1。可換成 P28 任一來源。
+
+## P30 Codex 任務
+
+P29 同時輸出 TASKS.md。可指示 Codex「讀取架構、API 和 TASKS.md，按順序完成 T1 到 T6，每項回報驗收結果」。
+
+## P31 決策矩陣
+
+`python tools/decision.py "房務交班清單" "新點子" --custom scores.json --weights 3 2 1 2 1`。scores.json 範例為 `{"新點子":{"ease":3,"payment":2,"space":4,"taiwan":5,"solo":3}}`。依序表示容易開發、付費訊號、競爭空間、台灣適用、個人可做，各 1–5 分，越高越有利。預設等權，以各分數除以 5 再加權換算百分制。分數相同依名稱排序。
+
+## P32 台灣旅館市場試算
+
+`python tools/decision.py --market sources/market/tw-hotels.json`。以房務交班清單為例，[行政院統計表](https://cpc.ey.gov.tw/File/C0B79F0A91F4A05C?A=C#page=1) 114 年旅館業 3,397 家，假定每家一帳戶，排除民宿。連鎖集中採購可能高估帳戶數。中間情境每月 NT$1,000，假設 40% 適用，能取得其中 5%，團隊最多服務 50 家。逐步向下取整，TAM、SAM、SOM 年化分別為 4,076.4 萬、1,629.6 萬、60 萬元。只有家數來自統計，價格與比例須訪談驗證。其他產業請複製 JSON 更換母數、年度、來源與假設。
+
+## P33 產生可執行骨架
+
+`python tools/brief.py "房務交班清單" --scaffold build/demo`，進入新目錄執行 `python -m unittest`、`python app.py`，開啟 http://127.0.0.1:8765。只提供本機單人新增、核准、撤銷、匯出，資料在 demo.sqlite。特定產業規則需依 TASKS.md 補上。請將私人草案輸出到版本庫外。
+
+## P34 驗證紀錄與評分回饋
+
+先用 `python tools/decision.py --record plan.json` 登記，再於實測後用 `--record result.json`。以下是格式示意，請勿匯入示例當成實測。將輸入檔放在 experiments/local/ 或儲存庫外。
+
+```json
+{"kind":"plan","id":"hotel-01","title":"房務交班清單","hypothesis":"減少交班時間","baseline":"人工 10 分鐘","conditions":"7 天，主管交替處理相同案例","metric":"中位分鐘","guardrail":"房號零錯誤","reference":"reports/prd-example.md","direction":"lte","target":7,"minimum":5}
+```
+
+```json
+{"kind":"result","id":"hotel-01","observed":6,"n":5,"safe":true,"evidence":"示意，改為實測紀錄路徑"}
+```
+
+lte 表示不高於，gte 表示不低於。safe 為人工查核護欄的結果。違反護欄直接失敗，其餘樣本不足維持未定。每次重測使用新 id。以 `python tools/decision.py --history` 查 UTC 登記時間與判定。資料庫位於 Git 忽略的 experiments/local/，不會核實自報證據。P31 加上 `--feedback` 才依完全相同題名調整排序，每次通過加 5，失敗扣 5，累計調整限正負 10，總分限 0–100。這是研究優先度的編輯假設，不改寫公開分數。

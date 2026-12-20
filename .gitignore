@@ -3,3 +3,5 @@ __pycache__/
 raw/
 
 yc-board.json
+
+experiments/local/
