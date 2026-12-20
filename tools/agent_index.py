@@ -1,0 +1,51 @@
+"""Refresh local agent entry points. Use --check for drift detection."""
+import json
+import subprocess
+import sys
+import re
+
+from research import DATA, ROOT, read, records, roster
+
+
+def outputs():
+    catalog = read(DATA / "catalog/index.json")
+    reviewed = read(ROOT / "sources/yc/W27/manifest.json")
+    rows = list(records())
+    ranking = read(ROOT / "reports/opportunity-ranking.json")
+    index = {
+        "schema_version": 1,
+        "catalog": ["data/catalog/index.json", catalog["total"], catalog["as_of"], "historical listings"],
+        "reviewed": ["sources/yc/W27/manifest.json", len(reviewed["sources"]), reviewed["as_of"], "W27 manifest only"],
+        "sample": ["data/classifications", len(rows), max(r["as_of"] for r in rows), "inferred company labels"],
+        "topics": ["reports/opportunity-ranking.json", len(ranking["topics"]), ranking["as_of"], "research priorities"],
+        "teardowns": ["data/index.json", len(read(DATA / "index.json")), None, "authored analyses"],
+    }
+    commands = {}
+    for name in ("find_source", "research", "opportunities", "yc"):
+        path = f"tools/{name}.py"
+        if (ROOT / path).exists():
+            help_text = subprocess.check_output([sys.executable, path, "--help"], cwd=ROOT,
+                                                encoding="utf8")
+            commands[path] = dict(input="CLI arguments", output="JSON by default" if name != "research"
+                                  else "query JSON, report Markdown, dashboard HTML, review CSV",
+                                  arguments=sorted(set(re.findall(r"--[a-z][a-z-]*", help_text))))
+    for name, obj in (("agent-index", index), ("capabilities", commands)):
+        yield DATA / (name + ".json"), json.dumps(obj, ensure_ascii=False, indent=2) + "\n"
+    stats = " · ".join(f"{key} {value[1]}" for key, value in index.items() if isinstance(value, list))
+    stats += f" · W27 union {len(roster('W27'))}"
+    for name in ("README.md", "README.zh-TW.md"):
+        path = ROOT / name
+        lines = path.read_text(encoding="utf8").splitlines()
+        for i, line in enumerate(lines):
+            if line.startswith("<!-- agent-stats -->"):
+                lines[i] = "<!-- agent-stats --> " + stats
+        yield path, "\n".join(lines) + "\n"
+
+
+if __name__ == "__main__":
+    for path, content in outputs():
+        if "--check" in sys.argv:
+            if path.read_text(encoding="utf8") != content:
+                raise SystemExit(f"Stale {path}")
+        else:
+            path.write_text(content, encoding="utf8")

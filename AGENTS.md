@@ -8,3 +8,8 @@ Use this repository to discover official YC source links, identify transferable 
 4. Load [the product teardown skill](skills/product-teardown/SKILL.md) for product features, comparative strengths, design patterns, defined-cohort trends, and a falsifiable experiment. Mark material statements as observed, claimed, inferred, or unknown.
 5. Keep new evidence in `sources/`, authored teardowns in `batches/`, and actual test records in `experiments/`. Do not overwrite research by re-importing data. Scope publication separately from analysis; do not push private material.
 6. For post-snapshot changes and daily launches, read `data/radar/` in reverse date order. The [initial radar archive](data/radar/2026-12-15_to_2026-12-18.json) covers 2026-12-15 to 2026-12-18; later entries use `YYYY-MM-DD.json`. `first_seen` is not an official joining date. The [teardown index](data/index.json) is separate from the radar and catalog.
+
+## Research and maintenance
+
+Read [dataset counts](data/agent-index.json) and [command inventory](data/capabilities.json) first. Index tuples are path, count, latest evidence date or null, scope. Historical, supplemented, curated and sampled counts differ. Use [classification definitions](docs/company-classification.md) before filtering. For blind review and cohort analysis follow [research tools](docs/research.md). For ranking follow [scoring](docs/opportunities.md). Pricing signals do not establish sales.
+Refresh after edits with `python tools/opportunities.py --build reports`, then `python tools/agent_index.py`. Run `python tools/check_consistency.py` and `python -m unittest discover -s tests` before publishing.

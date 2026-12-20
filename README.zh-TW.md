@@ -1,5 +1,9 @@
 # YC 新創拆解｜給 Agent 用的研究工具
 
+<!-- agent-stats --> catalog 6417 · reviewed 9 · sample 680 · topics 16 · teardowns 17 · W27 union 34
+
+[Agent guide](llms.txt)
+
 **想不到要做什麼？讓 Agent 拆解一家 YC 新創，把值得借的做法變成一個可驗證的新點子。**
 
 [English](README.md) · [繁體中文](README.zh-TW.md)
@@ -25,7 +29,7 @@ python tools/find_source.py --batch F26 --catalog
 
 ### 2027
 
-[2027 冬季班索引](data/catalog/W27.json)在 2026 年 12 月 14 日的歷史快照收錄 30 家；[逐家查核清單](sources/yc/W27/manifest.json)另外標註已核對的 6 家。拆解範例：[Plyxl](batches/W27/plyxl.md)、[Operon](batches/W27/operon.md)、[AgentWeb](batches/W27/agentweb.md)。
+[2027 冬季班索引](data/catalog/W27.json)在 2026 年 12 月 14 日的歷史快照收錄 30 家；[逐家查核清單](sources/yc/W27/manifest.json)另外標註已核對的公司。拆解範例：[Plyxl](batches/W27/plyxl.md)、[Operon](batches/W27/operon.md)、[AgentWeb](batches/W27/agentweb.md)。
 
 ### 2026
 

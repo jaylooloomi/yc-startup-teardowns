@@ -1,0 +1,40 @@
+{
+  "tools/find_source.py": {
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--batch",
+      "--catalog",
+      "--classified",
+      "--help",
+      "--list-batches",
+      "--role"
+    ]
+  },
+  "tools/research.py": {
+    "input": "CLI arguments",
+    "output": "query JSON, report Markdown, dashboard HTML, review CSV",
+    "arguments": [
+      "--agent-role",
+      "--batch",
+      "--borderline",
+      "--customer",
+      "--file",
+      "--help",
+      "--industry",
+      "--revenue-model",
+      "--training-supplier",
+      "--year"
+    ]
+  },
+  "tools/opportunities.py": {
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--build",
+      "--config",
+      "--help",
+      "--weights"
+    ]
+  }
+}
