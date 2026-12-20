@@ -67,6 +67,7 @@
       "demand",
       "dedup",
       "review",
+      "daily",
       "evidence"
     ],
     "input": "CLI arguments",
@@ -91,6 +92,16 @@
       "--help",
       "--mcp",
       "--tasks"
+    ]
+  },
+  "tools/daily.py": {
+    "commands": [],
+    "input": "CLI arguments",
+    "output": "Markdown",
+    "arguments": [
+      "--date",
+      "--help",
+      "--output"
     ]
   }
 }

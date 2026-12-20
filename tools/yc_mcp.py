@@ -140,5 +140,12 @@ def challenge_idea(query: str, limit: int = 5) -> list[dict]:
     return review(query)[:limit]
 
 
+@app.tool()
+def daily_inspiration(day: str = "today") -> list[dict]:
+    """Three rotating proposals, for Taipei today or YYYY-MM-DD."""
+    from daily import daily
+    return daily(day)
+
+
 if __name__ == "__main__":
     app.run(transport="stdio")
