@@ -1,4 +1,17 @@
 {
+  "tools/workflow_check.py": {
+    "purpose": "Check every authored startup workflow",
+    "example": "python tools/workflow_check.py ",
+    "result": "JSON with per-study results",
+    "next_tools": [],
+    "commands": [],
+    "input": "CLI arguments",
+    "output": "JSON by default",
+    "arguments": [
+      "--help"
+    ],
+    "entry": "python tools/yc.py workflow-check"
+  },
   "tools/startup.py": {
     "purpose": "Research, rank and draft a plan",
     "example": "python tools/startup.py \"台灣小型旅館\" --full",
@@ -11,6 +24,7 @@
     "input": "CLI arguments",
     "output": "JSON by default",
     "arguments": [
+      "--board",
       "--full",
       "--help",
       "--market",
@@ -143,6 +157,7 @@
       "invent",
       "prd",
       "evidence",
+      "workflow-check",
       "source",
       "research",
       "ranking",
@@ -161,6 +176,7 @@
     "arguments": [
       "--fields",
       "--help",
+      "--json-errors",
       "--limit",
       "--market",
       "--offset",

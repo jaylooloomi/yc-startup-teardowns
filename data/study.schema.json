@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Study transfer proposal v1",
+  "type": "object",
+  "required": [
+    "topic",
+    "problem",
+    "user",
+    "pattern",
+    "guard",
+    "baseline",
+    "metric",
+    "buyer",
+    "model",
+    "status",
+    "source",
+    "test",
+    "why_now",
+    "taiwan",
+    "solo",
+    "advantage"
+  ],
+  "properties": {
+    "topic": {
+      "type": "string",
+      "minLength": 1
+    },
+    "problem": {
+      "type": "string",
+      "minLength": 1
+    },
+    "user": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pattern": {
+      "type": "string",
+      "minLength": 1
+    },
+    "guard": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "string",
+      "minLength": 1
+    },
+    "metric": {
+      "type": "string",
+      "minLength": 1
+    },
+    "buyer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "const": "proposed"
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "test": {
+      "type": "string",
+      "minLength": 1
+    },
+    "why_now": {
+      "type": "string",
+      "minLength": 1
+    },
+    "taiwan": {
+      "type": "string",
+      "minLength": 1
+    },
+    "solo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "advantage": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

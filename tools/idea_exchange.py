@@ -46,6 +46,15 @@ def normalize(row):
         seeds = [seed]
         kind = "topic" if seed == title else "proposal"
         parts = [title]
+        if "study" in row:
+            from discovery import retrieve
+            study = row["study"]
+            if not isinstance(study, dict) or not isinstance(study.get("slug"), str):
+                raise ValueError("Invalid study")
+            match = retrieve(study["slug"])
+            if not match or match[0].get("study") != study or study["topic"] != seed:
+                raise ValueError("Incorrect study reference")
+            parts.append(study["slug"])
         if row.get("seed", seed) != seed:
             raise ValueError("Incorrect seed")
     meta = dict(schema_version=1, idea_kind=kind, idea_id=identity(kind, parts),

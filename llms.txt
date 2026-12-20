@@ -18,3 +18,5 @@
 - [Idea exchange v1](data/idea.schema.json) — P38–P40. Keep full items including idea_id. Compare via decision.py --ideas FILE. See [agent instructions](AGENTS.md) for generation and handoff.
 
 - [Unified CLI and MCP research](docs/agent-workflows.md) — python tools/yc.py startup QUERY --full or startup_research.
+
+- [Study schema](data/study.schema.json) and [study proposals](data/study-patterns.json) — run python tools/yc.py workflow-check.

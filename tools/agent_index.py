@@ -8,6 +8,7 @@ from research import DATA, ROOT, read, records, roster
 
 
 ROUTES = {
+    "workflow_check": ("Check every authored startup workflow", "", "JSON with per-study results", []),
     "startup": ("Research, rank and draft a plan", '"台灣小型旅館" --full', "JSON or new directory", ["decision", "brief"]),
     "idea_exchange": ("Normalize titles and saved ideas", '"房務交班清單"', "items[] per data/idea.schema.json", ["decision", "brief", "venture"]),
     "find_source": ("Locate dated YC records", "--batch W27 --catalog", "JSON", ["yc"]),

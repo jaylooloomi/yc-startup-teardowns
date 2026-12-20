@@ -118,7 +118,16 @@ def from_idea(row):
 def resolve_item(idea):
     from idea_exchange import normalize
     item = normalize(idea)
-    return from_idea(item) if item["idea_kind"] == "ai" else brief(item["title"])
+    if item["idea_kind"] == "ai":
+        return from_idea(item)
+    b = brief(item["title"])
+    if "study" in item:
+        from discovery import retrieve
+        study = item["study"]
+        match = retrieve(study["slug"])
+        b.update(examples=match[0]["examples"], mvp=study["pattern"] + "。" + b["mvp"],
+                 stop=study["guard"] + "時立即停止。" + b["stop"], study=study)
+    return b
 
 
 def resolve(args):

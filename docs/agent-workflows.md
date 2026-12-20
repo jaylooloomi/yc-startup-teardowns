@@ -242,6 +242,22 @@ python tools/yc.py startup "台灣小型旅館" --full --profile docs/founder-ex
 python tools/yc.py brief --idea build/hotel-research/ideas.json --index 1 --scaffold build/hotel-demo
 ```
 
-brainstorm 與 startup 使用同一流程。MCP 使用 startup_research，limit 對應 --top，profile 與 market_data 直接傳 JSON。離線搜尋與固定提案生成不需要模型。無匹配會提示更換關鍵字。先依 ID 去重，再按 P40 對所有候選評分，最後取前 1–25 筆。matrix 提供分數來源與覆蓋率，overlap 列出相似提案，research 按母題整合討論、反方理由與停止條件。財務資料只供檢視，不改排序。
+brainstorm 與 startup 使用同一流程。MCP 使用 startup_research，limit 對應 --top，profile 與 market_data 直接傳 JSON。離線搜尋與固定提案生成不需要模型。無匹配會提示更換關鍵字。先依 ID 去重，再按 P49 對所有候選評分，最後取前 1–25 筆。matrix 提供分數來源與覆蓋率，overlap 列出相似提案，research 按母題整合討論、反方理由與停止條件。財務資料只供檢視，不改排序。
 
 第一筆提供競品分析。tied_for_first 計入未顯示的同分者，並列按題名選一筆示範。--full 加入首筆 PRD、定價及企劃書。未提供 profile 時採範例假設，沒有市場資料時維持未知。--output 僅建立新目錄，research.json 保存完整結果，ideas.json 可再送入評分或原型工具，完整模式另存 plan.md。私人輸出請放在版本庫外。
+
+## P44–P50 第一階段驗收
+
+```sh
+python tools/yc.py --json-errors startup Luminary --full
+python tools/yc.py workflow-check
+python tools/yc.py startup "房務交班清單" --profile docs/founder-personalized.json --board private-board.json
+```
+
+- P44 在統一入口加 --json-errors，失敗的 stderr 含 error.code、message、hint，保留退出碼。no_match 換工作關鍵字，output_exists 換新目錄。未分類輸入錯誤用 invalid_input。
+- P45 workflow-check 依 data/index.json 逐家公司執行完整研究，檢查提案、來源、首選、驗證條件與企劃書。任一失敗退出非零。只測流程，不評估市場成效。
+- P46 startup 讀取明確提供的 profile.founder 和選用的 P26 board 匯出。MCP startup_research 用 board 物件。每個可比偏好維度佔 7.5%，沿用 personalize。以完整標題排除 rejected，1–5 星依序調整 −4、−2、0、2、4 分，未評分不調整。分數限制在 0–100。相同題名共用偏好，備註不輸出。不提供財務時完整模式沿用示例成本。
+- P47 matrix.ranking 每筆的 research_gaps 提供缺失維度、需求或競品證據與付費、原型驗證行動。僅反映公開資料。
+- P48 公司名與 slug 對應編輯挑選的移植主題。保存完整 items 才能保留 study 和含 slug 的識別碼。相同提案單用題名會回到通用版本。
+- P49 取代 P40 固定提案完全繼承母題的規則。詳見[評分假設](opportunities.md)。同分仍以題名排序。
+- P50 [移植假設](../data/study-patterns.json) 每家公司一筆，遵循[單筆規格](../data/study.schema.json)。公司主張與查核日期保留在原篇，新增台灣案例為另外的提案，不能當作公司已售功能或實驗結果。

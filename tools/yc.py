@@ -13,7 +13,7 @@ COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities",
 
 # Only dispatch known scripts beside this file. Preserve their native output and exit codes.
 ROUTES = {
-    "source": "find_source", "research": "research", "ranking": "opportunities",
+    "workflow-check": "workflow_check", "source": "find_source", "research": "research", "ranking": "opportunities",
     "board": "board", "exchange": "idea_exchange", "brief": "brief",
     "decision": "decision", "venture": "venture", "benchmark": "benchmark",
     "daily-report": "daily", "startup": "startup", "brainstorm": "startup",
@@ -146,6 +146,7 @@ def main():
         script = Path(__file__).resolve().with_name(ROUTES[sys.argv[1]] + ".py")
         raise SystemExit(subprocess.call([sys.executable, "-X", "utf8", str(script), *sys.argv[2:]]))
     p = argparse.ArgumentParser(description=__doc__, epilog="Use yc.py COMMAND --help for delegated tools.")
+    p.add_argument("--json-errors", action="store_true", help="Return JSON error details on stderr")
     p.add_argument("command", choices=COMMANDS)
     p.add_argument("args", nargs="*", help="query, company slug(s), profile path, daily date or source topic and target sector")
     p.add_argument("--market", choices=["taiwan"], help="double Taiwan weight")
@@ -179,6 +180,26 @@ def main():
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf8")
+    if "--json-errors" in sys.argv[1:]:
+        import subprocess
+        args = [x for x in sys.argv[1:] if x != "--json-errors"]
+        run_result = subprocess.run([sys.executable, "-X", "utf8", __file__, *args],
+                                    stderr=subprocess.PIPE, encoding="utf8", errors="replace")
+        if run_result.returncode:
+            message = (run_result.stderr.strip().splitlines() or ["Command failed"])[-1]
+            code, hint = "invalid_input", "Check command help and required fields."
+            for marker, label, action in [
+                    ("No local matches", "no_match", "Try a workflow keyword or a listed company slug."),
+                    ("File exists", "output_exists", "Choose a new output path."),
+                    ("No such file", "missing_file", "Check the input file path."),
+                    ("Unknown title", "unknown_title", "Use semantic search or supply full Idea JSON."),
+                    ("Ollama", "model_unavailable", "Check local Ollama and installed models.")]:
+                if marker.lower() in message.lower():
+                    code, hint = label, action
+                    break
+            print(json.dumps(dict(error=dict(code=code, message=message, hint=hint)), ensure_ascii=False),
+                  file=sys.stderr)
+        sys.exit(run_result.returncode)
     try:
         main()
     except (ValueError, OSError) as exc:
