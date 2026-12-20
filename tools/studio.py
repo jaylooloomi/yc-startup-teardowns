@@ -4,6 +4,7 @@ import sys
 
 from research import ROOT, read
 from founder import plans
+from discovery import catalog, generate, sectors
 from yc import topics
 
 
@@ -11,7 +12,15 @@ def build():
     profile = read(ROOT / "docs/founder-example.json")
     rows = plans(dict(profile, budget_twd=1000000, development_weeks=52))
     lookup = {r["title"]: r for r in topics(True, True)}
+    search = {entry["title"]: terms for entry, terms, _, _ in catalog()[0]}
+    concepts = read(ROOT / "data/concepts.json")
+    patterns = read(ROOT / "data/idea-patterns.json")
     for r in rows:
+        concept = concepts[r["title"]]
+        r["concept"] = dict(concept, terms=search[r["title"]], operation=patterns[concept["pattern"]],
+                            constraints=sectors()[concept["sector"]])
+        r["ideas"] = [{k: item[k] for k in ("title", "mvp", "test", "stop")}
+                      for item in generate(r["title"]) if item["seed"] == r["title"]]
         r["values"] = lookup[r["title"]]["values"]
     data = json.dumps(dict(profile=profile, rows=rows), ensure_ascii=False, separators=(",", ":"))
     return (ROOT / "tools/studio.html").read_text(encoding="utf8").replace("/*PUBLIC*/", data.replace("<", r"\u003c"))

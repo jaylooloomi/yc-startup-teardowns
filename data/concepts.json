@@ -1,0 +1,1066 @@
+{
+  "工廠訂單差異檢查": {
+    "sector": "製造",
+    "pattern": "比對",
+    "subject": "報價單與訂單",
+    "terms": [
+      "工廠",
+      "料號",
+      "接單",
+      "訂購單",
+      "purchase orders"
+    ]
+  },
+  "代理操作前核准與收據": {
+    "sector": "軟體",
+    "pattern": "簽核",
+    "subject": "代理操作記錄",
+    "terms": [
+      "AI代理",
+      "授權",
+      "審批",
+      "agent approval"
+    ]
+  },
+  "業務會後追蹤草稿": {
+    "sector": "銷售",
+    "pattern": "追蹤",
+    "subject": "客戶承諾",
+    "terms": [
+      "會後",
+      "跟進",
+      "客戶拜訪",
+      "sales follow up"
+    ]
+  },
+  "診所預約改期分流": {
+    "sector": "醫療",
+    "pattern": "排程",
+    "subject": "掛號時段",
+    "terms": [
+      "看診",
+      "掛號",
+      "門診",
+      "改時間",
+      "reschedule appointments"
+    ]
+  },
+  "營建圖說版本比對": {
+    "sector": "營建",
+    "pattern": "比對",
+    "subject": "圖紙版本",
+    "terms": [
+      "工程圖",
+      "施工圖",
+      "設計變更",
+      "blueprint"
+    ]
+  },
+  "房務交班清單": {
+    "sector": "旅宿",
+    "pattern": "交接",
+    "subject": "住客特殊需求",
+    "terms": [
+      "飯店",
+      "民宿",
+      "旅館",
+      "住宿",
+      "換班",
+      "交接班",
+      "hotel handover",
+      "housekeeping"
+    ]
+  },
+  "貨運約車衝突檢查": {
+    "sector": "物流",
+    "pattern": "排程",
+    "subject": "車次與司機",
+    "terms": [
+      "派車",
+      "調度",
+      "車次",
+      "dispatch"
+    ]
+  },
+  "對帳異常清單": {
+    "sector": "金融",
+    "pattern": "比對",
+    "subject": "發票與入帳紀錄",
+    "terms": [
+      "銀行流水",
+      "帳對不起來",
+      "帳目",
+      "帳務",
+      "發票",
+      "核銷",
+      "reconciliation",
+      "matching payments"
+    ]
+  },
+  "保險文件缺件預檢": {
+    "sector": "保險",
+    "pattern": "補件",
+    "subject": "投保附件",
+    "terms": [
+      "投保",
+      "缺資料",
+      "保險申請",
+      "underwriting"
+    ]
+  },
+  "電商退貨原因歸類": {
+    "sector": "零售",
+    "pattern": "分流",
+    "subject": "退貨留言",
+    "terms": [
+      "退款",
+      "退換貨",
+      "退貨",
+      "returns"
+    ]
+  },
+  "客服工單分流": {
+    "sector": "客服",
+    "pattern": "分流",
+    "subject": "客訴訊息",
+    "terms": [
+      "客訴",
+      "客服",
+      "客人抱怨",
+      "顧客抱怨",
+      "客戶抱怨",
+      "客人投訴",
+      "分派",
+      "support tickets",
+      "customer service",
+      "customer support"
+    ]
+  },
+  "合約條款差異摘要": {
+    "sector": "法律",
+    "pattern": "比對",
+    "subject": "契約條款",
+    "terms": [
+      "契約",
+      "合約",
+      "法務",
+      "contract changes"
+    ]
+  },
+  "課程錯題整理": {
+    "sector": "教育",
+    "pattern": "分流",
+    "subject": "學生錯題",
+    "terms": [
+      "考錯",
+      "錯題",
+      "錯誤題目",
+      "wrong answers"
+    ]
+  },
+  "程式碼審查摘要": {
+    "sector": "軟體",
+    "pattern": "比對",
+    "subject": "程式變更",
+    "terms": [
+      "代碼",
+      "程式碼",
+      "pull request",
+      "code review"
+    ]
+  },
+  "影音文字校對": {
+    "sector": "媒體",
+    "pattern": "比對",
+    "subject": "字幕與人名",
+    "terms": [
+      "字幕",
+      "校稿",
+      "subtitles"
+    ]
+  },
+  "招募面試排程整理": {
+    "sector": "人資",
+    "pattern": "排程",
+    "subject": "面試邀約",
+    "terms": [
+      "面談",
+      "喬時間",
+      "求職者",
+      "interview scheduling"
+    ]
+  },
+  "電子郵件回覆待辦": {
+    "sector": "行政",
+    "pattern": "追蹤",
+    "subject": "待回電子信件",
+    "terms": [
+      "信箱",
+      "漏回信",
+      "email follow up"
+    ]
+  },
+  "試算表欄位標準化": {
+    "sector": "行政",
+    "pattern": "比對",
+    "subject": "試算表欄名",
+    "terms": [
+      "表格清理",
+      "excel",
+      "csv"
+    ]
+  },
+  "PDF 表格轉錄": {
+    "sector": "行政",
+    "pattern": "交接",
+    "subject": "PDF表格",
+    "terms": [
+      "掃描文件",
+      "擷取表格",
+      "ocr"
+    ]
+  },
+  "文件索引補標": {
+    "sector": "行政",
+    "pattern": "分流",
+    "subject": "文件標籤",
+    "terms": [
+      "檔案分類",
+      "歸檔",
+      "tagging"
+    ]
+  },
+  "內部知識問答引用": {
+    "sector": "行政",
+    "pattern": "補件",
+    "subject": "內部問答引文",
+    "terms": [
+      "找不到答案",
+      "企業知識庫",
+      "知識庫",
+      "rag"
+    ]
+  },
+  "企業搜尋結果去重": {
+    "sector": "行政",
+    "pattern": "比對",
+    "subject": "搜尋結果",
+    "terms": [
+      "搜尋重複",
+      "enterprise search"
+    ]
+  },
+  "會議議程彙整": {
+    "sector": "行政",
+    "pattern": "排程",
+    "subject": "會議討論事項",
+    "terms": [
+      "開會",
+      "議程",
+      "agenda"
+    ]
+  },
+  "專案延誤預警": {
+    "sector": "行政",
+    "pattern": "追蹤",
+    "subject": "專案里程碑",
+    "terms": [
+      "趕工",
+      "專案延期",
+      "進度落後",
+      "project delays"
+    ]
+  },
+  "流程步驟盤點": {
+    "sector": "行政",
+    "pattern": "交接",
+    "subject": "作業流程",
+    "terms": [
+      "標準作業",
+      "交接文件",
+      "sop"
+    ]
+  },
+  "表單缺漏檢查": {
+    "sector": "行政",
+    "pattern": "補件",
+    "subject": "表單必填項目",
+    "terms": [
+      "漏填",
+      "缺欄",
+      "forms"
+    ]
+  },
+  "語音逐字稿校訂": {
+    "sector": "媒體",
+    "pattern": "比對",
+    "subject": "逐字稿",
+    "terms": [
+      "錄音轉文字",
+      "聽打",
+      "speech to text"
+    ]
+  },
+  "電話留言歸檔": {
+    "sector": "客服",
+    "pattern": "分流",
+    "subject": "來電留言",
+    "terms": [
+      "未接來電",
+      "語音信箱",
+      "voicemail"
+    ]
+  },
+  "翻譯術語一致性": {
+    "sector": "媒體",
+    "pattern": "比對",
+    "subject": "雙語詞彙",
+    "terms": [
+      "翻譯",
+      "中英對照",
+      "terminology"
+    ]
+  },
+  "簡報數字核對": {
+    "sector": "行政",
+    "pattern": "比對",
+    "subject": "投影片圖表",
+    "terms": [
+      "投影片",
+      "簡報",
+      "slides"
+    ]
+  },
+  "研究報告摘要": {
+    "sector": "研究",
+    "pattern": "交接",
+    "subject": "研究文獻",
+    "terms": [
+      "論文",
+      "文獻回顧",
+      "literature review"
+    ]
+  },
+  "資料報表異常標記": {
+    "sector": "行政",
+    "pattern": "比對",
+    "subject": "指標報表",
+    "terms": [
+      "數據異常",
+      "離群值",
+      "anomaly detection"
+    ]
+  },
+  "銷售名單去重": {
+    "sector": "銷售",
+    "pattern": "比對",
+    "subject": "潛客聯絡資料",
+    "terms": [
+      "潛在客戶",
+      "重複名單",
+      "leads"
+    ]
+  },
+  "商機階段整理": {
+    "sector": "銷售",
+    "pattern": "追蹤",
+    "subject": "銷售機會",
+    "terms": [
+      "跟單",
+      "業務管線",
+      "sales pipeline"
+    ]
+  },
+  "業務外聯草稿": {
+    "sector": "銷售",
+    "pattern": "交接",
+    "subject": "開發信",
+    "terms": [
+      "開發客戶",
+      "陌生開發",
+      "cold email"
+    ]
+  },
+  "銷售演練回饋": {
+    "sector": "銷售",
+    "pattern": "比對",
+    "subject": "模擬銷售對話",
+    "terms": [
+      "業務訓練",
+      "話術",
+      "sales coaching"
+    ]
+  },
+  "報價提案核對": {
+    "sector": "銷售",
+    "pattern": "補件",
+    "subject": "招標回覆",
+    "terms": [
+      "標案",
+      "投標",
+      "rfp"
+    ]
+  },
+  "行銷廣告素材檢查": {
+    "sector": "行銷",
+    "pattern": "簽核",
+    "subject": "廣告素材",
+    "terms": [
+      "廣告投放",
+      "投手",
+      "ad creative"
+    ]
+  },
+  "社群貼文排程": {
+    "sector": "行銷",
+    "pattern": "排程",
+    "subject": "社群文章",
+    "terms": [
+      "發文",
+      "社群經營",
+      "social media"
+    ]
+  },
+  "網紅合作名單": {
+    "sector": "行銷",
+    "pattern": "分流",
+    "subject": "合作創作者",
+    "terms": [
+      "創作者",
+      "網紅",
+      "influencer"
+    ]
+  },
+  "搜尋排名監測": {
+    "sector": "行銷",
+    "pattern": "追蹤",
+    "subject": "關鍵字排名",
+    "terms": [
+      "自然流量",
+      "關鍵字",
+      "seo"
+    ]
+  },
+  "內容行銷選題": {
+    "sector": "行銷",
+    "pattern": "分流",
+    "subject": "選題清單",
+    "terms": [
+      "寫文章",
+      "內容企劃",
+      "content ideas"
+    ]
+  },
+  "品牌評論整理": {
+    "sector": "行銷",
+    "pattern": "分流",
+    "subject": "商店評價",
+    "terms": [
+      "負評",
+      "評論",
+      "口碑",
+      "reviews"
+    ]
+  },
+  "電商商品描述校對": {
+    "sector": "零售",
+    "pattern": "比對",
+    "subject": "商品規格",
+    "terms": [
+      "商品上架",
+      "商品文案",
+      "product listings"
+    ]
+  },
+  "零售庫存預警": {
+    "sector": "零售",
+    "pattern": "追蹤",
+    "subject": "存貨水位",
+    "terms": [
+      "缺貨",
+      "補貨",
+      "庫存",
+      "存貨",
+      "stockouts"
+    ]
+  },
+  "採購詢價比對": {
+    "sector": "採購",
+    "pattern": "比對",
+    "subject": "供應商報價",
+    "terms": [
+      "比價",
+      "詢價",
+      "採購",
+      "vendor quotes"
+    ]
+  },
+  "供應鏈交期追蹤": {
+    "sector": "採購",
+    "pattern": "追蹤",
+    "subject": "到貨承諾",
+    "terms": [
+      "供應商延遲",
+      "交期",
+      "supply chain"
+    ]
+  },
+  "物流配送例外清單": {
+    "sector": "物流",
+    "pattern": "分流",
+    "subject": "包裹配送異常",
+    "terms": [
+      "貨運",
+      "包裹",
+      "出貨",
+      "delivery"
+    ]
+  },
+  "車隊保養提醒": {
+    "sector": "物流",
+    "pattern": "排程",
+    "subject": "車輛保養",
+    "terms": [
+      "保修",
+      "車隊",
+      "fleet"
+    ]
+  },
+  "餐飲訂單彙總": {
+    "sector": "餐飲",
+    "pattern": "交接",
+    "subject": "餐點訂單",
+    "terms": [
+      "外送",
+      "點餐",
+      "餐廳",
+      "restaurant orders"
+    ]
+  },
+  "旅遊行程衝突檢查": {
+    "sector": "旅宿",
+    "pattern": "排程",
+    "subject": "景點行程",
+    "terms": [
+      "行程安排",
+      "行程規劃",
+      "itinerary"
+    ]
+  },
+  "租賃到期追蹤": {
+    "sector": "房產",
+    "pattern": "追蹤",
+    "subject": "租約期限",
+    "terms": [
+      "房東",
+      "租客",
+      "續租",
+      "lease"
+    ]
+  },
+  "房仲物件摘要": {
+    "sector": "房產",
+    "pattern": "交接",
+    "subject": "房源資訊",
+    "terms": [
+      "帶看",
+      "仲介",
+      "房源",
+      "property listings"
+    ]
+  },
+  "工地進度日報": {
+    "sector": "營建",
+    "pattern": "交接",
+    "subject": "施工日誌",
+    "terms": [
+      "工地",
+      "工班",
+      "施工",
+      "site diary"
+    ]
+  },
+  "維修工單排程": {
+    "sector": "維修",
+    "pattern": "排程",
+    "subject": "技師派工",
+    "terms": [
+      "到府",
+      "報修",
+      "維修",
+      "技師",
+      "field service"
+    ]
+  },
+  "製造品檢紀錄": {
+    "sector": "製造",
+    "pattern": "交接",
+    "subject": "品質檢驗紀錄",
+    "terms": [
+      "品管",
+      "瑕疵",
+      "品檢",
+      "quality control"
+    ]
+  },
+  "能源帳單趨勢": {
+    "sector": "能源",
+    "pattern": "比對",
+    "subject": "電力用量",
+    "terms": [
+      "用電",
+      "電費",
+      "electricity"
+    ]
+  },
+  "碳盤查憑證整理": {
+    "sector": "能源",
+    "pattern": "補件",
+    "subject": "碳排佐證",
+    "terms": [
+      "永續",
+      "排放",
+      "carbon"
+    ]
+  },
+  "農場作業日誌": {
+    "sector": "農業",
+    "pattern": "交接",
+    "subject": "田間紀錄",
+    "terms": [
+      "農務",
+      "農場",
+      "作物",
+      "farming"
+    ]
+  },
+  "招募履歷欄位核對": {
+    "sector": "人資",
+    "pattern": "補件",
+    "subject": "履歷資料",
+    "terms": [
+      "招人",
+      "徵才",
+      "招募",
+      "履歷",
+      "resume"
+    ]
+  },
+  "員工到職清單": {
+    "sector": "人資",
+    "pattern": "交接",
+    "subject": "報到事項",
+    "terms": [
+      "新人",
+      "入職",
+      "報到",
+      "onboarding"
+    ]
+  },
+  "薪資異動核對": {
+    "sector": "人資",
+    "pattern": "比對",
+    "subject": "薪資變更",
+    "terms": [
+      "薪水",
+      "算薪",
+      "薪酬",
+      "payroll"
+    ]
+  },
+  "員工訓練進度": {
+    "sector": "人資",
+    "pattern": "追蹤",
+    "subject": "必修課進度",
+    "terms": [
+      "內訓",
+      "在職訓練",
+      "employee training"
+    ]
+  },
+  "員工福利問答": {
+    "sector": "人資",
+    "pattern": "分流",
+    "subject": "福利提問",
+    "terms": [
+      "福利",
+      "員工問題",
+      "benefits"
+    ]
+  },
+  "學習教材出題": {
+    "sector": "教育",
+    "pattern": "比對",
+    "subject": "教材與題庫",
+    "terms": [
+      "出考卷",
+      "試卷",
+      "備課",
+      "quiz"
+    ]
+  },
+  "語言口說練習": {
+    "sector": "教育",
+    "pattern": "比對",
+    "subject": "口說練習錄音",
+    "terms": [
+      "英文會話",
+      "發音",
+      "口說",
+      "speaking practice"
+    ]
+  },
+  "醫療紀錄缺欄檢查": {
+    "sector": "醫療",
+    "pattern": "補件",
+    "subject": "病歷欄位",
+    "terms": [
+      "病歷",
+      "病歷表",
+      "medical records"
+    ]
+  },
+  "醫療請款退件整理": {
+    "sector": "醫療",
+    "pattern": "分流",
+    "subject": "健保退件",
+    "terms": [
+      "健保",
+      "醫療申報",
+      "medical billing"
+    ]
+  },
+  "診所行政來訊排程": {
+    "sector": "醫療",
+    "pattern": "排程",
+    "subject": "診所訊息",
+    "terms": [
+      "診所",
+      "牙醫",
+      "病人來訊",
+      "clinic"
+    ]
+  },
+  "保險理賠案件追蹤": {
+    "sector": "保險",
+    "pattern": "追蹤",
+    "subject": "理賠進度",
+    "terms": [
+      "出險",
+      "理賠",
+      "insurance claims"
+    ]
+  },
+  "保單續期提醒": {
+    "sector": "保險",
+    "pattern": "追蹤",
+    "subject": "保單期限",
+    "terms": [
+      "續保",
+      "保單",
+      "insurance renewal"
+    ]
+  },
+  "法律案件時程": {
+    "sector": "法律",
+    "pattern": "排程",
+    "subject": "案件期限",
+    "terms": [
+      "律師",
+      "開庭",
+      "訴訟",
+      "litigation"
+    ]
+  },
+  "法遵證據清冊": {
+    "sector": "法律",
+    "pattern": "補件",
+    "subject": "法遵佐證",
+    "terms": [
+      "合規",
+      "遵循",
+      "compliance"
+    ]
+  },
+  "稽核抽樣工作底稿": {
+    "sector": "金融",
+    "pattern": "補件",
+    "subject": "查核底稿",
+    "terms": [
+      "審計",
+      "稽核",
+      "audit"
+    ]
+  },
+  "稅務附件歸檔": {
+    "sector": "金融",
+    "pattern": "補件",
+    "subject": "報稅附件",
+    "terms": [
+      "稅單",
+      "報稅",
+      "tax"
+    ]
+  },
+  "應收逾期提醒": {
+    "sector": "金融",
+    "pattern": "追蹤",
+    "subject": "應收帳款",
+    "terms": [
+      "催款",
+      "催收",
+      "欠款",
+      "收不到錢",
+      "逾期未付",
+      "收款",
+      "late payments"
+    ]
+  },
+  "應付帳款重複檢查": {
+    "sector": "金融",
+    "pattern": "比對",
+    "subject": "付款申請",
+    "terms": [
+      "重複請款",
+      "重複付款",
+      "應付",
+      "accounts payable"
+    ]
+  },
+  "費用報銷分類": {
+    "sector": "金融",
+    "pattern": "分流",
+    "subject": "報支憑證",
+    "terms": [
+      "報帳",
+      "費用核銷",
+      "收據",
+      "expense"
+    ]
+  },
+  "財務月結清單": {
+    "sector": "金融",
+    "pattern": "交接",
+    "subject": "關帳事項",
+    "terms": [
+      "月底結帳",
+      "月結",
+      "會計",
+      "財會",
+      "month end"
+    ]
+  },
+  "現金流情境比較": {
+    "sector": "金融",
+    "pattern": "比對",
+    "subject": "現金流假設",
+    "terms": [
+      "資金缺口",
+      "現金流",
+      "cash flow"
+    ]
+  },
+  "支付失敗彙整": {
+    "sector": "金融",
+    "pattern": "分流",
+    "subject": "刷卡失敗紀錄",
+    "terms": [
+      "金流",
+      "刷卡",
+      "扣款失敗",
+      "payment failures"
+    ]
+  },
+  "訂閱帳單用量核對": {
+    "sector": "金融",
+    "pattern": "比對",
+    "subject": "訂閱明細",
+    "terms": [
+      "計費",
+      "帳單",
+      "subscription billing"
+    ]
+  },
+  "融資資料室索引": {
+    "sector": "金融",
+    "pattern": "補件",
+    "subject": "募資文件",
+    "terms": [
+      "募資",
+      "募款",
+      "fundraising"
+    ]
+  },
+  "投資研究來源核對": {
+    "sector": "金融",
+    "pattern": "補件",
+    "subject": "投研來源",
+    "terms": [
+      "股票研究",
+      "投研",
+      "equity research"
+    ]
+  },
+  "貸款文件進度追蹤": {
+    "sector": "金融",
+    "pattern": "追蹤",
+    "subject": "貸款補件進度",
+    "terms": [
+      "房貸",
+      "信貸",
+      "貸款",
+      "loan"
+    ]
+  },
+  "資料庫欄位字典": {
+    "sector": "軟體",
+    "pattern": "交接",
+    "subject": "資料表定義",
+    "terms": [
+      "資料庫",
+      "欄位定義",
+      "database"
+    ]
+  },
+  "資料管線排程監測": {
+    "sector": "軟體",
+    "pattern": "排程",
+    "subject": "資料批次作業",
+    "terms": [
+      "資料管線",
+      "資料工程",
+      "etl"
+    ]
+  },
+  "API 文件範例核對": {
+    "sector": "軟體",
+    "pattern": "比對",
+    "subject": "API範例",
+    "terms": [
+      "介面文件",
+      "串接",
+      "api documentation"
+    ]
+  },
+  "軟體測試案例整理": {
+    "sector": "軟體",
+    "pattern": "補件",
+    "subject": "測試案例",
+    "terms": [
+      "測試覆蓋",
+      "品保",
+      "software testing"
+    ]
+  },
+  "產品錯誤回報分群": {
+    "sector": "軟體",
+    "pattern": "分流",
+    "subject": "錯誤回報",
+    "terms": [
+      "除錯",
+      "錯誤回報",
+      "bug reports"
+    ]
+  },
+  "開發需求規格整理": {
+    "sector": "軟體",
+    "pattern": "交接",
+    "subject": "產品規格",
+    "terms": [
+      "需求訪談",
+      "需求文件",
+      "prd"
+    ]
+  },
+  "雲端費用歸戶": {
+    "sector": "軟體",
+    "pattern": "分流",
+    "subject": "雲端帳單",
+    "terms": [
+      "雲端成本",
+      "雲端費用",
+      "cloud cost"
+    ]
+  },
+  "服務異常事件摘要": {
+    "sector": "軟體",
+    "pattern": "交接",
+    "subject": "異常事件紀錄",
+    "terms": [
+      "當機",
+      "停機",
+      "故障",
+      "值班",
+      "incident response"
+    ]
+  },
+  "權限複核清單": {
+    "sector": "軟體",
+    "pattern": "簽核",
+    "subject": "權限清冊",
+    "terms": [
+      "離職權限",
+      "存取權",
+      "access review"
+    ]
+  },
+  "資安問卷佐證整理": {
+    "sector": "軟體",
+    "pattern": "補件",
+    "subject": "安全問卷",
+    "terms": [
+      "資安審查",
+      "資安",
+      "security questionnaire"
+    ]
+  },
+  "模型評測結果比對": {
+    "sector": "軟體",
+    "pattern": "比對",
+    "subject": "模型評分",
+    "terms": [
+      "模型測試",
+      "評測",
+      "evals"
+    ]
+  },
+  "提示詞版本紀錄": {
+    "sector": "軟體",
+    "pattern": "追蹤",
+    "subject": "提示詞版本",
+    "terms": [
+      "提示工程",
+      "prompt engineering"
+    ]
+  },
+  "客服聊天機器人回放": {
+    "sector": "客服",
+    "pattern": "比對",
+    "subject": "機器人對話紀錄",
+    "terms": [
+      "客服機器人",
+      "對話紀錄",
+      "chatbot"
+    ]
+  },
+  "圖片素材重複檢查": {
+    "sector": "媒體",
+    "pattern": "比對",
+    "subject": "圖像素材",
+    "terms": [
+      "重複照片",
+      "素材庫",
+      "duplicate images"
+    ]
+  },
+  "音訊剪輯標記": {
+    "sector": "媒體",
+    "pattern": "分流",
+    "subject": "音軌片段",
+    "terms": [
+      "音檔",
+      "剪輯",
+      "podcast"
+    ]
+  }
+}

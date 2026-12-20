@@ -8,7 +8,7 @@ from coverage_yc import expanded
 from opportunities import CONFIG, rank
 from research import DATA, read, records, roster
 
-COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage", "taiwan", "finance", "track", "evidence"]
+COMMANDS = ["status", "search", "company", "compare", "trends", "opportunities", "graph", "plan", "coverage", "taiwan", "finance", "track", "semantic", "ideas", "transfer", "evidence"]
 
 
 def directory():
@@ -72,6 +72,15 @@ def run(a):
         return [dict(view=name, **r) for name in ("problems", "personas", "workflows", "solutions",
                 "competitors", "opportunities", "relationships") for r in read(DATA / (name + ".json"))
                 if r.get("slug") == key or r.get("topic") in names or r.get("topic") == key]
+    if cmd == "semantic":
+        from discovery import retrieve
+        return retrieve(*a.args)
+    if cmd == "ideas":
+        from discovery import generate
+        return generate(*a.args)
+    if cmd == "transfer":
+        from discovery import transfer
+        return transfer(*a.args)
     if cmd == "evidence":
         from coverage_yc import commercial
         return [r for r in commercial() if r["slug"] == a.args[0]]
@@ -102,7 +111,7 @@ def run(a):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("command", choices=COMMANDS)
-    p.add_argument("args", nargs="*", help="search text, company slug or two comparison slugs")
+    p.add_argument("args", nargs="*", help="query, company slug(s), profile path or source topic and target sector")
     p.add_argument("--market", choices=["taiwan"], help="double Taiwan weight")
     p.add_argument("--solo", action="store_true", help="double solo weight")
     p.add_argument("--year", type=int)
@@ -110,7 +119,7 @@ def main():
     p.add_argument("--offset", type=int, default=0)
     p.add_argument("--fields", help="comma-separated keys")
     a = p.parse_args()
-    if len(a.args) != {"evidence": 1, "finance": 1, "taiwan": 1, "plan": 1, "graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
+    if len(a.args) != {"semantic": 1, "ideas": 1, "transfer": 2, "evidence": 1, "finance": 1, "taiwan": 1, "plan": 1, "graph": 1, "search": 1, "company": 1, "compare": 2}.get(a.command, 0):
         p.error("wrong number of arguments")
     if not 1 <= a.limit <= 100 or a.offset < 0:
         p.error("limit must be 1..100 and offset nonnegative")
