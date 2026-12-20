@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="#f6f8fa"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5542c6"/>
+    </marker>
+  </defs>
+
+  <!-- Step 1 -->
+  <rect x="40" y="60" width="250" height="210" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <circle cx="72" cy="94" r="18" fill="#5542c6"/>
+  <text x="72" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+  <text x="102" y="101" font-size="19" font-weight="700" fill="#1f2328">Find the source</text>
+  <text x="64" y="146" font-size="15" fill="#57606a">Run the local lookup:</text>
+  <text x="64" y="172" font-size="14" font-family="Consolas, monospace" fill="#1f2328">find_source.py --batch W27</text>
+  <text x="64" y="206" font-size="15" fill="#57606a">Returns JSON with the</text>
+  <text x="64" y="228" font-size="15" fill="#57606a">official YC source_url.</text>
+
+  <!-- Step 2 -->
+  <rect x="330" y="60" width="250" height="210" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <circle cx="362" cy="94" r="18" fill="#5542c6"/>
+  <text x="362" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+  <text x="392" y="101" font-size="19" font-weight="700" fill="#1f2328">Read the evidence</text>
+  <text x="354" y="146" font-size="15" fill="#57606a">Open the source only when</text>
+  <text x="354" y="168" font-size="15" fill="#57606a">current evidence is needed.</text>
+  <text x="354" y="206" font-size="15" fill="#57606a">Tag every statement as</text>
+  <text x="354" y="228" font-size="14" font-family="Consolas, monospace" fill="#1f2328">observed · claimed</text>
+  <text x="354" y="250" font-size="14" font-family="Consolas, monospace" fill="#1f2328">inferred · unknown</text>
+
+  <!-- Step 3 -->
+  <rect x="620" y="60" width="250" height="210" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <circle cx="652" cy="94" r="18" fill="#5542c6"/>
+  <text x="652" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+  <text x="682" y="101" font-size="19" font-weight="700" fill="#1f2328">Write the teardown</text>
+  <text x="644" y="146" font-size="15" fill="#57606a">Use the product-teardown</text>
+  <text x="644" y="168" font-size="15" fill="#57606a">skill: features, strengths,</text>
+  <text x="644" y="190" font-size="15" fill="#57606a">design patterns, tradeoffs.</text>
+  <text x="644" y="228" font-size="15" fill="#57606a">Saved to batches/</text>
+
+  <!-- Step 4 -->
+  <rect x="910" y="60" width="250" height="210" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <circle cx="942" cy="94" r="18" fill="#5542c6"/>
+  <text x="942" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">4</text>
+  <text x="972" y="101" font-size="19" font-weight="700" fill="#1f2328">Design a test</text>
+  <text x="934" y="146" font-size="15" fill="#57606a">Write a hypothesis with a</text>
+  <text x="934" y="168" font-size="15" fill="#57606a">baseline and a threshold</text>
+  <text x="934" y="190" font-size="15" fill="#57606a">set before running it.</text>
+  <text x="934" y="228" font-size="14" font-family="Consolas, monospace" fill="#1f2328">experiments/ · proposed</text>
+
+  <!-- Arrows -->
+  <line x1="290" y1="165" x2="326" y2="165" stroke="#5542c6" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="580" y1="165" x2="616" y2="165" stroke="#5542c6" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="870" y1="165" x2="906" y2="165" stroke="#5542c6" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Footer -->
+  <text x="600" y="318" text-anchor="middle" font-size="16" fill="#1f2328">A proposed test is not a result. It counts only after a dated run is recorded in experiments/.</text>
+</svg>
