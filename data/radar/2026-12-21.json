@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2026-12-21",
+      "tz": "Asia/Taipei",
+      "checked_at": "2026-12-21T01:49:07.547Z",
+      "coverage": "本輪核對最後可讀的非官方差分（2026-12-20T02:54:39.063Z）所列唯一新增候選 microsandbox，YC 官方公司頁確認 P27，且 12/19、12/20 雷達未列；這是追蹤首次核實，不推定 YC 入列日期。官方名錄搜尋可見批次總數，直讀名錄及 Launch YC 首頁未取得完整列表。定向查找未核得同期新發表，不代表全站沒有；既有資料修訂不算新增。",
+      "items": [
+        {
+          "name": "microsandbox",
+          "batch": "P27",
+          "type": "new_directory",
+          "source_url": "https://www.ycombinator.com/companies/microsandbox",
+          "summary_zh": "替 AI Agent 提供可在本機、瀏覽器與雲端之間移動的隔離運行環境，讓它執行工作而不直接碰宿主系統。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        }
+      ]
+    }
+  ]
+}
