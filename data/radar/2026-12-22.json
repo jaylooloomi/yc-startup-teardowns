@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2026-12-22",
+      "tz": "Asia/Taipei",
+      "checked_at": "2026-12-22T01:05:00Z",
+      "coverage": "本輪可讀的最近非官方差分生成於 2026-12-20T02:54:39.063Z；唯一增加候選 microsandbox 已由前次核實官方 P27 並入檔，不重複計為新增。官方名錄總頁與 W27 頁直讀未能得到可逐家公司核對的完整名單；Launch YC 首頁也沒有可讀完整列表，定向搜尋未確認同期具有明確日期的新發表。不將近次差分或搜尋缺口當全站零新增，以下三家為可讀官方頁核實的已收錄公司。另不把公司階段更新視為新增。",
+      "items": [
+        {
+          "name": "Atum Works",
+          "batch": "P25",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/atum-works",
+          "summary_zh": "開發在晶圓上直接製造多材料立體微結構的微影製程，想減少晶片只能靠一層層堆疊的限制。"
+        },
+        {
+          "name": "Seabound",
+          "batch": "W22",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/seabound",
+          "summary_zh": "為現有船隻做可加裝的船舶碳捕捉設備，目標是不必先換船就能處理部分排放。"
+        },
+        {
+          "name": "Handoff",
+          "batch": "W20",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/handoff",
+          "summary_zh": "用 AI 幫住宅翻修承包商把工程需求整理成估價，減少逐項拼湊報價的工作。"
+        }
+      ]
+    }
+  ]
+}
