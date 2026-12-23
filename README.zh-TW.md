@@ -15,6 +15,8 @@
 
 <p align="center"><img src="docs/images/yc-teardowns-hero.png" alt="深藍背景的插圖：左邊是一疊新創證據卡片，上面有火箭、成長圖表與雲朵圖示，底下是藍圖；中間是一個拿放大鏡的友善機器人；中央是疊起來的彩色層板（齒輪、連結、勾號）；右邊是發光的燈泡，下方是兩台螢幕與擺著燒瓶和圖表的實驗桌。箭頭表示從證據、分析到測試點子的流程。" width="900"></p>
 
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/jaylooloomi/yc-startup-teardowns@main/docs/media/yc-teardowns-intro-zh-TW.mp4"><img src="docs/media/yc-teardowns-demo-zh-TW.gif" width="720" alt="動態示範：創業選題室切換技能條件，左邊的機會排名立即重排；點選另一個題目，右側換成它的分數與內容。"></a><br><sub>▶ 點圖看有配樂的完整影片</sub></p>
+
 ## 使用情境
 
 | 情境 | 做法 | 為什麼適合 |
@@ -36,6 +38,8 @@ python tools/find_source.py --list-batches
 
 如果最後一行印出包含批次名稱與數量的 JSON，代表環境已就緒。
 
+![終端機執行 python tools/find_source.py --list-batches 的輸出：一個 JSON 物件，包含 schema_version、as_of 2026-12-14、total 6417，以及 batches 清單，第一筆是 W27（2027 冬季班），count 為 30。](docs/images/cli-list-batches.png)
+
 ## 使用方式
 
 ```sh
@@ -46,6 +50,8 @@ python tools/find_source.py --batch F26 --catalog     # 2026 秋季班名單
 ```
 
 輸出為 JSON（標準輸出）。批次名稱錯誤時以非零代碼結束。查詢在本機執行，不會連上 YC 網頁。
+
+![終端機執行 python tools/find_source.py --batch W27 --catalog 的輸出：開頭的 JSON 欄位，包含 source_dates、indexed_count 34，以及第一筆 AgentWeb 與其 ycombinator.com 的 source_url。](docs/images/cli-w27-lookup.png)
 
 給 Agent 使用時，先讀 [AGENTS.md](AGENTS.md)，再載入[產品拆解 Skill](skills/product-teardown/SKILL.md)。Skill 要求 Agent 把每個重要陳述標示為 **observed（來源所示）**、**claimed（公司宣稱）**、**inferred（推論）** 或 **unknown（未知）**。
 
@@ -66,6 +72,8 @@ python tools/find_source.py --batch F26 --catalog     # 2026 秋季班名單
 - [生成創業企劃書](docs/agent-workflows.md#p37-整合企劃書) · [範例](reports/venture-example.md) · `python tools/venture.py --help`
 
 [創業機會自動評分](docs/opportunities.md) 也可作為獨立報告使用。
+
+![創業選題室（Idea studio）的網頁畫面：標題「下一個值得驗證的點子」，左側是「我的條件」表單（預算、開發週數、技能、客群、題目與產業經驗），右側是依條件排序的機會清單，第一名為「房務交班清單」，分數 81.06。](docs/images/idea-studio-zh-TW.png)
 
 ## 實測紀錄
 
