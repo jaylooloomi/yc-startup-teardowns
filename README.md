@@ -15,6 +15,8 @@
 
 <p align="center"><img src="docs/images/yc-teardowns-hero.png" alt="Illustration on a dark navy background: a stack of startup evidence cards on the left with rocket, growth-chart and cloud icons and a blueprint; a small friendly robot with a magnifying glass in the middle; a stack of colored layers (gear, link, check) in the center; and on the right a glowing lightbulb above two monitors and a lab bench with flasks and a chart. Arrows show the flow from evidence to analysis to a test idea." width="900"></p>
 
+<p align="center"><a href="docs/media/yc-teardowns-intro-en.mp4"><img src="docs/media/yc-teardowns-demo-en.gif" width="720" alt="Animated demo: a terminal runs find_source.py plyxl --batch W27 and shows Plyxl&#39;s official source_url, then the four-step usage flow lights up one step at a time."></a><br><sub>▶ Click for the full video with music</sub></p>
+
 ## Use cases
 
 | Situation | What to do | Why it fits |
@@ -36,6 +38,8 @@ python tools/find_source.py --list-batches
 
 If the last command prints JSON with batch names and counts, the setup works.
 
+![Terminal output of python tools/find_source.py --list-batches: a JSON object with schema_version, as_of 2026-12-14, total 6417 and a batches list whose first entry is W27, Winter 2027, with count 30.](docs/images/cli-list-batches.png)
+
 ## Usage
 
 ```sh
@@ -46,6 +50,8 @@ python tools/find_source.py --batch F26 --catalog     # Fall 2026 list
 ```
 
 Output is JSON on stdout. An invalid batch exits nonzero. Lookups run locally and do not fetch YC pages.
+
+![Terminal output of python tools/find_source.py --batch W27 --catalog: the opening JSON fields, including source_dates, indexed_count 34 and the first match, AgentWeb, with its ycombinator.com source_url.](docs/images/cli-w27-lookup.png)
 
 For an agent, start with [AGENTS.md](AGENTS.md), then load the [product teardown skill](skills/product-teardown/SKILL.md). The skill asks the agent to mark every material statement as **observed**, **claimed**, **inferred**, or **unknown**.
 
