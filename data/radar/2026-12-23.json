@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2026-12-23",
+      "tz": "Asia/Taipei",
+      "checked_at": "2026-12-23T01:24:00Z",
+      "coverage": "最近可讀非官方差分 2026-12-22T04:54:58.338Z：6423→6423，0 新增、0 移除、38 筆更新；Groundmail→Groundbox 的官方舊頁重導及 W22 批次確認屬既有公司資料與方向更新。官方總名錄及 Launch YC 首頁直讀沒有完整清單，定向搜尋未確認同期具明確發表日期的新項目；非全站零新增結論。以下三家公司為已收錄項目，非當日新發表。",
+      "items": [
+        {
+          "name": "Groundbox",
+          "batch": "W22",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/groundbox",
+          "summary_zh": "原 Groundmail 的 YC 條目改名並改為 GitHub Actions 執行器與 coding agent 的隔離 Linux 環境；不是新增公司。",
+          "additional_source_url": "https://www.ycombinator.com/companies/groundmail"
+        },
+        {
+          "name": "Simetrik",
+          "batch": "W18",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/simetrik",
+          "summary_zh": "讓企業持續核對交易、金流與帳務，並把財務控制接進 AI agent 和現有資料流程。"
+        },
+        {
+          "name": "Parrot",
+          "batch": "F25",
+          "type": "existing",
+          "source_url": "https://www.ycombinator.com/companies/parrot",
+          "summary_zh": "用母語者的西班牙語短影片學語言，點詞查義、間隔複習及發音評分；英語尚未提供。"
+        }
+      ]
+    }
+  ]
+}
