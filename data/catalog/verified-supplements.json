@@ -25,13 +25,23 @@
       ]
     },
     "W27": {
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-24",
       "coverage": "verified-public-profile-supplement",
       "sources": [
         {
           "slug": "brookset",
           "company": "Brookset",
           "source_url": "https://www.ycombinator.com/companies/brookset"
+        },
+        {
+          "slug": "satorus-group",
+          "company": "Satorus Group",
+          "source_url": "https://www.ycombinator.com/companies/satorus-group"
+        },
+        {
+          "slug": "sesa",
+          "company": "SESA",
+          "source_url": "https://www.ycombinator.com/companies/sesa"
         }
       ]
     },
