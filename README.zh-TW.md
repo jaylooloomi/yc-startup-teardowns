@@ -59,7 +59,7 @@ python tools/find_source.py --batch F26 --catalog     # 2026 秋季班名單
 
 除了查詢，`tools/yc.py` 還能離線執行研究、點子與企劃指令。完整列表見 [Agent 工作流程指南](docs/agent-workflows.md)。
 
-<!-- agent-stats --> catalog 6417 · reviewed 9 · taiwan 68 · coverage 3189 · sample 680 · demand 101 · topics 100 · teardowns 17 · W27 union 36
+<!-- agent-stats --> catalog 6417 · reviewed 9 · taiwan 68 · coverage 3189 · sample 680 · demand 101 · topics 100 · teardowns 17 · W27 union 34
 
 - [Agent 指南](llms.txt) · [創業選題室](docs/index.html) — 下載單一 HTML 檔後直接用瀏覽器開啟。
 - [創業者情境與 CLI 範例](docs/agent-workflows.md) — `python tools/yc.py plan docs/founder-example.json --top 10`

@@ -59,7 +59,7 @@ For an agent, start with [AGENTS.md](AGENTS.md), then load the [product teardown
 
 Beyond lookup, `tools/yc.py` runs offline research, idea and planning commands. The [agent workflow guide](docs/agent-workflows.md) has the full list.
 
-<!-- agent-stats --> catalog 6417 · reviewed 9 · taiwan 68 · coverage 3189 · sample 680 · demand 101 · topics 100 · teardowns 17 · W27 union 36
+<!-- agent-stats --> catalog 6417 · reviewed 9 · taiwan 68 · coverage 3189 · sample 680 · demand 101 · topics 100 · teardowns 17 · W27 union 34
 
 - [Agent guide](llms.txt) · [Idea studio](docs/index.html) — download this single HTML file and open it locally.
 - [Founder scenarios and CLI examples](docs/agent-workflows.md) — `python tools/yc.py plan docs/founder-example.json --top 10`
