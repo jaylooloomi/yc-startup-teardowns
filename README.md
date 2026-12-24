@@ -15,7 +15,7 @@
 
 <p align="center"><img src="docs/images/yc-teardowns-hero.png" alt="Illustration on a dark navy background: a stack of startup evidence cards on the left with rocket, growth-chart and cloud icons and a blueprint; a small friendly robot with a magnifying glass in the middle; a stack of colored layers (gear, link, check) in the center; and on the right a glowing lightbulb above two monitors and a lab bench with flasks and a chart. Arrows show the flow from evidence to analysis to a test idea." width="900"></p>
 
-<p align="center"><a href="https://cdn.jsdelivr.net/gh/jaylooloomi/yc-startup-teardowns@main/docs/media/yc-teardowns-intro-en.mp4"><img src="docs/media/yc-teardowns-demo-en.gif" width="720" alt="Animated demo: a terminal runs find_source.py plyxl --batch W27 and shows Plyxl&#39;s official source_url, then the four-step usage flow lights up one step at a time."></a><br><sub>▶ Click for the full video with music</sub></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/jaylooloomi/yc-startup-teardowns@main/docs/media/yc-paper-en.mp4"><img src="docs/media/yc-paper-en.gif" width="720" alt="A paper factory comes apart to separate Plyxl’s claims from an inference and becomes a proposed test for order mismatches."></a><br><sub>▶ Click to watch the full video with sound</sub></p>
 
 ## Use cases
 

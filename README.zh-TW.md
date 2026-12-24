@@ -15,7 +15,7 @@
 
 <p align="center"><img src="docs/images/yc-teardowns-hero.png" alt="深藍背景的插圖：左邊是一疊新創證據卡片，上面有火箭、成長圖表與雲朵圖示，底下是藍圖；中間是一個拿放大鏡的友善機器人；中央是疊起來的彩色層板（齒輪、連結、勾號）；右邊是發光的燈泡，下方是兩台螢幕與擺著燒瓶和圖表的實驗桌。箭頭表示從證據、分析到測試點子的流程。" width="900"></p>
 
-<p align="center"><a href="https://cdn.jsdelivr.net/gh/jaylooloomi/yc-startup-teardowns@main/docs/media/yc-teardowns-intro-zh-TW.mp4"><img src="docs/media/yc-teardowns-demo-zh-TW.gif" width="720" alt="動態示範：創業選題室切換技能條件，左邊的機會排名立即重排；點選另一個題目，右側換成它的分數與內容。"></a><br><sub>▶ 點圖看有配樂的完整影片</sub></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/jaylooloomi/yc-startup-teardowns@main/docs/media/yc-paper-zh-TW.mp4"><img src="docs/media/yc-paper-zh-TW.gif" width="720" alt="剪開 Plyxl 紙模型，分辨公司宣稱與推論，再拼成工廠訂單差異檢查的測試題目。"></a><br><sub>▶ 點圖看完整影片（含音效）</sub></p>
 
 ## 使用情境
 
