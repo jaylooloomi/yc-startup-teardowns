@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2026-12-25",
+      "tz": "Asia/Taipei",
+      "checked_at": "2026-12-25T01:08:43.521Z",
+      "coverage": "非官方索引最新可讀差分生成於 2026-12-24T04:12:16.941Z：6424→6425，新增1、移除0、資料更新42。Mayter 已核對 YC 官方公司頁及 W27 批次，12/15–24 雷達檔及主分支定向搜尋未見同 slug；本日首次核實，不推定入列日期。官方搜尋索引顯示 W27 37 家，但官方總名錄無完整可讀清單；不能聲稱全站完整盤點。Launch YC 搜尋索引與三個原始發表頁可核對最新三則；原始頁僅顯示相對時間（1 day ago 或 about 11 hours ago），索引快照相對時間略有差異，故日期僅記約 12/24–25（台北），不假造絕對發表日期。既有公司新發表不算新增受資助公司；其他可讀較早發表不重複列為今日新增。官方 Launch 全頁無完整可讀清單，不能排除其他發表。",
+      "items": [
+        {
+          "name": "Mayter",
+          "batch": "W27",
+          "type": "new_directory",
+          "source_url": "https://www.ycombinator.com/companies/mayter",
+          "summary_zh": "以機器人自動化汽車保養，先處理輪胎及油液等工作，同時收集操作資料以拓展更複雜任務。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        },
+        {
+          "name": "21st — a home for your taste",
+          "batch": "W26",
+          "type": "new_launch",
+          "source_url": "https://www.ycombinator.com/launches/abI-21st-a-home-for-your-taste",
+          "summary_zh": "保存喜歡的介面與設計理由，讓程式 Agent 開始設計前讀取個人審美偏好，並提供方案比較及 PR 設計檢查。",
+          "launch_date": "約 2026-12-24 至 2026-12-25（官方相對時間，日期未精確核實）",
+          "additional_source_url": "https://www.ycombinator.com/companies/21st"
+        },
+        {
+          "name": "HarnessRouter — Realtime Harness",
+          "batch": "S23",
+          "type": "new_launch",
+          "source_url": "https://www.ycombinator.com/launches/aai-realtime-harness-assemble-voice-agents-like-lego-bricks",
+          "summary_zh": "Apache 2.0 開源語音 Agent 執行框架，連接即時模型、共用記憶、技能及 MCP 工具，讓既有 Agent 擴充語音通話，電話線仍需自備業者與橋接。",
+          "launch_date": "約 2026-12-24 至 2026-12-25（官方相對時間，日期未精確核實）",
+          "additional_source_url": "https://www.ycombinator.com/companies/harnessrouter"
+        },
+        {
+          "name": "Affogato AI — Music Video Studio",
+          "batch": "S21",
+          "type": "new_launch",
+          "source_url": "https://www.ycombinator.com/launches/aYW-affogato-music-video-studio-create-a-music-video-from-your-song",
+          "summary_zh": "以歌曲建立可編輯分鏡、角色和對嘴畫面，再依節拍剪接，可個別重做不合意的場景。",
+          "launch_date": "約 2026-12-24 至 2026-12-25（官方相對時間，日期未精確核實）",
+          "additional_source_url": "https://www.ycombinator.com/companies/affogato-ai"
+        }
+      ]
+    }
+  ]
+}
