@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2026-12-26",
+      "tz": "Asia/Taipei",
+      "checked_at": "2026-12-26T01:39:13.512Z",
+      "coverage": "非官方索引最新可讀差分生成 2026-12-25T03:55:28.236Z：6425→6425，新增0／移除0／更新20。官方總名錄及 W27 篩選頁未提供可讀完整清單，故只證明索引差分未新增，不代表官方全站無新增。Launch YC 直接頁無可讀行，最近可見搜尋快照為前兩日、前三筆已於 12/25 收錄；未核得新的具明確時間發表，不代表無其他發表。Kaju 為 Waybill 既有公司轉向及改名（同 ID 32948），LiveFlow、Control Seat 為既有資料定位變動；逐一核對當前 YC 頁，Control Seat 的 Launch 為約六個月前，非今日新發表。與 12/15–25 已有雷達檔定向去重，以下為今日既有公司輪替，不算新受資助公司。未更動歷史 6417 筆凍結名錄。",
+      "items": [
+        {
+          "name": "Kaju（原 Waybill）",
+          "batch": "S26",
+          "type": "existing_spotlight",
+          "source_url": "https://www.ycombinator.com/companies/kaju",
+          "summary_zh": "原本做硬體採購與庫存的 Waybill 改為印度市場主動式個人助理，涵蓋日常交通、採買、差事與提醒，並以當地 UPI 付款。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        },
+        {
+          "name": "LiveFlow",
+          "batch": "W21",
+          "type": "existing_spotlight",
+          "source_url": "https://www.ycombinator.com/companies/liveflow",
+          "summary_zh": "讓 Claude、ChatGPT 等 Agent 雙向連接 QuickBooks，配合資料可見、修改與核准規則，在 Excel／Google Sheets 進行會計與財務規劃。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        },
+        {
+          "name": "Control Seat",
+          "batch": "S26",
+          "type": "existing_spotlight",
+          "source_url": "https://www.ycombinator.com/companies/control-seat",
+          "summary_zh": "分析工廠現有 PLC、SCADA 資料與選配感測器，將設備振動與工況比對，提示故障徵兆、證據及下一步檢查。",
+          "additional_source_url": "https://www.ycombinator.com/launches/RJ6-control-seat-helps-factories-catch-equipment-faults-early"
+        }
+      ]
+    }
+  ]
+}
