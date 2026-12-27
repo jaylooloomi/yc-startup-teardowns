@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2026-12-27",
+      "tz": "Asia/Taipei",
+      "checked_at": "2026-12-27T03:46:23.082Z",
+      "coverage": "補查台北 12/27 上午：非官方 YC-OSS 最新可讀差分生成 2026-12-26T03:53:38.410Z，6425→6425，新增0／移除0／更新8；沒有新增候選，但不等於官方全站沒有新增。官方總名錄無可讀完整清單，搜尋索引兩日前快照顯示總數6425、W27 37；定向搜尋取得既有 W27 公司頁，索引時間不代表名錄入列日期。官方 Launch YC 首頁直接讀取無可讀行；今日搜尋可見最前3項 21st、Realtime Harness、Affogato 已在12/25雷達存檔，分別顯示2天、2天、3天前。未核得新的具日期發表；排序／完整清單無法驗證，不能說全站零發表。最新差分已列8個既有公司，以下3項官方頁可核對批次及更新後產品定位，與12/15–26雷達來源去重，為既有公司輪替，非新增或今日新發表。凍結歷史名錄未更動。",
+      "items": [
+        {
+          "name": "Yezza",
+          "batch": "W22",
+          "type": "existing_spotlight",
+          "source_url": "https://www.ycombinator.com/companies/yezza",
+          "summary_zh": "原本做 WhatsApp 電商的 Yezza 現改做診所管理軟體，讓診所透過 AI 自訂掛號、預約、帳務、庫存及工作流程。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        },
+        {
+          "name": "CodeWisp",
+          "batch": "W26",
+          "type": "existing_spotlight",
+          "source_url": "https://www.ycombinator.com/companies/codewisp",
+          "summary_zh": "原本提供 AI 網頁遊戲生成工具，現官方首頁將重心改為 Petlings: Merge & Battle 手機寵物合成遊戲。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        },
+        {
+          "name": "Corgea",
+          "batch": "S23",
+          "type": "existing_spotlight",
+          "source_url": "https://www.ycombinator.com/companies/corgea",
+          "summary_zh": "以 AI 協助找出及驗證程式碼、套件、容器與基礎設施的安全問題，提供供開發者審閱的修補方案。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        }
+      ]
+    }
+  ]
+}
