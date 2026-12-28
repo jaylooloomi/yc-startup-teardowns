@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2026-12-28",
+      "tz": "Asia/Taipei",
+      "checked_at": "2026-12-28T02:39:52.465Z",
+      "coverage": "台北12/28上午補查：非官方 YC-OSS 最新差分生成於2026-12-27T03:32:25.646Z，總數6425→6425、新增0／移除0／更新11。這只是非官方索引差異，不等同於官方全站零新增。官方總名錄搜尋快照顯示 W27 37、Spring 2027 1、Summer 2027 1；正式分批頁與 Launch YC 首頁無法完整讀取，不能核實全部個別入列或近期發表日期。未核得確定的新名錄項目或具日期的新發表；下列三項是非官方差分的既有公司，官方頁已核實最新產品定位及批次，與12/15–27雷達去重。凍結歷史名錄未更動。",
+      "items": [
+        {
+          "name": "Expected Parrot",
+          "batch": "F25",
+          "type": "existing_spotlight",
+          "source_url": "https://www.ycombinator.com/companies/expected-parrot",
+          "summary_zh": "讓研究 Agent 分析資料、提出假設、設計研究，結合 AI 模擬與真人資料收集；不能用模擬取代真人證據。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        },
+        {
+          "name": "Dimely",
+          "batch": "S24",
+          "type": "existing_spotlight",
+          "source_url": "https://www.ycombinator.com/companies/dimely",
+          "summary_zh": "由 AI 帳單試算表轉向合約到收款的財務營運平台，逐筆比對合約與發票，異常交由人審核，核准後銜接 ERP。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        },
+        {
+          "name": "Dreach",
+          "batch": "Sp26",
+          "type": "existing_spotlight",
+          "source_url": "https://www.ycombinator.com/companies/dreach",
+          "summary_zh": "從候選人與職缺配對擴張為人力派遣公司的 AI 工作系統，整合招募、CRM、電話、工時與薪資流程。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        }
+      ]
+    }
+  ]
+}
