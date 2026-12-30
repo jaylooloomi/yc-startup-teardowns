@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2026-12-30",
+      "tz": "Asia/Taipei",
+      "checked_at": "2026-12-30T01:18:39.980Z",
+      "coverage": "台北12/30上午核對：可讀非官方 YC-OSS 差分生成於2026-12-29T05:20:31.806Z，6426→6429，新增3／移除0／更新28。三個新增候選均核實官方公司頁或官方名錄搜尋內容及 W27 批次，與12/15–29雷達去重；首次追蹤核實不推定實際入列日。官方總名錄搜尋快照6427家/W27 39，另一官方篩選頁快照W27 41，直接分批頁與 Launch YC 列表未能完整讀取；因此不能推定官方全站新增數。Launch YC 搜尋所見近期發表已於先前雷達收錄，未核實新的具日期發表，非全站零發表結論。更新及改名不計新增，凍結歷史名錄未更動。",
+      "items": [
+        {
+          "name": "Hexera",
+          "batch": "Winter 2027",
+          "type": "new_directory",
+          "source_url": "https://www.ycombinator.com/companies/hexera",
+          "summary_zh": "自動將工程 CAD 模型轉換為可供求解器使用的網格，縮短工程模擬前處理時間。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        },
+        {
+          "name": "Cloudfield",
+          "batch": "Winter 2027",
+          "type": "new_directory",
+          "source_url": "https://www.ycombinator.com/companies/cloudfield",
+          "summary_zh": "提供多人與多個 Coding Agent 共用的雲端工作環境，讓工程師即時接管任務，Agent 也可互相協調依賴與衝突。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        },
+        {
+          "name": "Archean Sciences",
+          "batch": "Winter 2027",
+          "type": "new_directory",
+          "source_url": "https://www.ycombinator.com/companies/archean-sciences",
+          "summary_zh": "研發工程化神經組織，探索醫療與生物混合運算應用。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        }
+      ]
+    }
+  ]
+}
