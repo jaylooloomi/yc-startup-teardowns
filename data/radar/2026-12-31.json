@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2026-12-31",
+      "tz": "Asia/Taipei",
+      "checked_at": "2026-12-31T01:48:48.136Z",
+      "coverage": "台北12/31上午：重新下載非官方全批次公開索引6429筆與2026-12-30T04:14:21.819Z差分，6429→6429、新增0、移除0、更新21；其中包含改名及狀態等，均不計新增。官方全名錄搜尋快照（type=all）6429/W27 41，舊總名錄快照6427/W27 39，直接頁列表無可讀完整內容；未見新增候選，不宣稱即時逐家完整核驗。Launch YC 可見部分近期列表，但完整日期及列表未能核實；不將既有公司新產品、已介紹項目或不具日期項目算新增。今天未核實新發表，仍有覆蓋缺口。三家既有公司逐一核實官方頁，與12/15–30雷達去重，非今天新加入。凍結歷史6,417筆未更動。",
+      "items": [
+        {
+          "name": "Phone Harness",
+          "batch": "Fall 2026",
+          "type": "existing_spotlight",
+          "source_url": "https://www.ycombinator.com/companies/phone-harness",
+          "summary_zh": "讓 AI Agent 透過實體或雲端手機讀取畫面、點擊、輸入和滑動，不必為每款 App 單獨開發整合。"
+        },
+        {
+          "name": "Adalat AI",
+          "batch": "Fall 2026",
+          "type": "existing_spotlight",
+          "source_url": "https://www.ycombinator.com/companies/adalat-ai",
+          "summary_zh": "非營利司法科技團隊，利用印度語言庭審轉錄、文書及案件流程工具，減少法院行政工作。"
+        },
+        {
+          "name": "Duranium",
+          "batch": "Summer 2025",
+          "type": "existing_spotlight",
+          "source_url": "https://www.ycombinator.com/companies/duranium",
+          "summary_zh": "研發較高效的鎂與鋁金屬生產、特殊合金和零組件製造，已公開介紹鎂試驗工廠。"
+        }
+      ]
+    }
+  ]
+}
