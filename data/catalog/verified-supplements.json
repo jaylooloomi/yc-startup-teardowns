@@ -25,7 +25,7 @@
       ]
     },
     "W27": {
-      "as_of": "2026-12-30",
+      "as_of": "2027-01-01",
       "coverage": "verified-public-profile-supplement",
       "sources": [
         {
@@ -67,6 +67,11 @@
           "slug": "archean-sciences",
           "company": "Archean Sciences",
           "source_url": "https://www.ycombinator.com/companies/archean-sciences"
+        },
+        {
+          "slug": "paradigm-machines",
+          "company": "Paradigm Machines",
+          "source_url": "https://www.ycombinator.com/companies/paradigm-machines"
         }
       ]
     },
