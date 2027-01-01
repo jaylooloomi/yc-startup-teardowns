@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2027-01-01",
+      "tz": "Asia/Taipei",
+      "checked_at": "2027-01-01T02:43:18.240Z",
+      "coverage": "台北1/1上午補查：非官方公開差分生成於2026-12-31T04:25:16.791Z，6429→6430，新增1、移除0、更新31。唯一新增候選逐一核實YC官方公司頁、W27批次及既有全批次索引，主分支已補入可搜尋增量；首次核實不推定實際入列日。官方全名錄搜尋快照顯示W27 42，前次41，直接全名錄及Launch YC列表未取得完整可讀內容，未核實其他新發表、不宣稱全站零發表或完整即時核對。凍結歷史6,417筆未更動。",
+      "items": [
+        {
+          "name": "Paradigm Machines",
+          "batch": "Winter 2027",
+          "type": "new_directory",
+          "source_url": "https://www.ycombinator.com/companies/paradigm-machines",
+          "summary_zh": "用眼動資料訓練的 AI 預測觀眾觀看影片的位置與可能忽略的內容，協助廣告製作方在投放前調整畫面。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        }
+      ]
+    }
+  ]
+}
