@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "kind": "published_radar_archive",
+  "official_directory_url": "https://www.ycombinator.com/companies",
+  "days": [
+    {
+      "date": "2027-01-02",
+      "tz": "Asia/Taipei",
+      "checked_at": "2027-01-02T01:38:47.373Z",
+      "coverage": "非官方索引差分生成於2027-01-01T04:42:33.300Z，6430→6430，新增1、移除1、更新11。唯一新增候選 Loandock 核實官方公司頁與 W27 批次；歷史、手工來源與增量的 W27 聯集原為42，補入後43；官方全名錄搜尋快照 W27 顯示43，但全名錄與 Launch YC 正文未能完整讀取，無法核實其他新發表，不宣稱即時全站完整。Modus 為索引移除，官方頁未能核實原因，不判定退出或倒閉。未更改凍結歷史6,417筆。首次觀察不等於實際入列日期。",
+      "items": [
+        {
+          "name": "Loandock",
+          "batch": "Winter 2027",
+          "type": "new_directory",
+          "source_url": "https://www.ycombinator.com/companies/loandock",
+          "summary_zh": "AI 房貸流程助理 Clara 在既有放款系統內整理和驗證文件、追蹤核貸條件並協調相關人員，最終授信仍由貸款機構決定。",
+          "additional_source_url": "https://yc-oss.github.io/api/changes/latest.json"
+        }
+      ]
+    }
+  ]
+}
