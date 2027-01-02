@@ -25,7 +25,7 @@
       ]
     },
     "W27": {
-      "as_of": "2027-01-01",
+      "as_of": "2027-01-02",
       "coverage": "verified-public-profile-supplement",
       "sources": [
         {
@@ -72,6 +72,11 @@
           "slug": "paradigm-machines",
           "company": "Paradigm Machines",
           "source_url": "https://www.ycombinator.com/companies/paradigm-machines"
+        },
+        {
+          "slug": "loandock",
+          "company": "Loandock",
+          "source_url": "https://www.ycombinator.com/companies/loandock"
         }
       ]
     },
